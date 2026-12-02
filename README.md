@@ -48,6 +48,7 @@ oquo-use-cases/
 │       ├── evaluate.sh
 │       ├── source_results/
 │       └── oquo_compliant_results/
+├── shacl_validation.sh             validation of the OQUO-compliant results with the SHACL shapes of OQUO
 ├── LICENSE
 └── README.md
 ```
@@ -136,7 +137,9 @@ To start only some of the services, give their names. For example, HURON and OQu
 
 ```bash
 docker compose up -d --build --wait oquo-instance-creator
-``` See [`services/ontoportal`](services/ontoportal/README.md) for how to add ontologies to OntoPortal and other options of the appliance.
+```
+
+See [`services/ontoportal`](services/ontoportal/README.md) for how to add ontologies to OntoPortal and other options of the appliance.
 
 The ports on which the services are exposed are defined in the `services/.env` file:
 
@@ -238,6 +241,38 @@ Each framework folder contains an `evaluate.sh` script that runs the whole pipel
 
 The instance creator can also be called directly to generate OQUO-compliant RDF from any other source of results; see its [API reference](https://github.com/tecnomod-um/oquo-instance-creator-endpoint#api-reference).
 
+### Validation of the results
+
+The `shacl_validation.sh` script validates the OQUO-compliant results with the [SHACL shapes of OQUO](https://github.com/tecnomod-um/oquo/tree/main/SHACL), using [pySHACL](https://github.com/RDFLib/pySHACL), and prints the result of each validation to the console. It does not need the services.
+
+```bash
+./shacl_validation.sh
+```
+
+By default, it validates the `oquo_model.ttl` file of every use case. Specific files can be given as arguments:
+
+```bash
+./shacl_validation.sh OQuaRE/HURON/oquo_compliant_results/oquo_model.ttl
+```
+
+Each `oquo_model.ttl` file is self-contained: it includes the results, the OQUO module of the framework and the ontologies it imports, so it can be validated without loading any other ontology. The script uses the local `pyshacl` command if it is installed, or else runs pySHACL in a Docker container. It exits with code `0` if all the files conform to the shapes, and with code `1` otherwise.
+
+The validation can be configured with the following environment variables:
+
+| Variable | Default | Description |
+|---|---|---|
+| `SHAPES` | Shapes of OQUO version `v2.2.2` | IRI or path of the SHACL shapes. |
+| `INFERENCE` | `none` | Inference applied by pySHACL before validating: `none`, `rdfs`, `owlrl` or `both`. With inference, assets are also validated, but the validation of HURON takes a few minutes. |
+| `REPORT` | `0` | Set to `1` to print the full validation report of each file. |
+| `PYSHACL_VERSION` | `0.40.2` | Version of pySHACL installed in the container, when `pyshacl` is not installed locally. |
+| `PYTHON_IMAGE` | `python:3.12-slim` | Docker image used when `pyshacl` is not installed locally. |
+
+For example, to validate the results of FOOPS! with OWL RL inference and print the full report:
+
+```bash
+INFERENCE=owlrl REPORT=1 ./shacl_validation.sh FAIR/FOOPS/oquo_compliant_results/oquo_model.ttl
+```
+
 ## Reproducibility
 
 The use cases are designed to be reproducible:
@@ -246,7 +281,7 @@ The use cases are designed to be reproducible:
 - The versions of the frameworks are fixed (FOOPS! 0.4.0, O'FAIRe at a given commit, HURON 0.0.15 and OQuaRE 0.0.13), all the services used in the pipeline are provided as Docker images, and the versions used in each run are recorded in the `source_results/environment.txt` file of each framework folder.
 - The evaluated ontology is identified by its version IRI (e.g. `https://purl.org/oquo-core/v2.2.2`), and the checksum of the content evaluated is recorded with the versions.
 - OQUO modules are imported through their PURLs, so that they can be moved to other repositories without affecting the ontologies that import them.
-- The OQUO-compliant results can be validated with the [SHACL shapes of OQUO](https://github.com/tecnomod-um/oquo/tree/main/SHACL).
+- The OQUO-compliant results can be validated with the [SHACL shapes of OQUO](https://github.com/tecnomod-um/oquo/tree/main/SHACL) by running `shacl_validation.sh` (see [Validation of the results](#validation-of-the-results)).
 
 ## Related resources
 

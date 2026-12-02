@@ -1,0 +1,106 @@
+#!/usr/bin/env bash
+# Validates the OQUO-compliant results of the use cases with the SHACL shapes of OQUO
+# and prints the result of each validation to the console.
+#
+# Usage: ./shacl_validation.sh [results file...]
+#   By default, it validates the oquo_model.ttl file of every use case
+#   (*/*/oquo_compliant_results/oquo_model.ttl).
+#
+# Each oquo_model.ttl file is self-contained: it includes the results, the OQUO module
+# of the framework and the ontologies it imports (quality model and OQUO core). As the
+# README of the shapes explains, they are validated with OWL RL inference, so that
+# the instances of subclasses, inverse properties and inferred types are considered.
+#
+# The validation is run with pySHACL: with the local pyshacl command if there is one,
+# or else in a Docker container in which the version given in PYSHACL_VERSION is
+# installed. With inference, the validation of HURON takes a few minutes.
+#
+# Environment variables:
+#   SHAPES           IRI or path of the shapes (by default, those of OQUO version
+#                    v2.2.2 in the oquo repository)
+#   PYSHACL_VERSION  version of pySHACL installed in the container (0.40.2)
+#   PYTHON_IMAGE     Docker image used when pyshacl is not installed (python:3.12-slim)
+#   REPORT           set to 1 to print the full validation report of each file
+#
+# Exit code: 0 if all the files conform to the shapes, 1 otherwise.
+set -euo pipefail
+
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+SHAPES="${SHAPES:-https://raw.githubusercontent.com/tecnomod-um/oquo/v2.2.2/SHACL/oquo-shapes.ttl}"
+PYSHACL_VERSION="${PYSHACL_VERSION:-0.40.2}"
+PYTHON_IMAGE="${PYTHON_IMAGE:-python:3.12-slim}"
+REPORT="${REPORT:-0}"
+
+cd "$ROOT"
+if [ "$#" -gt 0 ]; then
+  FILES=("$@")
+else
+  mapfile -t FILES < <(ls -1 */*/oquo_compliant_results/oquo_model.ttl)
+fi
+
+# Temporary folder for the shapes, removed on exit
+TMP_DIR="$(mktemp -d)"
+trap 'rm -rf "$TMP_DIR"' EXIT
+SHAPES_FILE="$TMP_DIR/oquo-shapes.ttl"
+if [ -f "$SHAPES" ]; then
+  cp "$SHAPES" "$SHAPES_FILE"
+else
+  echo "[+] Downloading the shapes from $SHAPES"
+  curl -fsSL "$SHAPES" -o "$SHAPES_FILE"
+fi
+
+if command -v pyshacl >/dev/null 2>&1; then
+  echo "[+] Using the local $(pyshacl --version 2>&1)"
+  run_pyshacl() { pyshacl "$@"; }
+  SHAPES_ARG="$SHAPES_FILE"
+  data_arg() { echo "$1"; }
+else
+  echo "[+] No local pyshacl: running pySHACL $PYSHACL_VERSION in $PYTHON_IMAGE"
+  docker volume create oquo-pyshacl >/dev/null
+  docker run --rm -v oquo-pyshacl:/venv "$PYTHON_IMAGE" sh -c \
+    "[ -x /venv/bin/pyshacl ] && /venv/bin/pip show pyshacl | grep -q '^Version: $PYSHACL_VERSION\$' \
+     || { python -m venv /venv && /venv/bin/pip install -q pyshacl==$PYSHACL_VERSION; }"
+  run_pyshacl() {
+    docker run --rm -v oquo-pyshacl:/venv -v "$ROOT:/data:ro" -v "$TMP_DIR:/shapes:ro" \
+      "$PYTHON_IMAGE" /venv/bin/pyshacl "$@"
+  }
+  SHAPES_ARG="/shapes/oquo-shapes.ttl"
+  data_arg() { echo "/data/$1"; }
+fi
+
+failed=0
+for file in "${FILES[@]}"; do
+  echo
+  echo "[+] Validating $file"
+  start=$(date +%s)
+  set +e
+  report="$(run_pyshacl --shacl "$SHAPES_ARG" --shacl-file-format turtle \
+                        --data-file-format turtle --inference owlrl \
+                        --format human "$(data_arg "$file")" 2>&1)"
+  code=$?
+  set -e
+  seconds=$(( $(date +%s) - start ))
+  if [ "$REPORT" = "1" ]; then
+    echo "$report"
+  fi
+  if [ "$code" -eq 0 ]; then
+    echo "    Conforms: True (${seconds} s)"
+  elif [ "$code" -eq 1 ]; then
+    results="$(echo "$report" | grep -m1 -oE 'Results \([0-9]+\)' || true)"
+    echo "    Conforms: False, ${results:-see the report} (${seconds} s)"
+    [ "$REPORT" = "1" ] || echo "    Run with REPORT=1 to see the full report."
+    failed=1
+  else
+    echo "$report" >&2
+    echo "    [!] pySHACL failed with exit code $code" >&2
+    failed=1
+  fi
+done
+
+echo
+if [ "$failed" -eq 0 ]; then
+  echo "[+] All the results conform to the shapes of OQUO"
+else
+  echo "[!] Some results do not conform to the shapes of OQUO"
+fi
+exit "$failed"
