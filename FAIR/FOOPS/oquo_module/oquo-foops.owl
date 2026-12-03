@@ -21,7 +21,7 @@
      xmlns:QualityModel="http://purl.org/net/QualityModel#">
     <owl:Ontology rdf:about="https://purl.org/oquo-foops">
         <owl:versionIRI rdf:resource="https://purl.org/oquo-foops/v1.0.0"/>
-        <owl:imports rdf:resource="https://purl.org/oquo-fair-qm"/>
+        <owl:imports rdf:resource="https://purl.org/oquo-fair-qm/v1.0.1"/>
         <dc:title xml:lang="en">OQUO FOOPS! module</dc:title>
         <dc:description xml:lang="en">OQUO extension module that describes the metrics of FOOPS! (Ontology Pitfall Scanner for FAIR), their raw scales and the conversions of these raw scales into the percentage scale of the OQUO FAIR quality model. Each FOOPS! check is represented as a metric linked to the FAIR subcharacteristic it assesses, whose raw value is the ratio between the passed and run tests of the check. The module also defines the types of issues of non conformity that FOOPS! can report: one ontology level issue per failed check, and one term level issue per term affected by the checks on term labels and definitions.</dc:description>
         <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-10-29</terms:created>
