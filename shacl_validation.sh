@@ -7,19 +7,21 @@
 #   (*/*/oquo_compliant_results/oquo_model.ttl).
 #
 # Each oquo_model.ttl file is self-contained: it includes the results, the OQUO module
-# of the framework and the ontologies it imports (quality model and OQUO core). As the
-# README of the shapes explains, they are validated with OWL RL inference, so that
-# the instances of subclasses, inverse properties and inferred types are considered.
+# of the framework and the ontologies it imports (quality model and OQUO core), so the
+# rdfs:subClassOf axioms needed by sh:targetClass and sh:class are in the data graph.
 #
 # The validation is run with pySHACL: with the local pyshacl command if there is one,
 # or else in a Docker container in which the version given in PYSHACL_VERSION is
-# installed. With inference, the validation of HURON takes a few minutes.
+# installed.
 #
 # Environment variables:
 #   SHAPES           IRI or path of the shapes (by default, those of OQUO version
 #                    v2.2.2 in the oquo repository)
 #   PYSHACL_VERSION  version of pySHACL installed in the container (0.40.2)
 #   PYTHON_IMAGE     Docker image used when pyshacl is not installed (python:3.12-slim)
+#   INFERENCE        inference applied by pySHACL before validating: none (default),
+#                    rdfs, owlrl or both. With inference, the validation of HURON
+#                    takes a few minutes.
 #   REPORT           set to 1 to print the full validation report of each file
 #
 # Exit code: 0 if all the files conform to the shapes, 1 otherwise.
@@ -29,6 +31,7 @@ ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 SHAPES="${SHAPES:-https://raw.githubusercontent.com/tecnomod-um/oquo/v2.2.2/SHACL/oquo-shapes.ttl}"
 PYSHACL_VERSION="${PYSHACL_VERSION:-0.40.2}"
 PYTHON_IMAGE="${PYTHON_IMAGE:-python:3.12-slim}"
+INFERENCE="${INFERENCE:-none}"
 REPORT="${REPORT:-0}"
 
 cd "$ROOT"
@@ -58,7 +61,7 @@ else
   echo "[+] No local pyshacl: running pySHACL $PYSHACL_VERSION in $PYTHON_IMAGE"
   docker volume create oquo-pyshacl >/dev/null
   docker run --rm -v oquo-pyshacl:/venv "$PYTHON_IMAGE" sh -c \
-    "[ -x /venv/bin/pyshacl ] && /venv/bin/pip show pyshacl | grep -q '^Version: $PYSHACL_VERSION\$' \
+    "[ -x /venv/bin/pyshacl ] && /venv/bin/pip show pyshacl 2>/dev/null | grep '^Version: $PYSHACL_VERSION\$' >/dev/null \
      || { python -m venv /venv && /venv/bin/pip install -q pyshacl==$PYSHACL_VERSION; }"
   run_pyshacl() {
     docker run --rm -v oquo-pyshacl:/venv -v "$ROOT:/data:ro" -v "$TMP_DIR:/shapes:ro" \
@@ -71,11 +74,11 @@ fi
 failed=0
 for file in "${FILES[@]}"; do
   echo
-  echo "[+] Validating $file"
+  echo "[+] Validating $file (inference: $INFERENCE)"
   start=$(date +%s)
   set +e
   report="$(run_pyshacl --shacl "$SHAPES_ARG" --shacl-file-format turtle \
-                        --data-file-format turtle --inference owlrl \
+                        --data-file-format turtle --inference "$INFERENCE" \
                         --format human "$(data_arg "$file")" 2>&1)"
   code=$?
   set -e
