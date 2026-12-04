@@ -1,0 +1,31 @@
+[+] Installing OQuaRE-KG and its dependencies (only the first time)
+Graph loaded from /data/monarch-pheno.ttl (turtle) with 58457 triples
+Annotation richness metric = 2.492724679029957
+Basic provenance metric = 0.0
+Classes per instance metric = 1.0
+Compatible datatype metric = 1.0
+Deprecated terms metric = 0.0
+Dereferenceable uris metric = 0.3359608589290568
+Descriptions per instance metric = 0.2781740370898716
+Different serialisation formats metric = set()
+Entities with no type metric = 0.0
+Evidence metric = 0.0
+Extensional conciseness metric = 0.0
+Human readable license metric = False
+Instances with multiple types metric = 0.0
+Instances with no description metric = 0.7218259629101283
+Instances with no name metric = 0.6964336661911555
+Instances with no synonyms metric = 0.7483594864479315
+Machine license metric = False
+Misplaced class property metric = 0.0
+Misused properties metric = 0.0
+Multiple languages metric = 0.0
+Names per instance metric = 0.3035663338088445
+Relations per node metric = 14.098430813124109
+Reuse terms metric = 0.8611111111111112
+Synonyms per instance metric = 1.910984308131241
+Traceability of the data metric = 0.9663338088445078
+Usage of undefined terms metric = 0.0006187217935652934
+Used vocabularies metric = 0.0
+Valid format metric = True
+OQuaRE-KG results CSV saved in /data/results/oquareKG_results.csv

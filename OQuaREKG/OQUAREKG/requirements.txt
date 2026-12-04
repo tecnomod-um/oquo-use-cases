@@ -1,0 +1,14 @@
+# OQuaRE-KG and its dependencies, pinned so that the evaluation can be reproduced.
+# Resolved for Python 3.12 (python:3.12-slim) with: pip install oquarekg==0.1.1
+oquarekg==0.1.1
+certifi==2026.11.20
+charset-normalizer==3.5.3
+idna==3.21
+numpy==2.5.5
+pandas==3.1.2
+pyparsing==3.3.3
+python-dateutil==4.0.0
+rdflib==7.6.0
+requests==2.34.2
+tzdata==2026.6
+urllib3==2.8.0

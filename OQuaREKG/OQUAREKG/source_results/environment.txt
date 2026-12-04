@@ -1,0 +1,8 @@
+date: 2026-12-04T13:24:40Z
+graph: https://purl.org/oquo-oquarekg/graphs/monarch-pheno/v1.0.0
+graph sha256: e0645ae2c44a56daf48cdd97deae3fd16be50684224270823eafebf607967113
+graph triples: 58457
+domain URI: https://monarchinitiative.org/
+OQuaRE-KG: oquarekg 0.1.1
+Python: Python 3.12.16 (python@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016)
+requirements sha256: 98e7e785c6cc95f11fb3a297ed8498722d757e12383b01d69a80bfcb1fdd8cdc
