@@ -45,7 +45,7 @@ PY
   echo "date: $(date -u +%Y-%m-%dT%H:%M:%SZ)"
   echo "ontology: $ontology_source"
   echo "ontology sha256: $ontology_sha256"
-  echo "ontoportal_docker commit: $(git -C "$ONTOPORTAL/ontoportal_docker" rev-parse HEAD)"
+  echo "ontoportal_docker commit: $(grep -oE '[0-9a-f]{40}' "$ONTOPORTAL/ontoportal_docker/UPSTREAM.md" | head -1)"
   echo "O'FAIRe commit: $(grep -E '^FAIRNESS_COMMIT=' "$ONTOPORTAL/ontoportal.env" | cut -d= -f2)"
   echo "images:"
   (cd "$SERVICES" && docker compose config --images) | sort -u | while read -r image; do

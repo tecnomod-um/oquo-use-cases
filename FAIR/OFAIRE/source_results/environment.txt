@@ -1,7 +1,7 @@
-date: 2026-12-06T14:52:09Z
+date: 2026-12-06T15:19:36Z
 ontology: https://purl.org/oquo-core/v2.2.2
 ontology sha256: 48d799dc3c2a85e2990a59fc6dcee3b6ba12892725802f3ab734869663febf17
-ontoportal_docker commit: 5b6f24ada9f2e6ec53e50c38a00030c3c3e6c714
+ontoportal_docker commit: da4f2a6c9ee3be691d279d34f20088f660775bc8
 O'FAIRe commit: 24def6b4b01fb7690e938adfc8477d6436c3cc1f
 images:
   agroportal/fairness:oquo-24def6b -> built locally
