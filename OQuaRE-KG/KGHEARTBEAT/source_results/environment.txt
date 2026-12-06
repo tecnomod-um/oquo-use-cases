@@ -1,0 +1,10 @@
+date: 2026-12-06T22:57:57Z
+graph: https://purl.org/oquo-oquarekg/graphs/monarch-pheno/v1.0.0
+graph sha256: e0645ae2c44a56daf48cdd97deae3fd16be50684224270823eafebf607967113
+graph triples (Virtuoso): 58457
+KGHeartBeat: 2.0 (copied in KGHeartBeat-2.0), with the fix of manager.py line 152 (kg.fairness = fairness.fairness)
+Virtuoso: This Docker image is using the following version of Virtuoso:
+unknown (openlink/virtuoso-opensource-7@sha256:e7a5cd1915569d70d8363503dc62f6bf818b485f1501b230c7608cde8528c72d)
+SPARQL proxy: nginx:1.27-alpine (nginx@sha256:65645c7bb6a0661892a8b03b89d0743208a18dd2f3f17a54ef4b76fb8e2f2a10), adds default-graph-uri=https://purl.org/oquo-oquarekg/graphs/monarch-pheno/v1.0.0
+Python: Python 3.10.22 (python@sha256:c10791e6f69086d5216f7b5d3b839929c454e24305867ed9bc5152f0355b5423)
+requirements sha256: 67583b0ff92159938d3da2bbf71a6d08cab191ac892869dbfd66351e50d00b94

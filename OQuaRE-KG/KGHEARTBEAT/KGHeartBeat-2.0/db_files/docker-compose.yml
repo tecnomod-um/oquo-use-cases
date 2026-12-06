@@ -1,0 +1,20 @@
+version: '3'
+services:
+  mongodb:
+    image: 'mongo'
+    container_name: 'KGHeartbeat-Data'
+    environment: 
+      - MONGO_INITDB_ROOT_USERNAME=${DB_USERNAME}
+      - MONGO_INITDB_ROOT_PASSWORD=${DB_PASSWORD}
+    volumes:
+      - ./data:/data/db
+      - ./docker-entrypoint-initdb.d/mongo-init.js:/docker-entrypoint-initdb.d/mongo-init.js:ro
+    deploy:
+        resources:
+          limits:
+            memory: 4G  # Limit MongoDB to 4GB RAM
+
+    ports:
+     - '27017-27019:27017-27019'
+
+    restart: always
