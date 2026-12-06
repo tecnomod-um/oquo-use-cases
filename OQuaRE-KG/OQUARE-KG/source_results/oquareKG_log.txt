@@ -1,4 +1,3 @@
-[+] Installing OQuaRE-KG and its dependencies (only the first time)
 Graph loaded from /data/monarch-pheno.ttl (turtle) with 58457 triples
 Annotation richness metric = 2.492724679029957
 Basic provenance metric = 0.0

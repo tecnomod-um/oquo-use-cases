@@ -42,6 +42,7 @@ def generate_oquo_observation(ontology_iri, question_id, question, timestamp):
 
     oquo_observation = {}
     oquo_observation['sourceDocumentIRI'] = ontology_iri
+    oquo_observation['sourceDocumentTypeIRI'] = 'http://www.w3.org/2002/07/owl#Ontology'
     oquo_observation['featureOfInterestIRI'] = ontology_iri
     oquo_observation['featureOfInterestTypeIRI'] = 'http://www.w3.org/2002/07/owl#Ontology'
     oquo_observation['metricUsedIRI'] = oquo_metric_iri

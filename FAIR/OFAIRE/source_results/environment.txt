@@ -1,15 +1,15 @@
-date: 2026-11-25T14:13:09Z
+date: 2026-12-06T14:52:09Z
 ontology: https://purl.org/oquo-core/v2.2.2
 ontology sha256: 48d799dc3c2a85e2990a59fc6dcee3b6ba12892725802f3ab734869663febf17
-ontoportal_docker commit: 9075cbaee07edd59ad514ccd511b7aafa3641aeb
+ontoportal_docker commit: 5b6f24ada9f2e6ec53e50c38a00030c3c3e6c714
 O'FAIRe commit: 24def6b4b01fb7690e938adfc8477d6436c3cc1f
 images:
   agroportal/fairness:oquo-24def6b -> built locally
-  agroportal/ncbo_cron:master -> agroportal/ncbo_cron@sha256:c3ed2f4ca9e9ce9951934f547dc8f682729d6f398f4ba2f9d27fb0225ccfbc28
-  agroportal/ontologies_api:master -> agroportal/ontologies_api@sha256:4a29c11da7888683d1690e959ce6be79c94a5187cbe39029312f8a6a43a710b5
+  agroportal/ncbo_cron:master -> agroportal/ncbo_cron@sha256:2c26a3d8b35e9a98e620f13142eae93a095f27638e6ba5a985f8ced44af51506
+  agroportal/ontologies_api:master -> agroportal/ontologies_api@sha256:4e49407af452ea095d45a7a7cca7cd4b6350fde7b6f46c290177ad9adb0eba5f
   nginx:1.27-alpine -> nginx@sha256:65645c7bb6a0661892a8b03b89d0743208a18dd2f3f17a54ef4b76fb8e2f2a10
   ontoportal/mgrep-ncbo:0.1 -> ontoportal/mgrep-ncbo@sha256:c5499148deff2a1c548fb19247e3d60f7e1f17ebb60f1e4035c25cba56d1a5a2
-  redis -> redis@sha256:ca1cb6df9313d0186b68f19b60fc2802e0c76e8542b2c05650b560e7bbb3cc8f
+  redis -> redis@sha256:0bcd6f821eb9c2f05eb90b2442f3dde12785a76d006f57b1c524a2ced486ff96
   services-foops -> built locally
   services-oquo-instance-creator -> built locally
   services-to-oquo-converter -> built locally

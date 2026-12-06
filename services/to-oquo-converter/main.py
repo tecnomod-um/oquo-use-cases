@@ -11,10 +11,12 @@ from fastapi import FastAPI
 
 import foops
 import ofaire
+import oquarekg
 
 app = FastAPI(title="To OQUO converter")
 app.include_router(foops.router)
 app.include_router(ofaire.router)
+app.include_router(oquarekg.router)
 
 if __name__ == '__main__':
     uvicorn.run(app, host="0.0.0.0", port=8001)

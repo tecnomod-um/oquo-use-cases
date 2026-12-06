@@ -1,407 +1,391 @@
-<https://purl.org/oquo-data/evaluation-9e6b9079-5b53-401d-adbd-bf264503420a>
-        a       <http://www.w3.org/ns/prov#Activity> , <http://purl.org/net/EvaluationResult#Evaluation> ;
-        <http://purl.org/net/EvaluationResult#evaluatedSubject>
+<https://purl.org/oquo-data/observation-972bd471-d3cb-4cb5-9846-f4a4918c3ff1>
+        a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Observation> ;
+        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasMeasurement>
+                <https://purl.org/oquo-data/metric-812f09ed-09a3-4046-830b-387526e8eab8> ;
+        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#ofEntity>
                 <https://purl.org/oquo-core/v2.2.2> ;
-        <http://purl.org/net/EvaluationResult#inputData>
-                <https://purl.org/oquo-core/v2.2.2> ;
-        <http://purl.org/net/EvaluationResult#producedQualityValue>
-                <https://purl.org/oquo-data/qualityValue-32a02a1f-3374-444f-af9b-15e1464ab662> ;
         <http://www.w3.org/2006/time#hasTime>
-                <https://purl.org/oquo-data/instant-2008649d-f258-4e22-a280-f8e6fdad36ea> ;
-        <http://www.w3.org/ns/prov#generated>
-                <https://purl.org/oquo-data/qualityValue-32a02a1f-3374-444f-af9b-15e1464ab662> ;
-        <http://www.w3.org/ns/prov#wasAssociatedWith>
+                <https://purl.org/oquo-data/instant-bb4c4641-c68f-42ef-b077-62cf23ac0eda> .
+
+<https://purl.org/oquo-data/qualityValue-d4ee5230-2773-401b-b868-5e5a67fddc78>
+        a       <http://www.w3.org/ns/prov#Entity> , <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#MeasuredValue> , <http://purl.org/net/EvaluationResult#QualityValue> ;
+        <http://purl.org/net/EvaluationResult#forMeasure>
+                <https://purl.org/oquo-data/metric-812f09ed-09a3-4046-830b-387526e8eab8> ;
+        <http://purl.org/net/EvaluationResult#hasLiteralValue>
+                "17.10144927536232"^^<http://www.w3.org/2001/XMLSchema#double> ;
+        <http://purl.org/net/EvaluationResult#isMeasuredOnScale>
+                <https://purl.org/oquo-oquare#AttributeRichnessMetricScale> ;
+        <http://purl.org/net/EvaluationResult#obtainedFrom>
+                <https://purl.org/oquo-data/evaluation-188bc302-aaea-4757-a684-0aa9689ac11e> ;
+        <http://www.w3.org/ns/prov#wasAttributedTo>
                 <https://purl.org/oquo-oquare#oquare-software-agent> ;
-        <https://purl.org/oquo#hasObservation>
-                <https://purl.org/oquo-data/observation-5ed6a73c-8281-4b31-b963-60a10241cadd> .
+        <http://www.w3.org/ns/prov#wasGeneratedBy>
+                <https://purl.org/oquo-data/evaluation-188bc302-aaea-4757-a684-0aa9689ac11e> .
 
 <https://purl.org/oquo-oquare#DepthOfSubsumptionHierarchyMetricScale>
         a       <https://purl.org/oquo#RawScale> ;
         <http://purl.org/net/QualityModel#hasRankigFunction>
                 <http://purl.org/net/QualityModel#LowerBest> .
 
+<https://purl.org/oquo-data/qualityValue-126e3d58-3c39-426d-b88b-dc56749f6dee>
+        a       <http://www.w3.org/ns/prov#Entity> , <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#MeasuredValue> , <http://purl.org/net/EvaluationResult#QualityValue> ;
+        <http://purl.org/net/EvaluationResult#forMeasure>
+                <https://purl.org/oquo-data/metric-750ce77b-3bd9-4500-8a25-748fde9e3f98> ;
+        <http://purl.org/net/EvaluationResult#hasLiteralValue>
+                "0.17380352644836272"^^<http://www.w3.org/2001/XMLSchema#double> ;
+        <http://purl.org/net/EvaluationResult#isMeasuredOnScale>
+                <https://purl.org/oquo-oquare#PropertiesRichnessMetricScale> ;
+        <http://purl.org/net/EvaluationResult#obtainedFrom>
+                <https://purl.org/oquo-data/evaluation-7ba7a686-6ac5-46ef-b87a-94a048b9ac52> ;
+        <http://www.w3.org/ns/prov#wasAttributedTo>
+                <https://purl.org/oquo-oquare#oquare-software-agent> ;
+        <http://www.w3.org/ns/prov#wasGeneratedBy>
+                <https://purl.org/oquo-data/evaluation-7ba7a686-6ac5-46ef-b87a-94a048b9ac52> .
+
+<https://purl.org/oquo-data/instant-fa0b6409-c461-4464-8c0a-e17ae999b545>
+        a       <http://www.w3.org/2006/time#Instant> ;
+        <http://www.w3.org/2006/time#inXSDDateTime>
+                "2026-12-06T14:53:21.559Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+
 <https://purl.org/oquo-oquare#AnnotationRichnessMetricScale>
         a       <https://purl.org/oquo#RawScale> ;
         <http://purl.org/net/QualityModel#hasRankigFunction>
                 <http://purl.org/net/QualityModel#HigherBest> .
 
-<https://purl.org/oquo-data/evaluation-a99bb98e-dc44-44c0-84b5-ed5dca6734ed>
-        a       <http://www.w3.org/ns/prov#Activity> , <http://purl.org/net/EvaluationResult#Evaluation> ;
-        <http://purl.org/net/EvaluationResult#evaluatedSubject>
-                <https://purl.org/oquo-core/v2.2.2> ;
-        <http://purl.org/net/EvaluationResult#inputData>
-                <https://purl.org/oquo-core/v2.2.2> ;
-        <http://purl.org/net/EvaluationResult#producedQualityValue>
-                <https://purl.org/oquo-data/qualityValue-3943b047-5e49-48a9-a25a-dfd29ae44d23> ;
-        <http://www.w3.org/2006/time#hasTime>
-                <https://purl.org/oquo-data/instant-6d4135e5-7110-4734-b153-9f32a5bf0344> ;
-        <http://www.w3.org/ns/prov#generated>
-                <https://purl.org/oquo-data/qualityValue-3943b047-5e49-48a9-a25a-dfd29ae44d23> ;
-        <http://www.w3.org/ns/prov#wasAssociatedWith>
+<https://purl.org/oquo-data/qualityValue-a6b788d9-d551-48f6-a9b7-ed4bf669c438>
+        a       <http://www.w3.org/ns/prov#Entity> , <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#MeasuredValue> , <http://purl.org/net/EvaluationResult#QualityValue> ;
+        <http://purl.org/net/EvaluationResult#forMeasure>
+                <https://purl.org/oquo-data/metric-c42de99c-efdb-40c3-b8b6-c94b43ed61be> ;
+        <http://purl.org/net/EvaluationResult#hasLiteralValue>
+                "1.826086956521739"^^<http://www.w3.org/2001/XMLSchema#double> ;
+        <http://purl.org/net/EvaluationResult#isMeasuredOnScale>
+                <https://purl.org/oquo-oquare#AnnotationRichnessMetricScale> ;
+        <http://purl.org/net/EvaluationResult#obtainedFrom>
+                <https://purl.org/oquo-data/evaluation-c6cd6426-853a-4c9c-a1c3-7d5c75a3e8b7> ;
+        <http://www.w3.org/ns/prov#wasAttributedTo>
                 <https://purl.org/oquo-oquare#oquare-software-agent> ;
-        <https://purl.org/oquo#hasObservation>
-                <https://purl.org/oquo-data/observation-4102487f-ea38-489f-9b04-cc39fa38905e> .
-
-<https://purl.org/oquo-data/instant-402d99fc-6d4f-4edb-a037-78e789f8ea6e>
-        a       <http://www.w3.org/2006/time#Instant> ;
-        <http://www.w3.org/2006/time#inXSDDateTime>
-                "2026-11-25T14:12:34.49Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-
-<https://purl.org/oquo-data/evaluation-911dfb82-af2d-40a5-8d06-db2bb5972adb>
-        a       <http://www.w3.org/ns/prov#Activity> , <http://purl.org/net/EvaluationResult#Evaluation> ;
-        <http://purl.org/net/EvaluationResult#evaluatedSubject>
-                <https://purl.org/oquo-core/v2.2.2> ;
-        <http://purl.org/net/EvaluationResult#inputData>
-                <https://purl.org/oquo-core/v2.2.2> ;
-        <http://purl.org/net/EvaluationResult#producedQualityValue>
-                <https://purl.org/oquo-data/qualityValue-6828a8c1-dd2d-457a-860d-da2cec05d4e8> ;
-        <http://www.w3.org/2006/time#hasTime>
-                <https://purl.org/oquo-data/instant-281f31ae-b559-4798-94d5-9ac747470437> ;
-        <http://www.w3.org/ns/prov#generated>
-                <https://purl.org/oquo-data/qualityValue-6828a8c1-dd2d-457a-860d-da2cec05d4e8> ;
-        <http://www.w3.org/ns/prov#wasAssociatedWith>
-                <https://purl.org/oquo-oquare#oquare-software-agent> ;
-        <https://purl.org/oquo#hasObservation>
-                <https://purl.org/oquo-data/observation-e44387ba-abf7-49bd-b394-442acb180d8c> .
+        <http://www.w3.org/ns/prov#wasGeneratedBy>
+                <https://purl.org/oquo-data/evaluation-c6cd6426-853a-4c9c-a1c3-7d5c75a3e8b7> .
 
 <http://purl.org/net/QualityModel#HigherBest>
         a       <http://purl.org/net/QualityModel#RankingFunction> .
 
-<https://purl.org/oquo-data/instant-a8e7a722-992f-423b-bffa-3af203c8a7ff>
-        a       <http://www.w3.org/2006/time#Instant> ;
-        <http://www.w3.org/2006/time#inXSDDateTime>
-                "2026-11-25T14:12:34.49Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-
-<https://purl.org/oquo-data/observation-09b0fcbb-a4a5-4a64-b8cb-7ffd303d9f4d>
+<https://purl.org/oquo-data/observation-19b3176f-ed86-411a-948b-ed6a48b3446f>
         a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Observation> ;
         <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasMeasurement>
-                <https://purl.org/oquo-data/metric-26759ac4-1960-4082-9089-30d0b2d3de13> ;
+                <https://purl.org/oquo-data/metric-e733cb3d-1e90-4924-ba3a-8a2d70ed7969> ;
         <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#ofEntity>
                 <https://purl.org/oquo-core/v2.2.2> ;
         <http://www.w3.org/2006/time#hasTime>
-                <https://purl.org/oquo-data/instant-402d99fc-6d4f-4edb-a037-78e789f8ea6e> .
+                <https://purl.org/oquo-data/instant-091cccad-dae2-4446-b8a4-7a6fa63954b1> .
+
+<https://purl.org/oquo-data/evaluation-83960c2a-eab8-4e18-9291-010da5aa9a0c>
+        a       <http://www.w3.org/ns/prov#Activity> , <http://purl.org/net/EvaluationResult#Evaluation> ;
+        <http://purl.org/net/EvaluationResult#evaluatedSubject>
+                <https://purl.org/oquo-core/v2.2.2> ;
+        <http://purl.org/net/EvaluationResult#inputData>
+                <https://purl.org/oquo-core/v2.2.2> ;
+        <http://purl.org/net/EvaluationResult#producedQualityValue>
+                <https://purl.org/oquo-data/qualityValue-5dbb3455-df8f-4e49-96a0-bcaaff5f0ef9> ;
+        <http://www.w3.org/2006/time#hasTime>
+                <https://purl.org/oquo-data/instant-1fa6432b-0a24-4ec1-b9da-5c13ab31df53> ;
+        <http://www.w3.org/ns/prov#generated>
+                <https://purl.org/oquo-data/qualityValue-5dbb3455-df8f-4e49-96a0-bcaaff5f0ef9> ;
+        <http://www.w3.org/ns/prov#wasAssociatedWith>
+                <https://purl.org/oquo-oquare#oquare-software-agent> ;
+        <https://purl.org/oquo#hasObservation>
+                <https://purl.org/oquo-data/observation-d8e19cdc-da13-4c73-aaa0-9f3678e245a0> .
+
+<https://purl.org/oquo-data/evaluation-419df53c-e2a1-4e95-b042-8edf48b21992>
+        a       <http://www.w3.org/ns/prov#Activity> , <http://purl.org/net/EvaluationResult#Evaluation> ;
+        <http://purl.org/net/EvaluationResult#evaluatedSubject>
+                <https://purl.org/oquo-core/v2.2.2> ;
+        <http://purl.org/net/EvaluationResult#inputData>
+                <https://purl.org/oquo-core/v2.2.2> ;
+        <http://purl.org/net/EvaluationResult#producedQualityValue>
+                <https://purl.org/oquo-data/qualityValue-ec1bf0e1-74ed-4f9a-bba2-6558efc4ea82> ;
+        <http://www.w3.org/2006/time#hasTime>
+                <https://purl.org/oquo-data/instant-091cccad-dae2-4446-b8a4-7a6fa63954b1> ;
+        <http://www.w3.org/ns/prov#generated>
+                <https://purl.org/oquo-data/qualityValue-ec1bf0e1-74ed-4f9a-bba2-6558efc4ea82> ;
+        <http://www.w3.org/ns/prov#wasAssociatedWith>
+                <https://purl.org/oquo-oquare#oquare-software-agent> ;
+        <https://purl.org/oquo#hasObservation>
+                <https://purl.org/oquo-data/observation-19b3176f-ed86-411a-948b-ed6a48b3446f> .
+
+<https://purl.org/oquo-data/metric-3a3fa9f9-e1be-4b21-8292-3f0120fbe7b2>
+        a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Measurement> , <https://purl.org/oquo-oquare#NumberOfChildrenClassesMetric> ;
+        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasValue>
+                <https://purl.org/oquo-data/qualityValue-747204c5-ac3d-4d52-ae35-7ffc8193340f> ;
+        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#measurementFor>
+                <https://purl.org/oquo-data/observation-36f96a3d-9cc7-44a5-9229-e8a737ff3e19> ;
+        <http://purl.org/net/QualityModel#hasScale>
+                <https://purl.org/oquo-oquare#NumberOfChildrenClassesMetricScale> .
+
+<https://purl.org/oquo-data/metric-c42de99c-efdb-40c3-b8b6-c94b43ed61be>
+        a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Measurement> , <https://purl.org/oquo-oquare#AnnotationRichnessMetric> ;
+        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasValue>
+                <https://purl.org/oquo-data/qualityValue-a6b788d9-d551-48f6-a9b7-ed4bf669c438> ;
+        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#measurementFor>
+                <https://purl.org/oquo-data/observation-6a503387-0002-41b5-8446-ae8d49c6eab1> ;
+        <http://purl.org/net/QualityModel#hasScale>
+                <https://purl.org/oquo-oquare#AnnotationRichnessMetricScale> .
 
 <https://purl.org/oquo-oquare#PropertiesRichnessMetricScale>
         a       <https://purl.org/oquo#RawScale> ;
         <http://purl.org/net/QualityModel#hasRankigFunction>
                 <http://purl.org/net/QualityModel#HigherBest> .
 
-<https://purl.org/oquo-data/metric-307b76fc-b7cb-4ac5-968c-a850a128b8cf>
-        a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Measurement> , <https://purl.org/oquo-oquare#NumberOfAncestorClassesMetric> ;
-        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasValue>
-                <https://purl.org/oquo-data/qualityValue-6828a8c1-dd2d-457a-860d-da2cec05d4e8> ;
-        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#measurementFor>
-                <https://purl.org/oquo-data/observation-e44387ba-abf7-49bd-b394-442acb180d8c> ;
-        <http://purl.org/net/QualityModel#hasScale>
-                <https://purl.org/oquo-oquare#NumberOfAncestorClassesMetricScale> .
-
-<https://purl.org/oquo-data/observation-fe6ba473-1524-4101-a837-306cfcfcbd25>
-        a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Observation> ;
-        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasMeasurement>
-                <https://purl.org/oquo-data/metric-e807f113-612a-4105-b7d8-f1560d10176c> ;
-        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#ofEntity>
-                <https://purl.org/oquo-core/v2.2.2> ;
-        <http://www.w3.org/2006/time#hasTime>
-                <https://purl.org/oquo-data/instant-69a3685b-5404-4cb4-956a-f539cb23a656> .
-
-<https://purl.org/oquo-data/evaluation-6b1209aa-17ac-4ac3-ae91-c41f487443fd>
+<https://purl.org/oquo-data/evaluation-cb300884-cbbb-4110-b730-0194367fc984>
         a       <http://www.w3.org/ns/prov#Activity> , <http://purl.org/net/EvaluationResult#Evaluation> ;
         <http://purl.org/net/EvaluationResult#evaluatedSubject>
                 <https://purl.org/oquo-core/v2.2.2> ;
         <http://purl.org/net/EvaluationResult#inputData>
                 <https://purl.org/oquo-core/v2.2.2> ;
         <http://purl.org/net/EvaluationResult#producedQualityValue>
-                <https://purl.org/oquo-data/qualityValue-720c7538-040b-4756-9c18-e5f8d1c776ae> ;
+                <https://purl.org/oquo-data/qualityValue-6c31d880-c08f-4b64-8b0c-592200d59f72> ;
         <http://www.w3.org/2006/time#hasTime>
-                <https://purl.org/oquo-data/instant-dc3df762-b04d-4414-81a0-dfc4e8de4c0e> ;
+                <https://purl.org/oquo-data/instant-975ca745-2301-4f6a-b1de-b9a630182145> ;
         <http://www.w3.org/ns/prov#generated>
-                <https://purl.org/oquo-data/qualityValue-720c7538-040b-4756-9c18-e5f8d1c776ae> ;
+                <https://purl.org/oquo-data/qualityValue-6c31d880-c08f-4b64-8b0c-592200d59f72> ;
         <http://www.w3.org/ns/prov#wasAssociatedWith>
                 <https://purl.org/oquo-oquare#oquare-software-agent> ;
         <https://purl.org/oquo#hasObservation>
-                <https://purl.org/oquo-data/observation-7076b66b-06e9-475c-89ef-1c401f28eac7> .
+                <https://purl.org/oquo-data/observation-60c55edc-8434-440a-9105-0b742397b61e> .
 
-<https://purl.org/oquo-data/instant-7da2f558-e2ca-4ae8-8b73-90eba3e07d91>
-        a       <http://www.w3.org/2006/time#Instant> ;
-        <http://www.w3.org/2006/time#inXSDDateTime>
-                "2026-11-25T14:12:34.49Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-
-<https://purl.org/oquo-data/observation-e44387ba-abf7-49bd-b394-442acb180d8c>
+<https://purl.org/oquo-data/observation-e5ce3719-5126-4291-9c10-4ba4a1240b60>
         a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Observation> ;
         <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasMeasurement>
-                <https://purl.org/oquo-data/metric-307b76fc-b7cb-4ac5-968c-a850a128b8cf> ;
+                <https://purl.org/oquo-data/metric-30563d71-cf6a-4885-84fd-32fd305e8ef0> ;
         <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#ofEntity>
                 <https://purl.org/oquo-core/v2.2.2> ;
         <http://www.w3.org/2006/time#hasTime>
-                <https://purl.org/oquo-data/instant-281f31ae-b559-4798-94d5-9ac747470437> .
+                <https://purl.org/oquo-data/instant-9c249ada-281c-420c-9546-0a23e817b30b> .
 
-<https://purl.org/oquo-data/metric-87bd974b-083b-4021-b3d3-9f12b5421bdc>
+<https://purl.org/oquo-data/qualityValue-340f8715-0ef0-4839-bdf5-b58b56d44ff9>
+        a       <http://www.w3.org/ns/prov#Entity> , <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#MeasuredValue> , <http://purl.org/net/EvaluationResult#QualityValue> ;
+        <http://purl.org/net/EvaluationResult#forMeasure>
+                <https://purl.org/oquo-data/metric-30563d71-cf6a-4885-84fd-32fd305e8ef0> ;
+        <http://purl.org/net/EvaluationResult#hasLiteralValue>
+                "0.7391304347826086"^^<http://www.w3.org/2001/XMLSchema#double> ;
+        <http://purl.org/net/EvaluationResult#isMeasuredOnScale>
+                <https://purl.org/oquo-oquare#AncestorsPerClassMetricScale> ;
+        <http://purl.org/net/EvaluationResult#obtainedFrom>
+                <https://purl.org/oquo-data/evaluation-73e6df9a-d6f5-4ffd-b27e-0a989c2ff405> ;
+        <http://www.w3.org/ns/prov#wasAttributedTo>
+                <https://purl.org/oquo-oquare#oquare-software-agent> ;
+        <http://www.w3.org/ns/prov#wasGeneratedBy>
+                <https://purl.org/oquo-data/evaluation-73e6df9a-d6f5-4ffd-b27e-0a989c2ff405> .
+
+<https://purl.org/oquo-data/qualityValue-7194d0bd-4a82-479e-a4c1-842a111cc587>
+        a       <http://www.w3.org/ns/prov#Entity> , <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#MeasuredValue> , <http://purl.org/net/EvaluationResult#QualityValue> ;
+        <http://purl.org/net/EvaluationResult#forMeasure>
+                <https://purl.org/oquo-data/metric-678f43b8-33ca-4d63-b326-5f535ab3d271> ;
+        <http://purl.org/net/EvaluationResult#hasLiteralValue>
+                "5.753623188405797"^^<http://www.w3.org/2001/XMLSchema#double> ;
+        <http://purl.org/net/EvaluationResult#isMeasuredOnScale>
+                <https://purl.org/oquo-oquare#ResponseForAClassMetricScale> ;
+        <http://purl.org/net/EvaluationResult#obtainedFrom>
+                <https://purl.org/oquo-data/evaluation-eba72af1-31c0-431d-8bf0-0f37d944be89> ;
+        <http://www.w3.org/ns/prov#wasAttributedTo>
+                <https://purl.org/oquo-oquare#oquare-software-agent> ;
+        <http://www.w3.org/ns/prov#wasGeneratedBy>
+                <https://purl.org/oquo-data/evaluation-eba72af1-31c0-431d-8bf0-0f37d944be89> .
+
+<https://purl.org/oquo-data/metric-30563d71-cf6a-4885-84fd-32fd305e8ef0>
         a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Measurement> , <https://purl.org/oquo-oquare#AncestorsPerClassMetric> ;
         <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasValue>
-                <https://purl.org/oquo-data/qualityValue-e81426db-e904-4ab3-ac94-bafb4cb17acd> ;
+                <https://purl.org/oquo-data/qualityValue-340f8715-0ef0-4839-bdf5-b58b56d44ff9> ;
         <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#measurementFor>
-                <https://purl.org/oquo-data/observation-ebdd060b-c6d5-43f3-8a5a-84db2eef6d24> ;
+                <https://purl.org/oquo-data/observation-e5ce3719-5126-4291-9c10-4ba4a1240b60> ;
         <http://purl.org/net/QualityModel#hasScale>
                 <https://purl.org/oquo-oquare#AncestorsPerClassMetricScale> .
 
 <https://purl.org/oquo-oquare#oquare-software-agent>
         a       <http://www.w3.org/ns/prov#SoftwareAgent> .
 
-<https://purl.org/oquo-data/qualityValue-934d35ce-cdf7-4022-8edd-156d73ec5dec>
-        a       <http://www.w3.org/ns/prov#Entity> , <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#MeasuredValue> , <http://purl.org/net/EvaluationResult#QualityValue> ;
-        <http://purl.org/net/EvaluationResult#forMeasure>
-                <https://purl.org/oquo-data/metric-4f4b8a19-e884-412d-b438-de93fb37caf3> ;
-        <http://purl.org/net/EvaluationResult#hasLiteralValue>
-                "0.057971014492753624"^^<http://www.w3.org/2001/XMLSchema#double> ;
-        <http://purl.org/net/EvaluationResult#isMeasuredOnScale>
-                <https://purl.org/oquo-oquare#ClassRichnessMetricScale> ;
-        <http://purl.org/net/EvaluationResult#obtainedFrom>
-                <https://purl.org/oquo-data/evaluation-5da99b7a-0f7b-4e51-9708-fbde936b9dda> ;
-        <http://www.w3.org/ns/prov#wasAttributedTo>
-                <https://purl.org/oquo-oquare#oquare-software-agent> ;
-        <http://www.w3.org/ns/prov#wasGeneratedBy>
-                <https://purl.org/oquo-data/evaluation-5da99b7a-0f7b-4e51-9708-fbde936b9dda> .
-
 <https://purl.org/oquo-oquare#ClassRichnessMetricScale>
         a       <https://purl.org/oquo#RawScale> ;
         <http://purl.org/net/QualityModel#hasRankigFunction>
                 <http://purl.org/net/QualityModel#HigherBest> .
 
-<https://purl.org/oquo-data/qualityValue-b72dfe31-142d-40ff-a6e6-dc9ec26b2961>
-        a       <http://www.w3.org/ns/prov#Entity> , <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#MeasuredValue> , <http://purl.org/net/EvaluationResult#QualityValue> ;
-        <http://purl.org/net/EvaluationResult#forMeasure>
-                <https://purl.org/oquo-data/metric-e3e80176-4969-4c08-a427-6d4e10524d4c> ;
-        <http://purl.org/net/EvaluationResult#hasLiteralValue>
-                "4.753623188405797"^^<http://www.w3.org/2001/XMLSchema#double> ;
-        <http://purl.org/net/EvaluationResult#isMeasuredOnScale>
-                <https://purl.org/oquo-oquare#NumberOfPropertiesMetricScale> ;
-        <http://purl.org/net/EvaluationResult#obtainedFrom>
-                <https://purl.org/oquo-data/evaluation-3516bc13-e33d-4b57-93fc-6c5fb9ee6220> ;
-        <http://www.w3.org/ns/prov#wasAttributedTo>
+<https://purl.org/oquo-data/evaluation-7295e234-1522-41fc-bcec-408255258a6b>
+        a       <http://www.w3.org/ns/prov#Activity> , <http://purl.org/net/EvaluationResult#Evaluation> ;
+        <http://purl.org/net/EvaluationResult#evaluatedSubject>
+                <https://purl.org/oquo-core/v2.2.2> ;
+        <http://purl.org/net/EvaluationResult#inputData>
+                <https://purl.org/oquo-core/v2.2.2> ;
+        <http://purl.org/net/EvaluationResult#producedQualityValue>
+                <https://purl.org/oquo-data/qualityValue-6c3c704b-0a8e-41ea-88bd-2ac8e1e4ef47> ;
+        <http://www.w3.org/2006/time#hasTime>
+                <https://purl.org/oquo-data/instant-96f39246-81a9-4242-91c5-f5c5dc054c3e> ;
+        <http://www.w3.org/ns/prov#generated>
+                <https://purl.org/oquo-data/qualityValue-6c3c704b-0a8e-41ea-88bd-2ac8e1e4ef47> ;
+        <http://www.w3.org/ns/prov#wasAssociatedWith>
                 <https://purl.org/oquo-oquare#oquare-software-agent> ;
-        <http://www.w3.org/ns/prov#wasGeneratedBy>
-                <https://purl.org/oquo-data/evaluation-3516bc13-e33d-4b57-93fc-6c5fb9ee6220> .
+        <https://purl.org/oquo#hasObservation>
+                <https://purl.org/oquo-data/observation-280e67eb-44f1-452f-95ca-7a4e507e3d1e> .
 
-<https://purl.org/oquo-data/observation-b81d74bc-dca4-4759-969f-082da670b9ad>
+<https://purl.org/oquo-data/observation-77c6a993-b683-469e-bcf2-506ac81d7a34>
         a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Observation> ;
         <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasMeasurement>
-                <https://purl.org/oquo-data/metric-4f4b8a19-e884-412d-b438-de93fb37caf3> ;
+                <https://purl.org/oquo-data/metric-678f43b8-33ca-4d63-b326-5f535ab3d271> ;
         <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#ofEntity>
                 <https://purl.org/oquo-core/v2.2.2> ;
         <http://www.w3.org/2006/time#hasTime>
-                <https://purl.org/oquo-data/instant-cdccdb5f-7225-4173-b08e-4286919a9d6d> .
+                <https://purl.org/oquo-data/instant-b4507200-3f6b-474e-a52f-4b2e08ba95c9> .
 
-<https://purl.org/oquo-data/instant-78bf7863-69a0-4ef5-b81e-3b528d1dced6>
+<https://purl.org/oquo-data/qualityValue-02c9c7dd-170f-4aa7-90de-942cefa4b3d7>
+        a       <http://www.w3.org/ns/prov#Entity> , <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#MeasuredValue> , <http://purl.org/net/EvaluationResult#QualityValue> ;
+        <http://purl.org/net/EvaluationResult#forMeasure>
+                <https://purl.org/oquo-data/metric-2ac8a4e0-6723-49d1-ae90-68882a55815f> ;
+        <http://purl.org/net/EvaluationResult#hasLiteralValue>
+                "0.8261964735516373"^^<http://www.w3.org/2001/XMLSchema#double> ;
+        <http://purl.org/net/EvaluationResult#isMeasuredOnScale>
+                <https://purl.org/oquo-oquare#RelationshipRichnessMetricScale> ;
+        <http://purl.org/net/EvaluationResult#obtainedFrom>
+                <https://purl.org/oquo-data/evaluation-3b81dc9a-eee9-4e1c-80b2-9aab2a487aea> ;
+        <http://www.w3.org/ns/prov#wasAttributedTo>
+                <https://purl.org/oquo-oquare#oquare-software-agent> ;
+        <http://www.w3.org/ns/prov#wasGeneratedBy>
+                <https://purl.org/oquo-data/evaluation-3b81dc9a-eee9-4e1c-80b2-9aab2a487aea> .
+
+<https://purl.org/oquo-data/qualityValue-185dddd9-1903-4015-acaa-1ad37c0e27ef>
+        a       <http://www.w3.org/ns/prov#Entity> , <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#MeasuredValue> , <http://purl.org/net/EvaluationResult#QualityValue> ;
+        <http://purl.org/net/EvaluationResult#forMeasure>
+                <https://purl.org/oquo-data/metric-f20efa41-943f-4a17-aa67-497cfc6b155f> ;
+        <http://purl.org/net/EvaluationResult#hasLiteralValue>
+                "1.02"^^<http://www.w3.org/2001/XMLSchema#double> ;
+        <http://purl.org/net/EvaluationResult#isMeasuredOnScale>
+                <https://purl.org/oquo-oquare#WeightMethodPerClass2MetricScale> ;
+        <http://purl.org/net/EvaluationResult#obtainedFrom>
+                <https://purl.org/oquo-data/evaluation-0143b3f5-d0c5-4ab3-81c8-58eb75da9be3> ;
+        <http://www.w3.org/ns/prov#wasAttributedTo>
+                <https://purl.org/oquo-oquare#oquare-software-agent> ;
+        <http://www.w3.org/ns/prov#wasGeneratedBy>
+                <https://purl.org/oquo-data/evaluation-0143b3f5-d0c5-4ab3-81c8-58eb75da9be3> .
+
+<https://purl.org/oquo-data/evaluation-7ba7a686-6ac5-46ef-b87a-94a048b9ac52>
+        a       <http://www.w3.org/ns/prov#Activity> , <http://purl.org/net/EvaluationResult#Evaluation> ;
+        <http://purl.org/net/EvaluationResult#evaluatedSubject>
+                <https://purl.org/oquo-core/v2.2.2> ;
+        <http://purl.org/net/EvaluationResult#inputData>
+                <https://purl.org/oquo-core/v2.2.2> ;
+        <http://purl.org/net/EvaluationResult#producedQualityValue>
+                <https://purl.org/oquo-data/qualityValue-126e3d58-3c39-426d-b88b-dc56749f6dee> ;
+        <http://www.w3.org/2006/time#hasTime>
+                <https://purl.org/oquo-data/instant-4774ab38-6343-4fae-b098-df57fed04ee7> ;
+        <http://www.w3.org/ns/prov#generated>
+                <https://purl.org/oquo-data/qualityValue-126e3d58-3c39-426d-b88b-dc56749f6dee> ;
+        <http://www.w3.org/ns/prov#wasAssociatedWith>
+                <https://purl.org/oquo-oquare#oquare-software-agent> ;
+        <https://purl.org/oquo#hasObservation>
+                <https://purl.org/oquo-data/observation-ba3bd1f0-327b-4016-8358-83f5b0810f8a> .
+
+<https://purl.org/oquo-data/evaluation-3b81dc9a-eee9-4e1c-80b2-9aab2a487aea>
+        a       <http://www.w3.org/ns/prov#Activity> , <http://purl.org/net/EvaluationResult#Evaluation> ;
+        <http://purl.org/net/EvaluationResult#evaluatedSubject>
+                <https://purl.org/oquo-core/v2.2.2> ;
+        <http://purl.org/net/EvaluationResult#inputData>
+                <https://purl.org/oquo-core/v2.2.2> ;
+        <http://purl.org/net/EvaluationResult#producedQualityValue>
+                <https://purl.org/oquo-data/qualityValue-02c9c7dd-170f-4aa7-90de-942cefa4b3d7> ;
+        <http://www.w3.org/2006/time#hasTime>
+                <https://purl.org/oquo-data/instant-40758994-fff7-4add-bb0a-85736609ac73> ;
+        <http://www.w3.org/ns/prov#generated>
+                <https://purl.org/oquo-data/qualityValue-02c9c7dd-170f-4aa7-90de-942cefa4b3d7> ;
+        <http://www.w3.org/ns/prov#wasAssociatedWith>
+                <https://purl.org/oquo-oquare#oquare-software-agent> ;
+        <https://purl.org/oquo#hasObservation>
+                <https://purl.org/oquo-data/observation-30a20bbd-460a-43ef-90e1-795a470ed692> .
+
+<https://purl.org/oquo-data/instant-9c249ada-281c-420c-9546-0a23e817b30b>
         a       <http://www.w3.org/2006/time#Instant> ;
         <http://www.w3.org/2006/time#inXSDDateTime>
-                "2026-11-25T14:12:34.49Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+                "2026-12-06T14:53:21.559Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 
-<https://purl.org/oquo-data/instant-a9202d75-48e9-4a95-b9c2-60aebe004a73>
-        a       <http://www.w3.org/2006/time#Instant> ;
-        <http://www.w3.org/2006/time#inXSDDateTime>
-                "2026-11-25T14:12:34.49Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-
-<https://purl.org/oquo-data/instant-7750679a-d1b4-49da-a6a7-f2b0e99445ab>
-        a       <http://www.w3.org/2006/time#Instant> ;
-        <http://www.w3.org/2006/time#inXSDDateTime>
-                "2026-11-25T14:12:34.49Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://purl.org/oquo-data/qualityValue-6c31d880-c08f-4b64-8b0c-592200d59f72>
+        a       <http://www.w3.org/ns/prov#Entity> , <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#MeasuredValue> , <http://purl.org/net/EvaluationResult#QualityValue> ;
+        <http://purl.org/net/EvaluationResult#forMeasure>
+                <https://purl.org/oquo-data/metric-c8d0dd17-bab4-4745-93f4-44e212d471b3> ;
+        <http://purl.org/net/EvaluationResult#hasLiteralValue>
+                "1.3529411764705883"^^<http://www.w3.org/2001/XMLSchema#double> ;
+        <http://purl.org/net/EvaluationResult#isMeasuredOnScale>
+                <https://purl.org/oquo-oquare#CouplingBetweenObjectsMetricScale> ;
+        <http://purl.org/net/EvaluationResult#obtainedFrom>
+                <https://purl.org/oquo-data/evaluation-cb300884-cbbb-4110-b730-0194367fc984> ;
+        <http://www.w3.org/ns/prov#wasAttributedTo>
+                <https://purl.org/oquo-oquare#oquare-software-agent> ;
+        <http://www.w3.org/ns/prov#wasGeneratedBy>
+                <https://purl.org/oquo-data/evaluation-cb300884-cbbb-4110-b730-0194367fc984> .
 
 <https://purl.org/oquo-oquare#NumberOfChildrenClassesMetricScale>
         a       <https://purl.org/oquo#RawScale> ;
         <http://purl.org/net/QualityModel#hasRankigFunction>
                 <http://purl.org/net/QualityModel#LowerBest> .
 
-<https://purl.org/oquo-data/qualityValue-6bc82e7b-33a2-410a-bbf7-0bcbf335469a>
-        a       <http://www.w3.org/ns/prov#Entity> , <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#MeasuredValue> , <http://purl.org/net/EvaluationResult#QualityValue> ;
-        <http://purl.org/net/EvaluationResult#forMeasure>
-                <https://purl.org/oquo-data/metric-d75fba98-d2d6-441a-8ca0-32f9f3f1d3db> ;
-        <http://purl.org/net/EvaluationResult#hasLiteralValue>
-                "2.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
-        <http://purl.org/net/EvaluationResult#isMeasuredOnScale>
-                <https://purl.org/oquo-oquare#Tangledness2MetricScale> ;
-        <http://purl.org/net/EvaluationResult#obtainedFrom>
-                <https://purl.org/oquo-data/evaluation-25a1217d-c63f-436a-81c3-2529cb4b8f9f> ;
-        <http://www.w3.org/ns/prov#wasAttributedTo>
-                <https://purl.org/oquo-oquare#oquare-software-agent> ;
-        <http://www.w3.org/ns/prov#wasGeneratedBy>
-                <https://purl.org/oquo-data/evaluation-25a1217d-c63f-436a-81c3-2529cb4b8f9f> .
-
-<https://purl.org/oquo-data/metric-df78518f-48e8-42b9-9803-af948efc9426>
-        a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Measurement> , <https://purl.org/oquo-oquare#NumberOfChildrenClassesMetric> ;
-        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasValue>
-                <https://purl.org/oquo-data/qualityValue-3943b047-5e49-48a9-a25a-dfd29ae44d23> ;
-        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#measurementFor>
-                <https://purl.org/oquo-data/observation-4102487f-ea38-489f-9b04-cc39fa38905e> ;
-        <http://purl.org/net/QualityModel#hasScale>
-                <https://purl.org/oquo-oquare#NumberOfChildrenClassesMetricScale> .
-
 <http://purl.org/net/QualityModel#LowerBest>
         a       <http://purl.org/net/QualityModel#RankingFunction> .
 
-<https://purl.org/oquo-data/observation-612043eb-e955-40fa-a48c-976ea9851814>
-        a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Observation> ;
-        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasMeasurement>
-                <https://purl.org/oquo-data/metric-455a9533-227c-4f64-ba85-092e477e3a94> ;
-        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#ofEntity>
-                <https://purl.org/oquo-core/v2.2.2> ;
-        <http://www.w3.org/2006/time#hasTime>
-                <https://purl.org/oquo-data/instant-a9202d75-48e9-4a95-b9c2-60aebe004a73> .
-
-<https://purl.org/oquo-data/qualityValue-720c7538-040b-4756-9c18-e5f8d1c776ae>
-        a       <http://www.w3.org/ns/prov#Entity> , <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#MeasuredValue> , <http://purl.org/net/EvaluationResult#QualityValue> ;
-        <http://purl.org/net/EvaluationResult#forMeasure>
-                <https://purl.org/oquo-data/metric-f0eef756-d99a-44bf-bf10-d473cd4cfc2f> ;
-        <http://purl.org/net/EvaluationResult#hasLiteralValue>
-                "1.3529411764705883"^^<http://www.w3.org/2001/XMLSchema#double> ;
-        <http://purl.org/net/EvaluationResult#isMeasuredOnScale>
-                <https://purl.org/oquo-oquare#CouplingBetweenObjectsMetricScale> ;
-        <http://purl.org/net/EvaluationResult#obtainedFrom>
-                <https://purl.org/oquo-data/evaluation-6b1209aa-17ac-4ac3-ae91-c41f487443fd> ;
-        <http://www.w3.org/ns/prov#wasAttributedTo>
-                <https://purl.org/oquo-oquare#oquare-software-agent> ;
-        <http://www.w3.org/ns/prov#wasGeneratedBy>
-                <https://purl.org/oquo-data/evaluation-6b1209aa-17ac-4ac3-ae91-c41f487443fd> .
-
-<https://purl.org/oquo-data/metric-88afe7ef-c69f-44e9-9f16-586d07995138>
-        a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Measurement> , <https://purl.org/oquo-oquare#DepthOfSubsumptionHierarchyMetric> ;
+<https://purl.org/oquo-data/metric-678f43b8-33ca-4d63-b326-5f535ab3d271>
+        a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Measurement> , <https://purl.org/oquo-oquare#ResponseForAClassMetric> ;
         <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasValue>
-                <https://purl.org/oquo-data/qualityValue-c8a7aac7-f626-418e-bb98-160c06789f04> ;
+                <https://purl.org/oquo-data/qualityValue-7194d0bd-4a82-479e-a4c1-842a111cc587> ;
         <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#measurementFor>
-                <https://purl.org/oquo-data/observation-82aeee7a-f272-4d15-87de-b29b2eab96f4> ;
+                <https://purl.org/oquo-data/observation-77c6a993-b683-469e-bcf2-506ac81d7a34> ;
         <http://purl.org/net/QualityModel#hasScale>
-                <https://purl.org/oquo-oquare#DepthOfSubsumptionHierarchyMetricScale> .
+                <https://purl.org/oquo-oquare#ResponseForAClassMetricScale> .
 
-<https://purl.org/oquo-data/observation-8a73ce41-dabd-46fa-be70-99e5c2e569e9>
+<https://purl.org/oquo-data/instant-da54f14c-650b-4224-8668-de7a2e0c484a>
+        a       <http://www.w3.org/2006/time#Instant> ;
+        <http://www.w3.org/2006/time#inXSDDateTime>
+                "2026-12-06T14:53:21.559Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+
+<https://purl.org/oquo-data/observation-60c55edc-8434-440a-9105-0b742397b61e>
         a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Observation> ;
         <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasMeasurement>
-                <https://purl.org/oquo-data/metric-e3e80176-4969-4c08-a427-6d4e10524d4c> ;
+                <https://purl.org/oquo-data/metric-c8d0dd17-bab4-4745-93f4-44e212d471b3> ;
         <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#ofEntity>
                 <https://purl.org/oquo-core/v2.2.2> ;
         <http://www.w3.org/2006/time#hasTime>
-                <https://purl.org/oquo-data/instant-bc764f6c-ff1c-4b32-863f-948282065daa> .
+                <https://purl.org/oquo-data/instant-975ca745-2301-4f6a-b1de-b9a630182145> .
 
-<https://purl.org/oquo-data/observation-7076b66b-06e9-475c-89ef-1c401f28eac7>
-        a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Observation> ;
-        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasMeasurement>
-                <https://purl.org/oquo-data/metric-f0eef756-d99a-44bf-bf10-d473cd4cfc2f> ;
-        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#ofEntity>
-                <https://purl.org/oquo-core/v2.2.2> ;
-        <http://www.w3.org/2006/time#hasTime>
-                <https://purl.org/oquo-data/instant-dc3df762-b04d-4414-81a0-dfc4e8de4c0e> .
+<https://purl.org/oquo-data/metric-671fb51a-65cf-4640-93ec-35396bb9af33>
+        a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Measurement> , <https://purl.org/oquo-oquare#NumberOfAncestorClassesMetric> ;
+        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasValue>
+                <https://purl.org/oquo-data/qualityValue-feb2be05-aac6-4d8e-9414-fdb0ae969384> ;
+        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#measurementFor>
+                <https://purl.org/oquo-data/observation-0e3e3ebe-25d0-493b-8f23-5d5c9e107c8f> ;
+        <http://purl.org/net/QualityModel#hasScale>
+                <https://purl.org/oquo-oquare#NumberOfAncestorClassesMetricScale> .
+
+<https://purl.org/oquo-data/instant-740955ab-0029-46a4-aae0-6c47347e685d>
+        a       <http://www.w3.org/2006/time#Instant> ;
+        <http://www.w3.org/2006/time#inXSDDateTime>
+                "2026-12-06T14:53:21.559Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 
 <https://purl.org/oquo-oquare#LackOfCohesionInMethodsMetricScale>
         a       <https://purl.org/oquo#RawScale> ;
         <http://purl.org/net/QualityModel#hasRankigFunction>
                 <http://purl.org/net/QualityModel#LowerBest> .
 
-<https://purl.org/oquo-data/instant-281f31ae-b559-4798-94d5-9ac747470437>
-        a       <http://www.w3.org/2006/time#Instant> ;
-        <http://www.w3.org/2006/time#inXSDDateTime>
-                "2026-11-25T14:12:34.49Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://purl.org/oquo-data/observation-9ce69541-0f20-4d32-b0cc-611fc2210e46>
+        a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Observation> ;
+        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasMeasurement>
+                <https://purl.org/oquo-data/metric-a4410735-26ca-4607-9854-93c4fdcce842> ;
+        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#ofEntity>
+                <https://purl.org/oquo-core/v2.2.2> ;
+        <http://www.w3.org/2006/time#hasTime>
+                <https://purl.org/oquo-data/instant-7bf0173f-b363-4175-9968-05634b8d14db> .
 
-<https://purl.org/oquo-data/instant-d29ba266-966e-4457-9b9a-5c7bc4d453c3>
-        a       <http://www.w3.org/2006/time#Instant> ;
-        <http://www.w3.org/2006/time#inXSDDateTime>
-                "2026-11-25T14:12:34.49Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-
-<https://purl.org/oquo-data/qualityValue-c56dedcc-206b-481e-950c-955bfd406819>
-        a       <http://www.w3.org/ns/prov#Entity> , <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#MeasuredValue> , <http://purl.org/net/EvaluationResult#QualityValue> ;
-        <http://purl.org/net/EvaluationResult#forMeasure>
-                <https://purl.org/oquo-data/metric-fcdcdd13-a5a5-4deb-abef-0a1e72d74d3d> ;
-        <http://purl.org/net/EvaluationResult#hasLiteralValue>
-                "1.02"^^<http://www.w3.org/2001/XMLSchema#double> ;
-        <http://purl.org/net/EvaluationResult#isMeasuredOnScale>
-                <https://purl.org/oquo-oquare#WeightMethodPerClass2MetricScale> ;
-        <http://purl.org/net/EvaluationResult#obtainedFrom>
-                <https://purl.org/oquo-data/evaluation-be20ef45-4174-4722-9189-743bf2e51aed> ;
-        <http://www.w3.org/ns/prov#wasAttributedTo>
-                <https://purl.org/oquo-oquare#oquare-software-agent> ;
-        <http://www.w3.org/ns/prov#wasGeneratedBy>
-                <https://purl.org/oquo-data/evaluation-be20ef45-4174-4722-9189-743bf2e51aed> .
-
-<https://purl.org/oquo-data/metric-455a9533-227c-4f64-ba85-092e477e3a94>
-        a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Measurement> , <https://purl.org/oquo-oquare#ResponseForAClassMetric> ;
+<https://purl.org/oquo-data/metric-a4410735-26ca-4607-9854-93c4fdcce842>
+        a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Measurement> , <https://purl.org/oquo-oquare#NumberOfPropertiesMetric> ;
         <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasValue>
-                <https://purl.org/oquo-data/qualityValue-8bdc2412-9a05-4336-999a-b47c44526156> ;
+                <https://purl.org/oquo-data/qualityValue-d53d958f-4917-4043-a346-89a23edec73b> ;
         <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#measurementFor>
-                <https://purl.org/oquo-data/observation-612043eb-e955-40fa-a48c-976ea9851814> ;
+                <https://purl.org/oquo-data/observation-9ce69541-0f20-4d32-b0cc-611fc2210e46> ;
         <http://purl.org/net/QualityModel#hasScale>
-                <https://purl.org/oquo-oquare#ResponseForAClassMetricScale> .
-
-<https://purl.org/oquo-data/evaluation-de0c178e-bd65-4b23-a7a1-98dbe4431f4e>
-        a       <http://www.w3.org/ns/prov#Activity> , <http://purl.org/net/EvaluationResult#Evaluation> ;
-        <http://purl.org/net/EvaluationResult#evaluatedSubject>
-                <https://purl.org/oquo-core/v2.2.2> ;
-        <http://purl.org/net/EvaluationResult#inputData>
-                <https://purl.org/oquo-core/v2.2.2> ;
-        <http://purl.org/net/EvaluationResult#producedQualityValue>
-                <https://purl.org/oquo-data/qualityValue-f7021cf3-4375-47a3-983d-27f0bebdbaa3> ;
-        <http://www.w3.org/2006/time#hasTime>
-                <https://purl.org/oquo-data/instant-402d99fc-6d4f-4edb-a037-78e789f8ea6e> ;
-        <http://www.w3.org/ns/prov#generated>
-                <https://purl.org/oquo-data/qualityValue-f7021cf3-4375-47a3-983d-27f0bebdbaa3> ;
-        <http://www.w3.org/ns/prov#wasAssociatedWith>
-                <https://purl.org/oquo-oquare#oquare-software-agent> ;
-        <https://purl.org/oquo#hasObservation>
-                <https://purl.org/oquo-data/observation-09b0fcbb-a4a5-4a64-b8cb-7ffd303d9f4d> .
-
-<https://purl.org/oquo-data/evaluation-2c17a1d3-59e4-4ae2-8b91-12049cea3cad>
-        a       <http://www.w3.org/ns/prov#Activity> , <http://purl.org/net/EvaluationResult#Evaluation> ;
-        <http://purl.org/net/EvaluationResult#evaluatedSubject>
-                <https://purl.org/oquo-core/v2.2.2> ;
-        <http://purl.org/net/EvaluationResult#inputData>
-                <https://purl.org/oquo-core/v2.2.2> ;
-        <http://purl.org/net/EvaluationResult#producedQualityValue>
-                <https://purl.org/oquo-data/qualityValue-58b0b87d-3e42-4454-bbc8-6c5e06463b8f> ;
-        <http://www.w3.org/2006/time#hasTime>
-                <https://purl.org/oquo-data/instant-7da2f558-e2ca-4ae8-8b73-90eba3e07d91> ;
-        <http://www.w3.org/ns/prov#generated>
-                <https://purl.org/oquo-data/qualityValue-58b0b87d-3e42-4454-bbc8-6c5e06463b8f> ;
-        <http://www.w3.org/ns/prov#wasAssociatedWith>
-                <https://purl.org/oquo-oquare#oquare-software-agent> ;
-        <https://purl.org/oquo#hasObservation>
-                <https://purl.org/oquo-data/observation-5276e028-e737-46d5-aed9-553cd281029b> .
-
-<https://purl.org/oquo-data/evaluation-637a5331-47bf-4ac4-96fe-8043c5bd2f85>
-        a       <http://www.w3.org/ns/prov#Activity> , <http://purl.org/net/EvaluationResult#Evaluation> ;
-        <http://purl.org/net/EvaluationResult#evaluatedSubject>
-                <https://purl.org/oquo-core/v2.2.2> ;
-        <http://purl.org/net/EvaluationResult#inputData>
-                <https://purl.org/oquo-core/v2.2.2> ;
-        <http://purl.org/net/EvaluationResult#producedQualityValue>
-                <https://purl.org/oquo-data/qualityValue-fab14efb-04d3-4483-8c36-789bea34dfba> ;
-        <http://www.w3.org/2006/time#hasTime>
-                <https://purl.org/oquo-data/instant-7750679a-d1b4-49da-a6a7-f2b0e99445ab> ;
-        <http://www.w3.org/ns/prov#generated>
-                <https://purl.org/oquo-data/qualityValue-fab14efb-04d3-4483-8c36-789bea34dfba> ;
-        <http://www.w3.org/ns/prov#wasAssociatedWith>
-                <https://purl.org/oquo-oquare#oquare-software-agent> ;
-        <https://purl.org/oquo#hasObservation>
-                <https://purl.org/oquo-data/observation-94601a48-e6f6-4cea-aa65-3a81a669927e> .
-
-<https://purl.org/oquo-data/metric-4f4b8a19-e884-412d-b438-de93fb37caf3>
-        a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Measurement> , <https://purl.org/oquo-oquare#ClassRichnessMetric> ;
-        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasValue>
-                <https://purl.org/oquo-data/qualityValue-934d35ce-cdf7-4022-8edd-156d73ec5dec> ;
-        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#measurementFor>
-                <https://purl.org/oquo-data/observation-b81d74bc-dca4-4759-969f-082da670b9ad> ;
-        <http://purl.org/net/QualityModel#hasScale>
-                <https://purl.org/oquo-oquare#ClassRichnessMetricScale> .
-
-<https://purl.org/oquo-data/qualityValue-8bdc2412-9a05-4336-999a-b47c44526156>
-        a       <http://www.w3.org/ns/prov#Entity> , <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#MeasuredValue> , <http://purl.org/net/EvaluationResult#QualityValue> ;
-        <http://purl.org/net/EvaluationResult#forMeasure>
-                <https://purl.org/oquo-data/metric-455a9533-227c-4f64-ba85-092e477e3a94> ;
-        <http://purl.org/net/EvaluationResult#hasLiteralValue>
-                "5.753623188405797"^^<http://www.w3.org/2001/XMLSchema#double> ;
-        <http://purl.org/net/EvaluationResult#isMeasuredOnScale>
-                <https://purl.org/oquo-oquare#ResponseForAClassMetricScale> ;
-        <http://purl.org/net/EvaluationResult#obtainedFrom>
-                <https://purl.org/oquo-data/evaluation-378e9d50-9cf3-4f04-b7e7-0df46b07a669> ;
-        <http://www.w3.org/ns/prov#wasAttributedTo>
-                <https://purl.org/oquo-oquare#oquare-software-agent> ;
-        <http://www.w3.org/ns/prov#wasGeneratedBy>
-                <https://purl.org/oquo-data/evaluation-378e9d50-9cf3-4f04-b7e7-0df46b07a669> .
+                <https://purl.org/oquo-oquare#NumberOfPropertiesMetricScale> .
 
 <https://purl.org/oquo-oquare#CouplingBetweenObjectsMetricScale>
         a       <https://purl.org/oquo#RawScale> ;
@@ -416,676 +400,692 @@
 <https://purl.org/oquo-core/v2.2.2>
         a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Entity> , <https://purl.org/oquo#EvaluationInputData> , <http://purl.org/net/EvaluationResult#EvaluationData> , <http://www.w3.org/2002/07/owl#Ontology> , <http://purl.org/net/EvaluationResult#EvaluationSubject> .
 
-<https://purl.org/oquo-data/evaluation-25a1217d-c63f-436a-81c3-2529cb4b8f9f>
-        a       <http://www.w3.org/ns/prov#Activity> , <http://purl.org/net/EvaluationResult#Evaluation> ;
-        <http://purl.org/net/EvaluationResult#evaluatedSubject>
-                <https://purl.org/oquo-core/v2.2.2> ;
-        <http://purl.org/net/EvaluationResult#inputData>
-                <https://purl.org/oquo-core/v2.2.2> ;
-        <http://purl.org/net/EvaluationResult#producedQualityValue>
-                <https://purl.org/oquo-data/qualityValue-6bc82e7b-33a2-410a-bbf7-0bcbf335469a> ;
-        <http://www.w3.org/2006/time#hasTime>
-                <https://purl.org/oquo-data/instant-a8e7a722-992f-423b-bffa-3af203c8a7ff> ;
-        <http://www.w3.org/ns/prov#generated>
-                <https://purl.org/oquo-data/qualityValue-6bc82e7b-33a2-410a-bbf7-0bcbf335469a> ;
-        <http://www.w3.org/ns/prov#wasAssociatedWith>
-                <https://purl.org/oquo-oquare#oquare-software-agent> ;
-        <https://purl.org/oquo#hasObservation>
-                <https://purl.org/oquo-data/observation-78b18e7c-6217-4b86-800a-cd4065664432> .
-
-<https://purl.org/oquo-data/qualityValue-f7021cf3-4375-47a3-983d-27f0bebdbaa3>
-        a       <http://www.w3.org/ns/prov#Entity> , <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#MeasuredValue> , <http://purl.org/net/EvaluationResult#QualityValue> ;
-        <http://purl.org/net/EvaluationResult#forMeasure>
-                <https://purl.org/oquo-data/metric-26759ac4-1960-4082-9089-30d0b2d3de13> ;
-        <http://purl.org/net/EvaluationResult#hasLiteralValue>
-                "1.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
-        <http://purl.org/net/EvaluationResult#isMeasuredOnScale>
-                <https://purl.org/oquo-oquare#RelationshipsPerClassMetricScale> ;
-        <http://purl.org/net/EvaluationResult#obtainedFrom>
-                <https://purl.org/oquo-data/evaluation-de0c178e-bd65-4b23-a7a1-98dbe4431f4e> ;
-        <http://www.w3.org/ns/prov#wasAttributedTo>
-                <https://purl.org/oquo-oquare#oquare-software-agent> ;
-        <http://www.w3.org/ns/prov#wasGeneratedBy>
-                <https://purl.org/oquo-data/evaluation-de0c178e-bd65-4b23-a7a1-98dbe4431f4e> .
-
-<https://purl.org/oquo-data/qualityValue-8a0a7394-4653-4031-bd5a-77279595f641>
-        a       <http://www.w3.org/ns/prov#Entity> , <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#MeasuredValue> , <http://purl.org/net/EvaluationResult#QualityValue> ;
-        <http://purl.org/net/EvaluationResult#forMeasure>
-                <https://purl.org/oquo-data/metric-db75e03e-b9e8-438b-b025-7debd4f26a1a> ;
-        <http://purl.org/net/EvaluationResult#hasLiteralValue>
-                "0.17380352644836272"^^<http://www.w3.org/2001/XMLSchema#double> ;
-        <http://purl.org/net/EvaluationResult#isMeasuredOnScale>
-                <https://purl.org/oquo-oquare#PropertiesRichnessMetricScale> ;
-        <http://purl.org/net/EvaluationResult#obtainedFrom>
-                <https://purl.org/oquo-data/evaluation-7690b2eb-2bd1-4063-bcad-5c38c15c6772> ;
-        <http://www.w3.org/ns/prov#wasAttributedTo>
-                <https://purl.org/oquo-oquare#oquare-software-agent> ;
-        <http://www.w3.org/ns/prov#wasGeneratedBy>
-                <https://purl.org/oquo-data/evaluation-7690b2eb-2bd1-4063-bcad-5c38c15c6772> .
-
-<https://purl.org/oquo-data/evaluation-8bccdc33-e573-46aa-a569-a970dab89c20>
-        a       <http://www.w3.org/ns/prov#Activity> , <http://purl.org/net/EvaluationResult#Evaluation> ;
-        <http://purl.org/net/EvaluationResult#evaluatedSubject>
-                <https://purl.org/oquo-core/v2.2.2> ;
-        <http://purl.org/net/EvaluationResult#inputData>
-                <https://purl.org/oquo-core/v2.2.2> ;
-        <http://purl.org/net/EvaluationResult#producedQualityValue>
-                <https://purl.org/oquo-data/qualityValue-e81426db-e904-4ab3-ac94-bafb4cb17acd> ;
-        <http://www.w3.org/2006/time#hasTime>
-                <https://purl.org/oquo-data/instant-876583a4-9cab-4501-b87f-234181014d76> ;
-        <http://www.w3.org/ns/prov#generated>
-                <https://purl.org/oquo-data/qualityValue-e81426db-e904-4ab3-ac94-bafb4cb17acd> ;
-        <http://www.w3.org/ns/prov#wasAssociatedWith>
-                <https://purl.org/oquo-oquare#oquare-software-agent> ;
-        <https://purl.org/oquo#hasObservation>
-                <https://purl.org/oquo-data/observation-ebdd060b-c6d5-43f3-8a5a-84db2eef6d24> .
-
-<https://purl.org/oquo-data/observation-82aeee7a-f272-4d15-87de-b29b2eab96f4>
+<https://purl.org/oquo-data/observation-d48ab46a-5edf-48d1-addc-cd2f509ca92d>
         a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Observation> ;
         <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasMeasurement>
-                <https://purl.org/oquo-data/metric-88afe7ef-c69f-44e9-9f16-586d07995138> ;
+                <https://purl.org/oquo-data/metric-f20efa41-943f-4a17-aa67-497cfc6b155f> ;
         <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#ofEntity>
                 <https://purl.org/oquo-core/v2.2.2> ;
         <http://www.w3.org/2006/time#hasTime>
-                <https://purl.org/oquo-data/instant-f67bc206-4e6f-4986-aa50-80f4f2fbfea2> .
+                <https://purl.org/oquo-data/instant-740955ab-0029-46a4-aae0-6c47347e685d> .
 
-<https://purl.org/oquo-data/metric-fcdcdd13-a5a5-4deb-abef-0a1e72d74d3d>
-        a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Measurement> , <https://purl.org/oquo-oquare#WeightMethodPerClass2Metric> ;
+<https://purl.org/oquo-data/qualityValue-89e80ddb-797c-4329-a8b9-f7a43e102e55>
+        a       <http://www.w3.org/ns/prov#Entity> , <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#MeasuredValue> , <http://purl.org/net/EvaluationResult#QualityValue> ;
+        <http://purl.org/net/EvaluationResult#forMeasure>
+                <https://purl.org/oquo-data/metric-be347b5d-4f29-4bfa-949e-29953403d90b> ;
+        <http://purl.org/net/EvaluationResult#hasLiteralValue>
+                "5.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
+        <http://purl.org/net/EvaluationResult#isMeasuredOnScale>
+                <https://purl.org/oquo-oquare#DepthOfSubsumptionHierarchyMetricScale> ;
+        <http://purl.org/net/EvaluationResult#obtainedFrom>
+                <https://purl.org/oquo-data/evaluation-7531521b-760b-4c57-87d7-3374ff96e34c> ;
+        <http://www.w3.org/ns/prov#wasAttributedTo>
+                <https://purl.org/oquo-oquare#oquare-software-agent> ;
+        <http://www.w3.org/ns/prov#wasGeneratedBy>
+                <https://purl.org/oquo-data/evaluation-7531521b-760b-4c57-87d7-3374ff96e34c> .
+
+<https://purl.org/oquo-data/instant-bb4c4641-c68f-42ef-b077-62cf23ac0eda>
+        a       <http://www.w3.org/2006/time#Instant> ;
+        <http://www.w3.org/2006/time#inXSDDateTime>
+                "2026-12-06T14:53:21.559Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+
+<https://purl.org/oquo-data/metric-848bbd21-8f88-40f7-ad58-ecd2ac7f89bd>
+        a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Measurement> , <https://purl.org/oquo-oquare#ClassRichnessMetric> ;
         <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasValue>
-                <https://purl.org/oquo-data/qualityValue-c56dedcc-206b-481e-950c-955bfd406819> ;
+                <https://purl.org/oquo-data/qualityValue-5dbb3455-df8f-4e49-96a0-bcaaff5f0ef9> ;
         <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#measurementFor>
-                <https://purl.org/oquo-data/observation-78eae2e6-d4fa-42ed-82cb-4efb49e0f14b> ;
+                <https://purl.org/oquo-data/observation-d8e19cdc-da13-4c73-aaa0-9f3678e245a0> ;
         <http://purl.org/net/QualityModel#hasScale>
-                <https://purl.org/oquo-oquare#WeightMethodPerClass2MetricScale> .
+                <https://purl.org/oquo-oquare#ClassRichnessMetricScale> .
 
-<https://purl.org/oquo-data/observation-7fcc4089-d251-4b11-8f79-b0deee48c75d>
+<https://purl.org/oquo-data/instant-1fa6432b-0a24-4ec1-b9da-5c13ab31df53>
+        a       <http://www.w3.org/2006/time#Instant> ;
+        <http://www.w3.org/2006/time#inXSDDateTime>
+                "2026-12-06T14:53:21.559Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+
+<https://purl.org/oquo-data/qualityValue-ec1bf0e1-74ed-4f9a-bba2-6558efc4ea82>
+        a       <http://www.w3.org/ns/prov#Entity> , <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#MeasuredValue> , <http://purl.org/net/EvaluationResult#QualityValue> ;
+        <http://purl.org/net/EvaluationResult#forMeasure>
+                <https://purl.org/oquo-data/metric-e733cb3d-1e90-4924-ba3a-8a2d70ed7969> ;
+        <http://purl.org/net/EvaluationResult#hasLiteralValue>
+                "0.014705882352941176"^^<http://www.w3.org/2001/XMLSchema#double> ;
+        <http://purl.org/net/EvaluationResult#isMeasuredOnScale>
+                <https://purl.org/oquo-oquare#TanglednessMetricScale> ;
+        <http://purl.org/net/EvaluationResult#obtainedFrom>
+                <https://purl.org/oquo-data/evaluation-419df53c-e2a1-4e95-b042-8edf48b21992> ;
+        <http://www.w3.org/ns/prov#wasAttributedTo>
+                <https://purl.org/oquo-oquare#oquare-software-agent> ;
+        <http://www.w3.org/ns/prov#wasGeneratedBy>
+                <https://purl.org/oquo-data/evaluation-419df53c-e2a1-4e95-b042-8edf48b21992> .
+
+<https://purl.org/oquo-data/metric-32d246de-7a1d-45c5-90af-6fdf3a487e5c>
+        a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Measurement> , <https://purl.org/oquo-oquare#RelationshipsPerClassMetric> ;
+        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasValue>
+                <https://purl.org/oquo-data/qualityValue-576781e3-d203-4386-aa07-cb9ba5693b14> ;
+        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#measurementFor>
+                <https://purl.org/oquo-data/observation-715d608f-d014-46f9-83d4-7af9aa93b73f> ;
+        <http://purl.org/net/QualityModel#hasScale>
+                <https://purl.org/oquo-oquare#RelationshipsPerClassMetricScale> .
+
+<https://purl.org/oquo-data/instant-091cccad-dae2-4446-b8a4-7a6fa63954b1>
+        a       <http://www.w3.org/2006/time#Instant> ;
+        <http://www.w3.org/2006/time#inXSDDateTime>
+                "2026-12-06T14:53:21.559Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+
+<https://purl.org/oquo-data/instant-48044e2a-88fe-4218-8726-8020fd2b1f45>
+        a       <http://www.w3.org/2006/time#Instant> ;
+        <http://www.w3.org/2006/time#inXSDDateTime>
+                "2026-12-06T14:53:21.559Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+
+<https://purl.org/oquo-data/observation-d8e19cdc-da13-4c73-aaa0-9f3678e245a0>
         a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Observation> ;
         <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasMeasurement>
-                <https://purl.org/oquo-data/metric-70b9d1f7-a975-4fc6-b870-ba4ea8eb002a> ;
+                <https://purl.org/oquo-data/metric-848bbd21-8f88-40f7-ad58-ecd2ac7f89bd> ;
         <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#ofEntity>
                 <https://purl.org/oquo-core/v2.2.2> ;
         <http://www.w3.org/2006/time#hasTime>
-                <https://purl.org/oquo-data/instant-78bf7863-69a0-4ef5-b81e-3b528d1dced6> .
+                <https://purl.org/oquo-data/instant-1fa6432b-0a24-4ec1-b9da-5c13ab31df53> .
 
-<https://purl.org/oquo-data/qualityValue-e81426db-e904-4ab3-ac94-bafb4cb17acd>
+<https://purl.org/oquo-data/qualityValue-d53d958f-4917-4043-a346-89a23edec73b>
         a       <http://www.w3.org/ns/prov#Entity> , <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#MeasuredValue> , <http://purl.org/net/EvaluationResult#QualityValue> ;
         <http://purl.org/net/EvaluationResult#forMeasure>
-                <https://purl.org/oquo-data/metric-87bd974b-083b-4021-b3d3-9f12b5421bdc> ;
+                <https://purl.org/oquo-data/metric-a4410735-26ca-4607-9854-93c4fdcce842> ;
         <http://purl.org/net/EvaluationResult#hasLiteralValue>
-                "0.7391304347826086"^^<http://www.w3.org/2001/XMLSchema#double> ;
+                "4.753623188405797"^^<http://www.w3.org/2001/XMLSchema#double> ;
         <http://purl.org/net/EvaluationResult#isMeasuredOnScale>
-                <https://purl.org/oquo-oquare#AncestorsPerClassMetricScale> ;
+                <https://purl.org/oquo-oquare#NumberOfPropertiesMetricScale> ;
         <http://purl.org/net/EvaluationResult#obtainedFrom>
-                <https://purl.org/oquo-data/evaluation-8bccdc33-e573-46aa-a569-a970dab89c20> ;
+                <https://purl.org/oquo-data/evaluation-306122b5-3b5f-4cb6-b57d-e723de016d40> ;
         <http://www.w3.org/ns/prov#wasAttributedTo>
                 <https://purl.org/oquo-oquare#oquare-software-agent> ;
         <http://www.w3.org/ns/prov#wasGeneratedBy>
-                <https://purl.org/oquo-data/evaluation-8bccdc33-e573-46aa-a569-a970dab89c20> .
+                <https://purl.org/oquo-data/evaluation-306122b5-3b5f-4cb6-b57d-e723de016d40> .
 
-<https://purl.org/oquo-data/qualityValue-58b0b87d-3e42-4454-bbc8-6c5e06463b8f>
-        a       <http://www.w3.org/ns/prov#Entity> , <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#MeasuredValue> , <http://purl.org/net/EvaluationResult#QualityValue> ;
-        <http://purl.org/net/EvaluationResult#forMeasure>
-                <https://purl.org/oquo-data/metric-3a60591a-9412-4102-a3f2-c6e2531a2a28> ;
-        <http://purl.org/net/EvaluationResult#hasLiteralValue>
-                "2.215686274509804"^^<http://www.w3.org/2001/XMLSchema#double> ;
-        <http://purl.org/net/EvaluationResult#isMeasuredOnScale>
-                <https://purl.org/oquo-oquare#LackOfCohesionInMethodsMetricScale> ;
-        <http://purl.org/net/EvaluationResult#obtainedFrom>
-                <https://purl.org/oquo-data/evaluation-2c17a1d3-59e4-4ae2-8b91-12049cea3cad> ;
-        <http://www.w3.org/ns/prov#wasAttributedTo>
-                <https://purl.org/oquo-oquare#oquare-software-agent> ;
-        <http://www.w3.org/ns/prov#wasGeneratedBy>
-                <https://purl.org/oquo-data/evaluation-2c17a1d3-59e4-4ae2-8b91-12049cea3cad> .
-
-<https://purl.org/oquo-data/evaluation-ca8901f7-85e7-40f4-b270-109cd81f6be7>
+<https://purl.org/oquo-data/evaluation-0143b3f5-d0c5-4ab3-81c8-58eb75da9be3>
         a       <http://www.w3.org/ns/prov#Activity> , <http://purl.org/net/EvaluationResult#Evaluation> ;
         <http://purl.org/net/EvaluationResult#evaluatedSubject>
                 <https://purl.org/oquo-core/v2.2.2> ;
         <http://purl.org/net/EvaluationResult#inputData>
                 <https://purl.org/oquo-core/v2.2.2> ;
         <http://purl.org/net/EvaluationResult#producedQualityValue>
-                <https://purl.org/oquo-data/qualityValue-a8700477-e156-4d00-bcd8-81d71e58254b> ;
+                <https://purl.org/oquo-data/qualityValue-185dddd9-1903-4015-acaa-1ad37c0e27ef> ;
         <http://www.w3.org/2006/time#hasTime>
-                <https://purl.org/oquo-data/instant-69a3685b-5404-4cb4-956a-f539cb23a656> ;
+                <https://purl.org/oquo-data/instant-740955ab-0029-46a4-aae0-6c47347e685d> ;
         <http://www.w3.org/ns/prov#generated>
-                <https://purl.org/oquo-data/qualityValue-a8700477-e156-4d00-bcd8-81d71e58254b> ;
+                <https://purl.org/oquo-data/qualityValue-185dddd9-1903-4015-acaa-1ad37c0e27ef> ;
         <http://www.w3.org/ns/prov#wasAssociatedWith>
                 <https://purl.org/oquo-oquare#oquare-software-agent> ;
         <https://purl.org/oquo#hasObservation>
-                <https://purl.org/oquo-data/observation-fe6ba473-1524-4101-a837-306cfcfcbd25> .
+                <https://purl.org/oquo-data/observation-d48ab46a-5edf-48d1-addc-cd2f509ca92d> .
 
-<https://purl.org/oquo-data/observation-5ed6a73c-8281-4b31-b963-60a10241cadd>
-        a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Observation> ;
-        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasMeasurement>
-                <https://purl.org/oquo-data/metric-f46312ac-e177-476a-a693-f36ba0204ccd> ;
-        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#ofEntity>
-                <https://purl.org/oquo-core/v2.2.2> ;
-        <http://www.w3.org/2006/time#hasTime>
-                <https://purl.org/oquo-data/instant-2008649d-f258-4e22-a280-f8e6fdad36ea> .
+<https://purl.org/oquo-data/instant-64bd27d5-a464-4eee-b9f0-5c8c28b58467>
+        a       <http://www.w3.org/2006/time#Instant> ;
+        <http://www.w3.org/2006/time#inXSDDateTime>
+                "2026-12-06T14:53:21.559Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 
 <https://purl.org/oquo-oquare#AttributeRichnessMetricScale>
         a       <https://purl.org/oquo#RawScale> ;
         <http://purl.org/net/QualityModel#hasRankigFunction>
                 <http://purl.org/net/QualityModel#HigherBest> .
 
-<https://purl.org/oquo-data/metric-26759ac4-1960-4082-9089-30d0b2d3de13>
-        a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Measurement> , <https://purl.org/oquo-oquare#RelationshipsPerClassMetric> ;
-        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasValue>
-                <https://purl.org/oquo-data/qualityValue-f7021cf3-4375-47a3-983d-27f0bebdbaa3> ;
-        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#measurementFor>
-                <https://purl.org/oquo-data/observation-09b0fcbb-a4a5-4a64-b8cb-7ffd303d9f4d> ;
-        <http://purl.org/net/QualityModel#hasScale>
-                <https://purl.org/oquo-oquare#RelationshipsPerClassMetricScale> .
-
-<https://purl.org/oquo-data/qualityValue-c8a7aac7-f626-418e-bb98-160c06789f04>
-        a       <http://www.w3.org/ns/prov#Entity> , <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#MeasuredValue> , <http://purl.org/net/EvaluationResult#QualityValue> ;
-        <http://purl.org/net/EvaluationResult#forMeasure>
-                <https://purl.org/oquo-data/metric-88afe7ef-c69f-44e9-9f16-586d07995138> ;
-        <http://purl.org/net/EvaluationResult#hasLiteralValue>
-                "5.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
-        <http://purl.org/net/EvaluationResult#isMeasuredOnScale>
-                <https://purl.org/oquo-oquare#DepthOfSubsumptionHierarchyMetricScale> ;
-        <http://purl.org/net/EvaluationResult#obtainedFrom>
-                <https://purl.org/oquo-data/evaluation-e8a1f983-bfa9-414d-966f-b565e97a55c3> ;
-        <http://www.w3.org/ns/prov#wasAttributedTo>
+<https://purl.org/oquo-data/evaluation-3eb0056e-2264-45e4-8865-f290b0aa849b>
+        a       <http://www.w3.org/ns/prov#Activity> , <http://purl.org/net/EvaluationResult#Evaluation> ;
+        <http://purl.org/net/EvaluationResult#evaluatedSubject>
+                <https://purl.org/oquo-core/v2.2.2> ;
+        <http://purl.org/net/EvaluationResult#inputData>
+                <https://purl.org/oquo-core/v2.2.2> ;
+        <http://purl.org/net/EvaluationResult#producedQualityValue>
+                <https://purl.org/oquo-data/qualityValue-feb2be05-aac6-4d8e-9414-fdb0ae969384> ;
+        <http://www.w3.org/2006/time#hasTime>
+                <https://purl.org/oquo-data/instant-48044e2a-88fe-4218-8726-8020fd2b1f45> ;
+        <http://www.w3.org/ns/prov#generated>
+                <https://purl.org/oquo-data/qualityValue-feb2be05-aac6-4d8e-9414-fdb0ae969384> ;
+        <http://www.w3.org/ns/prov#wasAssociatedWith>
                 <https://purl.org/oquo-oquare#oquare-software-agent> ;
-        <http://www.w3.org/ns/prov#wasGeneratedBy>
-                <https://purl.org/oquo-data/evaluation-e8a1f983-bfa9-414d-966f-b565e97a55c3> .
+        <https://purl.org/oquo#hasObservation>
+                <https://purl.org/oquo-data/observation-0e3e3ebe-25d0-493b-8f23-5d5c9e107c8f> .
+
+<https://purl.org/oquo-data/metric-c8d0dd17-bab4-4745-93f4-44e212d471b3>
+        a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Measurement> , <https://purl.org/oquo-oquare#CouplingBetweenObjectsMetric> ;
+        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasValue>
+                <https://purl.org/oquo-data/qualityValue-6c31d880-c08f-4b64-8b0c-592200d59f72> ;
+        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#measurementFor>
+                <https://purl.org/oquo-data/observation-60c55edc-8434-440a-9105-0b742397b61e> ;
+        <http://purl.org/net/QualityModel#hasScale>
+                <https://purl.org/oquo-oquare#CouplingBetweenObjectsMetricScale> .
+
+<https://purl.org/oquo-data/metric-812f09ed-09a3-4046-830b-387526e8eab8>
+        a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Measurement> , <https://purl.org/oquo-oquare#AttributeRichnessMetric> ;
+        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasValue>
+                <https://purl.org/oquo-data/qualityValue-d4ee5230-2773-401b-b868-5e5a67fddc78> ;
+        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#measurementFor>
+                <https://purl.org/oquo-data/observation-972bd471-d3cb-4cb5-9846-f4a4918c3ff1> ;
+        <http://purl.org/net/QualityModel#hasScale>
+                <https://purl.org/oquo-oquare#AttributeRichnessMetricScale> .
+
+<https://purl.org/oquo-data/instant-96f39246-81a9-4242-91c5-f5c5dc054c3e>
+        a       <http://www.w3.org/2006/time#Instant> ;
+        <http://www.w3.org/2006/time#inXSDDateTime>
+                "2026-12-06T14:53:21.559Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+
+<https://purl.org/oquo-data/metric-2ac8a4e0-6723-49d1-ae90-68882a55815f>
+        a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Measurement> , <https://purl.org/oquo-oquare#RelationshipRichnessMetric> ;
+        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasValue>
+                <https://purl.org/oquo-data/qualityValue-02c9c7dd-170f-4aa7-90de-942cefa4b3d7> ;
+        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#measurementFor>
+                <https://purl.org/oquo-data/observation-30a20bbd-460a-43ef-90e1-795a470ed692> ;
+        <http://purl.org/net/QualityModel#hasScale>
+                <https://purl.org/oquo-oquare#RelationshipRichnessMetricScale> .
+
+<https://purl.org/oquo-data/evaluation-eba72af1-31c0-431d-8bf0-0f37d944be89>
+        a       <http://www.w3.org/ns/prov#Activity> , <http://purl.org/net/EvaluationResult#Evaluation> ;
+        <http://purl.org/net/EvaluationResult#evaluatedSubject>
+                <https://purl.org/oquo-core/v2.2.2> ;
+        <http://purl.org/net/EvaluationResult#inputData>
+                <https://purl.org/oquo-core/v2.2.2> ;
+        <http://purl.org/net/EvaluationResult#producedQualityValue>
+                <https://purl.org/oquo-data/qualityValue-7194d0bd-4a82-479e-a4c1-842a111cc587> ;
+        <http://www.w3.org/2006/time#hasTime>
+                <https://purl.org/oquo-data/instant-b4507200-3f6b-474e-a52f-4b2e08ba95c9> ;
+        <http://www.w3.org/ns/prov#generated>
+                <https://purl.org/oquo-data/qualityValue-7194d0bd-4a82-479e-a4c1-842a111cc587> ;
+        <http://www.w3.org/ns/prov#wasAssociatedWith>
+                <https://purl.org/oquo-oquare#oquare-software-agent> ;
+        <https://purl.org/oquo#hasObservation>
+                <https://purl.org/oquo-data/observation-77c6a993-b683-469e-bcf2-506ac81d7a34> .
+
+<https://purl.org/oquo-data/metric-eb3d9902-646a-4dd0-96d4-14675f5596f4>
+        a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Measurement> , <https://purl.org/oquo-oquare#WeightMethodPerClassMetric> ;
+        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasValue>
+                <https://purl.org/oquo-data/qualityValue-5131bb79-d46d-4f40-80f4-e858c42e53c0> ;
+        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#measurementFor>
+                <https://purl.org/oquo-data/observation-69a4d386-a76a-4dc7-a7c5-fe22324c63df> ;
+        <http://purl.org/net/QualityModel#hasScale>
+                <https://purl.org/oquo-oquare#WeightMethodPerClassMetricScale> .
 
 <https://purl.org/oquo-oquare#RelationshipRichnessMetricScale>
         a       <https://purl.org/oquo#RawScale> ;
         <http://purl.org/net/QualityModel#hasRankigFunction>
                 <http://purl.org/net/QualityModel#HigherBest> .
 
-<https://purl.org/oquo-data/observation-0a040712-457f-4ba3-9d3c-6497e173c87b>
-        a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Observation> ;
-        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasMeasurement>
-                <https://purl.org/oquo-data/metric-db75e03e-b9e8-438b-b025-7debd4f26a1a> ;
-        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#ofEntity>
-                <https://purl.org/oquo-core/v2.2.2> ;
-        <http://www.w3.org/2006/time#hasTime>
-                <https://purl.org/oquo-data/instant-6f7ed7e3-3661-4713-844f-6845998a1c57> .
-
 <https://purl.org/oquo-oquare#ResponseForAClassMetricScale>
         a       <https://purl.org/oquo#RawScale> ;
         <http://purl.org/net/QualityModel#hasRankigFunction>
                 <http://purl.org/net/QualityModel#HigherBest> .
-
-<https://purl.org/oquo-data/observation-ebdd060b-c6d5-43f3-8a5a-84db2eef6d24>
-        a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Observation> ;
-        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasMeasurement>
-                <https://purl.org/oquo-data/metric-87bd974b-083b-4021-b3d3-9f12b5421bdc> ;
-        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#ofEntity>
-                <https://purl.org/oquo-core/v2.2.2> ;
-        <http://www.w3.org/2006/time#hasTime>
-                <https://purl.org/oquo-data/instant-876583a4-9cab-4501-b87f-234181014d76> .
 
 <https://purl.org/oquo-oquare#Tangledness2MetricScale>
         a       <https://purl.org/oquo#RawScale> ;
         <http://purl.org/net/QualityModel#hasRankigFunction>
                 <http://purl.org/net/QualityModel#LowerBest> .
 
-<https://purl.org/oquo-data/qualityValue-3943b047-5e49-48a9-a25a-dfd29ae44d23>
-        a       <http://www.w3.org/ns/prov#Entity> , <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#MeasuredValue> , <http://purl.org/net/EvaluationResult#QualityValue> ;
-        <http://purl.org/net/EvaluationResult#forMeasure>
-                <https://purl.org/oquo-data/metric-df78518f-48e8-42b9-9803-af948efc9426> ;
-        <http://purl.org/net/EvaluationResult#hasLiteralValue>
-                "3.6315789473684212"^^<http://www.w3.org/2001/XMLSchema#double> ;
-        <http://purl.org/net/EvaluationResult#isMeasuredOnScale>
-                <https://purl.org/oquo-oquare#NumberOfChildrenClassesMetricScale> ;
-        <http://purl.org/net/EvaluationResult#obtainedFrom>
-                <https://purl.org/oquo-data/evaluation-a99bb98e-dc44-44c0-84b5-ed5dca6734ed> ;
-        <http://www.w3.org/ns/prov#wasAttributedTo>
-                <https://purl.org/oquo-oquare#oquare-software-agent> ;
-        <http://www.w3.org/ns/prov#wasGeneratedBy>
-                <https://purl.org/oquo-data/evaluation-a99bb98e-dc44-44c0-84b5-ed5dca6734ed> .
-
-<https://purl.org/oquo-data/qualityValue-2b8c466b-a2c3-4631-a320-85b421cf2c43>
-        a       <http://www.w3.org/ns/prov#Entity> , <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#MeasuredValue> , <http://purl.org/net/EvaluationResult#QualityValue> ;
-        <http://purl.org/net/EvaluationResult#forMeasure>
-                <https://purl.org/oquo-data/metric-a636ae1d-e9fe-4c70-bf45-7bfe5a694c82> ;
-        <http://purl.org/net/EvaluationResult#hasLiteralValue>
-                "1.826086956521739"^^<http://www.w3.org/2001/XMLSchema#double> ;
-        <http://purl.org/net/EvaluationResult#isMeasuredOnScale>
-                <https://purl.org/oquo-oquare#AnnotationRichnessMetricScale> ;
-        <http://purl.org/net/EvaluationResult#obtainedFrom>
-                <https://purl.org/oquo-data/evaluation-f4389b08-6849-4de6-85ac-2596d9375f0d> ;
-        <http://www.w3.org/ns/prov#wasAttributedTo>
-                <https://purl.org/oquo-oquare#oquare-software-agent> ;
-        <http://www.w3.org/ns/prov#wasGeneratedBy>
-                <https://purl.org/oquo-data/evaluation-f4389b08-6849-4de6-85ac-2596d9375f0d> .
-
-<https://purl.org/oquo-data/qualityValue-06e8edc3-0403-418b-9340-ff8a861a4fdd>
-        a       <http://www.w3.org/ns/prov#Entity> , <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#MeasuredValue> , <http://purl.org/net/EvaluationResult#QualityValue> ;
-        <http://purl.org/net/EvaluationResult#forMeasure>
-                <https://purl.org/oquo-data/metric-70b9d1f7-a975-4fc6-b870-ba4ea8eb002a> ;
-        <http://purl.org/net/EvaluationResult#hasLiteralValue>
-                "0.8261964735516373"^^<http://www.w3.org/2001/XMLSchema#double> ;
-        <http://purl.org/net/EvaluationResult#isMeasuredOnScale>
-                <https://purl.org/oquo-oquare#RelationshipRichnessMetricScale> ;
-        <http://purl.org/net/EvaluationResult#obtainedFrom>
-                <https://purl.org/oquo-data/evaluation-80e04441-95b2-4b73-897c-8229acfa8d0e> ;
-        <http://www.w3.org/ns/prov#wasAttributedTo>
-                <https://purl.org/oquo-oquare#oquare-software-agent> ;
-        <http://www.w3.org/ns/prov#wasGeneratedBy>
-                <https://purl.org/oquo-data/evaluation-80e04441-95b2-4b73-897c-8229acfa8d0e> .
-
-<https://purl.org/oquo-data/metric-3a60591a-9412-4102-a3f2-c6e2531a2a28>
-        a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Measurement> , <https://purl.org/oquo-oquare#LackOfCohesionInMethodsMetric> ;
+<https://purl.org/oquo-data/metric-e733cb3d-1e90-4924-ba3a-8a2d70ed7969>
+        a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Measurement> , <https://purl.org/oquo-oquare#TanglednessMetric> ;
         <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasValue>
-                <https://purl.org/oquo-data/qualityValue-58b0b87d-3e42-4454-bbc8-6c5e06463b8f> ;
+                <https://purl.org/oquo-data/qualityValue-ec1bf0e1-74ed-4f9a-bba2-6558efc4ea82> ;
         <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#measurementFor>
-                <https://purl.org/oquo-data/observation-5276e028-e737-46d5-aed9-553cd281029b> ;
+                <https://purl.org/oquo-data/observation-19b3176f-ed86-411a-948b-ed6a48b3446f> ;
         <http://purl.org/net/QualityModel#hasScale>
-                <https://purl.org/oquo-oquare#LackOfCohesionInMethodsMetricScale> .
+                <https://purl.org/oquo-oquare#TanglednessMetricScale> .
 
-<https://purl.org/oquo-data/evaluation-378e9d50-9cf3-4f04-b7e7-0df46b07a669>
+<https://purl.org/oquo-data/evaluation-6f41d658-fdce-4199-ac93-6e90d03a6a31>
         a       <http://www.w3.org/ns/prov#Activity> , <http://purl.org/net/EvaluationResult#Evaluation> ;
         <http://purl.org/net/EvaluationResult#evaluatedSubject>
                 <https://purl.org/oquo-core/v2.2.2> ;
         <http://purl.org/net/EvaluationResult#inputData>
                 <https://purl.org/oquo-core/v2.2.2> ;
         <http://purl.org/net/EvaluationResult#producedQualityValue>
-                <https://purl.org/oquo-data/qualityValue-8bdc2412-9a05-4336-999a-b47c44526156> ;
+                <https://purl.org/oquo-data/qualityValue-576781e3-d203-4386-aa07-cb9ba5693b14> ;
         <http://www.w3.org/2006/time#hasTime>
-                <https://purl.org/oquo-data/instant-a9202d75-48e9-4a95-b9c2-60aebe004a73> ;
+                <https://purl.org/oquo-data/instant-fa0b6409-c461-4464-8c0a-e17ae999b545> ;
         <http://www.w3.org/ns/prov#generated>
-                <https://purl.org/oquo-data/qualityValue-8bdc2412-9a05-4336-999a-b47c44526156> ;
+                <https://purl.org/oquo-data/qualityValue-576781e3-d203-4386-aa07-cb9ba5693b14> ;
         <http://www.w3.org/ns/prov#wasAssociatedWith>
                 <https://purl.org/oquo-oquare#oquare-software-agent> ;
         <https://purl.org/oquo#hasObservation>
-                <https://purl.org/oquo-data/observation-612043eb-e955-40fa-a48c-976ea9851814> .
+                <https://purl.org/oquo-data/observation-715d608f-d014-46f9-83d4-7af9aa93b73f> .
 
-<https://purl.org/oquo-data/qualityValue-6828a8c1-dd2d-457a-860d-da2cec05d4e8>
+<https://purl.org/oquo-data/observation-30a20bbd-460a-43ef-90e1-795a470ed692>
+        a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Observation> ;
+        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasMeasurement>
+                <https://purl.org/oquo-data/metric-2ac8a4e0-6723-49d1-ae90-68882a55815f> ;
+        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#ofEntity>
+                <https://purl.org/oquo-core/v2.2.2> ;
+        <http://www.w3.org/2006/time#hasTime>
+                <https://purl.org/oquo-data/instant-40758994-fff7-4add-bb0a-85736609ac73> .
+
+<https://purl.org/oquo-data/qualityValue-6c3c704b-0a8e-41ea-88bd-2ac8e1e4ef47>
         a       <http://www.w3.org/ns/prov#Entity> , <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#MeasuredValue> , <http://purl.org/net/EvaluationResult#QualityValue> ;
         <http://purl.org/net/EvaluationResult#forMeasure>
-                <https://purl.org/oquo-data/metric-307b76fc-b7cb-4ac5-968c-a850a128b8cf> ;
+                <https://purl.org/oquo-data/metric-0bf47ea5-5155-4bbd-bb96-b0b29f700e6e> ;
+        <http://purl.org/net/EvaluationResult#hasLiteralValue>
+                "2.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
+        <http://purl.org/net/EvaluationResult#isMeasuredOnScale>
+                <https://purl.org/oquo-oquare#Tangledness2MetricScale> ;
+        <http://purl.org/net/EvaluationResult#obtainedFrom>
+                <https://purl.org/oquo-data/evaluation-7295e234-1522-41fc-bcec-408255258a6b> ;
+        <http://www.w3.org/ns/prov#wasAttributedTo>
+                <https://purl.org/oquo-oquare#oquare-software-agent> ;
+        <http://www.w3.org/ns/prov#wasGeneratedBy>
+                <https://purl.org/oquo-data/evaluation-7295e234-1522-41fc-bcec-408255258a6b> .
+
+<https://purl.org/oquo-data/evaluation-73e6df9a-d6f5-4ffd-b27e-0a989c2ff405>
+        a       <http://www.w3.org/ns/prov#Activity> , <http://purl.org/net/EvaluationResult#Evaluation> ;
+        <http://purl.org/net/EvaluationResult#evaluatedSubject>
+                <https://purl.org/oquo-core/v2.2.2> ;
+        <http://purl.org/net/EvaluationResult#inputData>
+                <https://purl.org/oquo-core/v2.2.2> ;
+        <http://purl.org/net/EvaluationResult#producedQualityValue>
+                <https://purl.org/oquo-data/qualityValue-340f8715-0ef0-4839-bdf5-b58b56d44ff9> ;
+        <http://www.w3.org/2006/time#hasTime>
+                <https://purl.org/oquo-data/instant-9c249ada-281c-420c-9546-0a23e817b30b> ;
+        <http://www.w3.org/ns/prov#generated>
+                <https://purl.org/oquo-data/qualityValue-340f8715-0ef0-4839-bdf5-b58b56d44ff9> ;
+        <http://www.w3.org/ns/prov#wasAssociatedWith>
+                <https://purl.org/oquo-oquare#oquare-software-agent> ;
+        <https://purl.org/oquo#hasObservation>
+                <https://purl.org/oquo-data/observation-e5ce3719-5126-4291-9c10-4ba4a1240b60> .
+
+<https://purl.org/oquo-data/qualityValue-feb2be05-aac6-4d8e-9414-fdb0ae969384>
+        a       <http://www.w3.org/ns/prov#Entity> , <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#MeasuredValue> , <http://purl.org/net/EvaluationResult#QualityValue> ;
+        <http://purl.org/net/EvaluationResult#forMeasure>
+                <https://purl.org/oquo-data/metric-671fb51a-65cf-4640-93ec-35396bb9af33> ;
         <http://purl.org/net/EvaluationResult#hasLiteralValue>
                 "1.02"^^<http://www.w3.org/2001/XMLSchema#double> ;
         <http://purl.org/net/EvaluationResult#isMeasuredOnScale>
                 <https://purl.org/oquo-oquare#NumberOfAncestorClassesMetricScale> ;
         <http://purl.org/net/EvaluationResult#obtainedFrom>
-                <https://purl.org/oquo-data/evaluation-911dfb82-af2d-40a5-8d06-db2bb5972adb> ;
+                <https://purl.org/oquo-data/evaluation-3eb0056e-2264-45e4-8865-f290b0aa849b> ;
         <http://www.w3.org/ns/prov#wasAttributedTo>
                 <https://purl.org/oquo-oquare#oquare-software-agent> ;
         <http://www.w3.org/ns/prov#wasGeneratedBy>
-                <https://purl.org/oquo-data/evaluation-911dfb82-af2d-40a5-8d06-db2bb5972adb> .
+                <https://purl.org/oquo-data/evaluation-3eb0056e-2264-45e4-8865-f290b0aa849b> .
 
-<https://purl.org/oquo-data/metric-f46312ac-e177-476a-a693-f36ba0204ccd>
-        a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Measurement> , <https://purl.org/oquo-oquare#AttributeRichnessMetric> ;
+<https://purl.org/oquo-data/evaluation-e82b5c2e-1280-4b1e-b7a3-e9370f50eb33>
+        a       <http://www.w3.org/ns/prov#Activity> , <http://purl.org/net/EvaluationResult#Evaluation> ;
+        <http://purl.org/net/EvaluationResult#evaluatedSubject>
+                <https://purl.org/oquo-core/v2.2.2> ;
+        <http://purl.org/net/EvaluationResult#inputData>
+                <https://purl.org/oquo-core/v2.2.2> ;
+        <http://purl.org/net/EvaluationResult#producedQualityValue>
+                <https://purl.org/oquo-data/qualityValue-5131bb79-d46d-4f40-80f4-e858c42e53c0> ;
+        <http://www.w3.org/2006/time#hasTime>
+                <https://purl.org/oquo-data/instant-00858b76-9f58-4ebb-a0e4-9bdca18309f4> ;
+        <http://www.w3.org/ns/prov#generated>
+                <https://purl.org/oquo-data/qualityValue-5131bb79-d46d-4f40-80f4-e858c42e53c0> ;
+        <http://www.w3.org/ns/prov#wasAssociatedWith>
+                <https://purl.org/oquo-oquare#oquare-software-agent> ;
+        <https://purl.org/oquo#hasObservation>
+                <https://purl.org/oquo-data/observation-69a4d386-a76a-4dc7-a7c5-fe22324c63df> .
+
+<https://purl.org/oquo-data/metric-750ce77b-3bd9-4500-8a25-748fde9e3f98>
+        a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Measurement> , <https://purl.org/oquo-oquare#PropertiesRichnessMetric> ;
         <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasValue>
-                <https://purl.org/oquo-data/qualityValue-32a02a1f-3374-444f-af9b-15e1464ab662> ;
+                <https://purl.org/oquo-data/qualityValue-126e3d58-3c39-426d-b88b-dc56749f6dee> ;
         <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#measurementFor>
-                <https://purl.org/oquo-data/observation-5ed6a73c-8281-4b31-b963-60a10241cadd> ;
+                <https://purl.org/oquo-data/observation-ba3bd1f0-327b-4016-8358-83f5b0810f8a> ;
         <http://purl.org/net/QualityModel#hasScale>
-                <https://purl.org/oquo-oquare#AttributeRichnessMetricScale> .
+                <https://purl.org/oquo-oquare#PropertiesRichnessMetricScale> .
+
+<https://purl.org/oquo-data/qualityValue-18a35a81-5ec5-4168-ab20-5d31dce8f67e>
+        a       <http://www.w3.org/ns/prov#Entity> , <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#MeasuredValue> , <http://purl.org/net/EvaluationResult#QualityValue> ;
+        <http://purl.org/net/EvaluationResult#forMeasure>
+                <https://purl.org/oquo-data/metric-a25e2127-74d8-4af9-9b9c-2a4289586e25> ;
+        <http://purl.org/net/EvaluationResult#hasLiteralValue>
+                "2.215686274509804"^^<http://www.w3.org/2001/XMLSchema#double> ;
+        <http://purl.org/net/EvaluationResult#isMeasuredOnScale>
+                <https://purl.org/oquo-oquare#LackOfCohesionInMethodsMetricScale> ;
+        <http://purl.org/net/EvaluationResult#obtainedFrom>
+                <https://purl.org/oquo-data/evaluation-71335e16-70b2-4f60-83d2-cca455cbaeaf> ;
+        <http://www.w3.org/ns/prov#wasAttributedTo>
+                <https://purl.org/oquo-oquare#oquare-software-agent> ;
+        <http://www.w3.org/ns/prov#wasGeneratedBy>
+                <https://purl.org/oquo-data/evaluation-71335e16-70b2-4f60-83d2-cca455cbaeaf> .
+
+<https://purl.org/oquo-data/observation-21d18e4a-a9e9-476b-9fd0-31713047fdcd>
+        a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Observation> ;
+        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasMeasurement>
+                <https://purl.org/oquo-data/metric-be347b5d-4f29-4bfa-949e-29953403d90b> ;
+        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#ofEntity>
+                <https://purl.org/oquo-core/v2.2.2> ;
+        <http://www.w3.org/2006/time#hasTime>
+                <https://purl.org/oquo-data/instant-ab594b25-1311-4914-840c-f318857b1b7e> .
 
 <https://purl.org/oquo-oquare#AncestorsPerClassMetricScale>
         a       <https://purl.org/oquo#RawScale> ;
         <http://purl.org/net/QualityModel#hasRankigFunction>
                 <http://purl.org/net/QualityModel#HigherBest> .
 
-<https://purl.org/oquo-data/observation-94601a48-e6f6-4cea-aa65-3a81a669927e>
+<https://purl.org/oquo-data/evaluation-7531521b-760b-4c57-87d7-3374ff96e34c>
+        a       <http://www.w3.org/ns/prov#Activity> , <http://purl.org/net/EvaluationResult#Evaluation> ;
+        <http://purl.org/net/EvaluationResult#evaluatedSubject>
+                <https://purl.org/oquo-core/v2.2.2> ;
+        <http://purl.org/net/EvaluationResult#inputData>
+                <https://purl.org/oquo-core/v2.2.2> ;
+        <http://purl.org/net/EvaluationResult#producedQualityValue>
+                <https://purl.org/oquo-data/qualityValue-89e80ddb-797c-4329-a8b9-f7a43e102e55> ;
+        <http://www.w3.org/2006/time#hasTime>
+                <https://purl.org/oquo-data/instant-ab594b25-1311-4914-840c-f318857b1b7e> ;
+        <http://www.w3.org/ns/prov#generated>
+                <https://purl.org/oquo-data/qualityValue-89e80ddb-797c-4329-a8b9-f7a43e102e55> ;
+        <http://www.w3.org/ns/prov#wasAssociatedWith>
+                <https://purl.org/oquo-oquare#oquare-software-agent> ;
+        <https://purl.org/oquo#hasObservation>
+                <https://purl.org/oquo-data/observation-21d18e4a-a9e9-476b-9fd0-31713047fdcd> .
+
+<https://purl.org/oquo-data/instant-9da21900-beba-41e8-a8a0-455e9711fe3c>
+        a       <http://www.w3.org/2006/time#Instant> ;
+        <http://www.w3.org/2006/time#inXSDDateTime>
+                "2026-12-06T14:53:21.559Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+
+<https://purl.org/oquo-data/metric-f20efa41-943f-4a17-aa67-497cfc6b155f>
+        a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Measurement> , <https://purl.org/oquo-oquare#WeightMethodPerClass2Metric> ;
+        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasValue>
+                <https://purl.org/oquo-data/qualityValue-185dddd9-1903-4015-acaa-1ad37c0e27ef> ;
+        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#measurementFor>
+                <https://purl.org/oquo-data/observation-d48ab46a-5edf-48d1-addc-cd2f509ca92d> ;
+        <http://purl.org/net/QualityModel#hasScale>
+                <https://purl.org/oquo-oquare#WeightMethodPerClass2MetricScale> .
+
+<https://purl.org/oquo-data/observation-280e67eb-44f1-452f-95ca-7a4e507e3d1e>
         a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Observation> ;
         <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasMeasurement>
-                <https://purl.org/oquo-data/metric-21f89c53-a691-441c-b1cd-baf39b47bf1f> ;
+                <https://purl.org/oquo-data/metric-0bf47ea5-5155-4bbd-bb96-b0b29f700e6e> ;
         <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#ofEntity>
                 <https://purl.org/oquo-core/v2.2.2> ;
         <http://www.w3.org/2006/time#hasTime>
-                <https://purl.org/oquo-data/instant-7750679a-d1b4-49da-a6a7-f2b0e99445ab> .
+                <https://purl.org/oquo-data/instant-96f39246-81a9-4242-91c5-f5c5dc054c3e> .
 
-<https://purl.org/oquo-data/evaluation-5da99b7a-0f7b-4e51-9708-fbde936b9dda>
+<https://purl.org/oquo-data/qualityValue-5131bb79-d46d-4f40-80f4-e858c42e53c0>
+        a       <http://www.w3.org/ns/prov#Entity> , <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#MeasuredValue> , <http://purl.org/net/EvaluationResult#QualityValue> ;
+        <http://purl.org/net/EvaluationResult#forMeasure>
+                <https://purl.org/oquo-data/metric-eb3d9902-646a-4dd0-96d4-14675f5596f4> ;
+        <http://purl.org/net/EvaluationResult#hasLiteralValue>
+                "2.26"^^<http://www.w3.org/2001/XMLSchema#double> ;
+        <http://purl.org/net/EvaluationResult#isMeasuredOnScale>
+                <https://purl.org/oquo-oquare#WeightMethodPerClassMetricScale> ;
+        <http://purl.org/net/EvaluationResult#obtainedFrom>
+                <https://purl.org/oquo-data/evaluation-e82b5c2e-1280-4b1e-b7a3-e9370f50eb33> ;
+        <http://www.w3.org/ns/prov#wasAttributedTo>
+                <https://purl.org/oquo-oquare#oquare-software-agent> ;
+        <http://www.w3.org/ns/prov#wasGeneratedBy>
+                <https://purl.org/oquo-data/evaluation-e82b5c2e-1280-4b1e-b7a3-e9370f50eb33> .
+
+<https://purl.org/oquo-data/evaluation-306122b5-3b5f-4cb6-b57d-e723de016d40>
         a       <http://www.w3.org/ns/prov#Activity> , <http://purl.org/net/EvaluationResult#Evaluation> ;
         <http://purl.org/net/EvaluationResult#evaluatedSubject>
                 <https://purl.org/oquo-core/v2.2.2> ;
         <http://purl.org/net/EvaluationResult#inputData>
                 <https://purl.org/oquo-core/v2.2.2> ;
         <http://purl.org/net/EvaluationResult#producedQualityValue>
-                <https://purl.org/oquo-data/qualityValue-934d35ce-cdf7-4022-8edd-156d73ec5dec> ;
+                <https://purl.org/oquo-data/qualityValue-d53d958f-4917-4043-a346-89a23edec73b> ;
         <http://www.w3.org/2006/time#hasTime>
-                <https://purl.org/oquo-data/instant-cdccdb5f-7225-4173-b08e-4286919a9d6d> ;
+                <https://purl.org/oquo-data/instant-7bf0173f-b363-4175-9968-05634b8d14db> ;
         <http://www.w3.org/ns/prov#generated>
-                <https://purl.org/oquo-data/qualityValue-934d35ce-cdf7-4022-8edd-156d73ec5dec> ;
+                <https://purl.org/oquo-data/qualityValue-d53d958f-4917-4043-a346-89a23edec73b> ;
         <http://www.w3.org/ns/prov#wasAssociatedWith>
                 <https://purl.org/oquo-oquare#oquare-software-agent> ;
         <https://purl.org/oquo#hasObservation>
-                <https://purl.org/oquo-data/observation-b81d74bc-dca4-4759-969f-082da670b9ad> .
+                <https://purl.org/oquo-data/observation-9ce69541-0f20-4d32-b0cc-611fc2210e46> .
 
-<https://purl.org/oquo-data/instant-876583a4-9cab-4501-b87f-234181014d76>
+<https://purl.org/oquo-data/observation-6a503387-0002-41b5-8446-ae8d49c6eab1>
+        a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Observation> ;
+        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasMeasurement>
+                <https://purl.org/oquo-data/metric-c42de99c-efdb-40c3-b8b6-c94b43ed61be> ;
+        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#ofEntity>
+                <https://purl.org/oquo-core/v2.2.2> ;
+        <http://www.w3.org/2006/time#hasTime>
+                <https://purl.org/oquo-data/instant-9da21900-beba-41e8-a8a0-455e9711fe3c> .
+
+<https://purl.org/oquo-data/instant-ab594b25-1311-4914-840c-f318857b1b7e>
         a       <http://www.w3.org/2006/time#Instant> ;
         <http://www.w3.org/2006/time#inXSDDateTime>
-                "2026-11-25T14:12:34.49Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+                "2026-12-06T14:53:21.559Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 
-<https://purl.org/oquo-data/metric-a636ae1d-e9fe-4c70-bf45-7bfe5a694c82>
-        a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Measurement> , <https://purl.org/oquo-oquare#AnnotationRichnessMetric> ;
-        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasValue>
-                <https://purl.org/oquo-data/qualityValue-2b8c466b-a2c3-4631-a320-85b421cf2c43> ;
-        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#measurementFor>
-                <https://purl.org/oquo-data/observation-92f077c0-ad2c-4b73-83e1-adb4599992c3> ;
-        <http://purl.org/net/QualityModel#hasScale>
-                <https://purl.org/oquo-oquare#AnnotationRichnessMetricScale> .
-
-<https://purl.org/oquo-data/evaluation-3516bc13-e33d-4b57-93fc-6c5fb9ee6220>
+<https://purl.org/oquo-data/evaluation-188bc302-aaea-4757-a684-0aa9689ac11e>
         a       <http://www.w3.org/ns/prov#Activity> , <http://purl.org/net/EvaluationResult#Evaluation> ;
         <http://purl.org/net/EvaluationResult#evaluatedSubject>
                 <https://purl.org/oquo-core/v2.2.2> ;
         <http://purl.org/net/EvaluationResult#inputData>
                 <https://purl.org/oquo-core/v2.2.2> ;
         <http://purl.org/net/EvaluationResult#producedQualityValue>
-                <https://purl.org/oquo-data/qualityValue-b72dfe31-142d-40ff-a6e6-dc9ec26b2961> ;
+                <https://purl.org/oquo-data/qualityValue-d4ee5230-2773-401b-b868-5e5a67fddc78> ;
         <http://www.w3.org/2006/time#hasTime>
-                <https://purl.org/oquo-data/instant-bc764f6c-ff1c-4b32-863f-948282065daa> ;
+                <https://purl.org/oquo-data/instant-bb4c4641-c68f-42ef-b077-62cf23ac0eda> ;
         <http://www.w3.org/ns/prov#generated>
-                <https://purl.org/oquo-data/qualityValue-b72dfe31-142d-40ff-a6e6-dc9ec26b2961> ;
+                <https://purl.org/oquo-data/qualityValue-d4ee5230-2773-401b-b868-5e5a67fddc78> ;
         <http://www.w3.org/ns/prov#wasAssociatedWith>
                 <https://purl.org/oquo-oquare#oquare-software-agent> ;
         <https://purl.org/oquo#hasObservation>
-                <https://purl.org/oquo-data/observation-8a73ce41-dabd-46fa-be70-99e5c2e569e9> .
+                <https://purl.org/oquo-data/observation-972bd471-d3cb-4cb5-9846-f4a4918c3ff1> .
 
-<https://purl.org/oquo-data/evaluation-80e04441-95b2-4b73-897c-8229acfa8d0e>
-        a       <http://www.w3.org/ns/prov#Activity> , <http://purl.org/net/EvaluationResult#Evaluation> ;
-        <http://purl.org/net/EvaluationResult#evaluatedSubject>
-                <https://purl.org/oquo-core/v2.2.2> ;
-        <http://purl.org/net/EvaluationResult#inputData>
-                <https://purl.org/oquo-core/v2.2.2> ;
-        <http://purl.org/net/EvaluationResult#producedQualityValue>
-                <https://purl.org/oquo-data/qualityValue-06e8edc3-0403-418b-9340-ff8a861a4fdd> ;
-        <http://www.w3.org/2006/time#hasTime>
-                <https://purl.org/oquo-data/instant-78bf7863-69a0-4ef5-b81e-3b528d1dced6> ;
-        <http://www.w3.org/ns/prov#generated>
-                <https://purl.org/oquo-data/qualityValue-06e8edc3-0403-418b-9340-ff8a861a4fdd> ;
-        <http://www.w3.org/ns/prov#wasAssociatedWith>
+<https://purl.org/oquo-data/qualityValue-576781e3-d203-4386-aa07-cb9ba5693b14>
+        a       <http://www.w3.org/ns/prov#Entity> , <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#MeasuredValue> , <http://purl.org/net/EvaluationResult#QualityValue> ;
+        <http://purl.org/net/EvaluationResult#forMeasure>
+                <https://purl.org/oquo-data/metric-32d246de-7a1d-45c5-90af-6fdf3a487e5c> ;
+        <http://purl.org/net/EvaluationResult#hasLiteralValue>
+                "1.0"^^<http://www.w3.org/2001/XMLSchema#double> ;
+        <http://purl.org/net/EvaluationResult#isMeasuredOnScale>
+                <https://purl.org/oquo-oquare#RelationshipsPerClassMetricScale> ;
+        <http://purl.org/net/EvaluationResult#obtainedFrom>
+                <https://purl.org/oquo-data/evaluation-6f41d658-fdce-4199-ac93-6e90d03a6a31> ;
+        <http://www.w3.org/ns/prov#wasAttributedTo>
                 <https://purl.org/oquo-oquare#oquare-software-agent> ;
-        <https://purl.org/oquo#hasObservation>
-                <https://purl.org/oquo-data/observation-7fcc4089-d251-4b11-8f79-b0deee48c75d> .
+        <http://www.w3.org/ns/prov#wasGeneratedBy>
+                <https://purl.org/oquo-data/evaluation-6f41d658-fdce-4199-ac93-6e90d03a6a31> .
+
+<https://purl.org/oquo-data/instant-00858b76-9f58-4ebb-a0e4-9bdca18309f4>
+        a       <http://www.w3.org/2006/time#Instant> ;
+        <http://www.w3.org/2006/time#inXSDDateTime>
+                "2026-12-06T14:53:21.559Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 
 <https://purl.org/oquo-oquare#WeightMethodPerClassMetricScale>
         a       <https://purl.org/oquo#RawScale> ;
         <http://purl.org/net/QualityModel#hasRankigFunction>
                 <http://purl.org/net/QualityModel#LowerBest> .
 
-<https://purl.org/oquo-data/qualityValue-a8700477-e156-4d00-bcd8-81d71e58254b>
-        a       <http://www.w3.org/ns/prov#Entity> , <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#MeasuredValue> , <http://purl.org/net/EvaluationResult#QualityValue> ;
-        <http://purl.org/net/EvaluationResult#forMeasure>
-                <https://purl.org/oquo-data/metric-e807f113-612a-4105-b7d8-f1560d10176c> ;
-        <http://purl.org/net/EvaluationResult#hasLiteralValue>
-                "0.014705882352941176"^^<http://www.w3.org/2001/XMLSchema#double> ;
-        <http://purl.org/net/EvaluationResult#isMeasuredOnScale>
-                <https://purl.org/oquo-oquare#TanglednessMetricScale> ;
-        <http://purl.org/net/EvaluationResult#obtainedFrom>
-                <https://purl.org/oquo-data/evaluation-ca8901f7-85e7-40f4-b270-109cd81f6be7> ;
-        <http://www.w3.org/ns/prov#wasAttributedTo>
+<https://purl.org/oquo-data/evaluation-3820d4cc-ef73-43b2-837a-8c7bcb6cdce3>
+        a       <http://www.w3.org/ns/prov#Activity> , <http://purl.org/net/EvaluationResult#Evaluation> ;
+        <http://purl.org/net/EvaluationResult#evaluatedSubject>
+                <https://purl.org/oquo-core/v2.2.2> ;
+        <http://purl.org/net/EvaluationResult#inputData>
+                <https://purl.org/oquo-core/v2.2.2> ;
+        <http://purl.org/net/EvaluationResult#producedQualityValue>
+                <https://purl.org/oquo-data/qualityValue-747204c5-ac3d-4d52-ae35-7ffc8193340f> ;
+        <http://www.w3.org/2006/time#hasTime>
+                <https://purl.org/oquo-data/instant-da54f14c-650b-4224-8668-de7a2e0c484a> ;
+        <http://www.w3.org/ns/prov#generated>
+                <https://purl.org/oquo-data/qualityValue-747204c5-ac3d-4d52-ae35-7ffc8193340f> ;
+        <http://www.w3.org/ns/prov#wasAssociatedWith>
                 <https://purl.org/oquo-oquare#oquare-software-agent> ;
-        <http://www.w3.org/ns/prov#wasGeneratedBy>
-                <https://purl.org/oquo-data/evaluation-ca8901f7-85e7-40f4-b270-109cd81f6be7> .
+        <https://purl.org/oquo#hasObservation>
+                <https://purl.org/oquo-data/observation-36f96a3d-9cc7-44a5-9229-e8a737ff3e19> .
 
-<https://purl.org/oquo-data/qualityValue-32a02a1f-3374-444f-af9b-15e1464ab662>
-        a       <http://www.w3.org/ns/prov#Entity> , <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#MeasuredValue> , <http://purl.org/net/EvaluationResult#QualityValue> ;
-        <http://purl.org/net/EvaluationResult#forMeasure>
-                <https://purl.org/oquo-data/metric-f46312ac-e177-476a-a693-f36ba0204ccd> ;
-        <http://purl.org/net/EvaluationResult#hasLiteralValue>
-                "17.10144927536232"^^<http://www.w3.org/2001/XMLSchema#double> ;
-        <http://purl.org/net/EvaluationResult#isMeasuredOnScale>
-                <https://purl.org/oquo-oquare#AttributeRichnessMetricScale> ;
-        <http://purl.org/net/EvaluationResult#obtainedFrom>
-                <https://purl.org/oquo-data/evaluation-9e6b9079-5b53-401d-adbd-bf264503420a> ;
-        <http://www.w3.org/ns/prov#wasAttributedTo>
+<https://purl.org/oquo-data/evaluation-71335e16-70b2-4f60-83d2-cca455cbaeaf>
+        a       <http://www.w3.org/ns/prov#Activity> , <http://purl.org/net/EvaluationResult#Evaluation> ;
+        <http://purl.org/net/EvaluationResult#evaluatedSubject>
+                <https://purl.org/oquo-core/v2.2.2> ;
+        <http://purl.org/net/EvaluationResult#inputData>
+                <https://purl.org/oquo-core/v2.2.2> ;
+        <http://purl.org/net/EvaluationResult#producedQualityValue>
+                <https://purl.org/oquo-data/qualityValue-18a35a81-5ec5-4168-ab20-5d31dce8f67e> ;
+        <http://www.w3.org/2006/time#hasTime>
+                <https://purl.org/oquo-data/instant-64bd27d5-a464-4eee-b9f0-5c8c28b58467> ;
+        <http://www.w3.org/ns/prov#generated>
+                <https://purl.org/oquo-data/qualityValue-18a35a81-5ec5-4168-ab20-5d31dce8f67e> ;
+        <http://www.w3.org/ns/prov#wasAssociatedWith>
                 <https://purl.org/oquo-oquare#oquare-software-agent> ;
-        <http://www.w3.org/ns/prov#wasGeneratedBy>
-                <https://purl.org/oquo-data/evaluation-9e6b9079-5b53-401d-adbd-bf264503420a> .
-
-<https://purl.org/oquo-data/instant-69a3685b-5404-4cb4-956a-f539cb23a656>
-        a       <http://www.w3.org/2006/time#Instant> ;
-        <http://www.w3.org/2006/time#inXSDDateTime>
-                "2026-11-25T14:12:34.49Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-
-<https://purl.org/oquo-data/qualityValue-fab14efb-04d3-4483-8c36-789bea34dfba>
-        a       <http://www.w3.org/ns/prov#Entity> , <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#MeasuredValue> , <http://purl.org/net/EvaluationResult#QualityValue> ;
-        <http://purl.org/net/EvaluationResult#forMeasure>
-                <https://purl.org/oquo-data/metric-21f89c53-a691-441c-b1cd-baf39b47bf1f> ;
-        <http://purl.org/net/EvaluationResult#hasLiteralValue>
-                "2.26"^^<http://www.w3.org/2001/XMLSchema#double> ;
-        <http://purl.org/net/EvaluationResult#isMeasuredOnScale>
-                <https://purl.org/oquo-oquare#WeightMethodPerClassMetricScale> ;
-        <http://purl.org/net/EvaluationResult#obtainedFrom>
-                <https://purl.org/oquo-data/evaluation-637a5331-47bf-4ac4-96fe-8043c5bd2f85> ;
-        <http://www.w3.org/ns/prov#wasAttributedTo>
-                <https://purl.org/oquo-oquare#oquare-software-agent> ;
-        <http://www.w3.org/ns/prov#wasGeneratedBy>
-                <https://purl.org/oquo-data/evaluation-637a5331-47bf-4ac4-96fe-8043c5bd2f85> .
+        <https://purl.org/oquo#hasObservation>
+                <https://purl.org/oquo-data/observation-de762e5c-c42e-4643-94f0-b5862a974bcb> .
 
 <https://purl.org/oquo-oquare#WeightMethodPerClass2MetricScale>
         a       <https://purl.org/oquo#RawScale> ;
         <http://purl.org/net/QualityModel#hasRankigFunction>
                 <http://purl.org/net/QualityModel#LowerBest> .
 
-<https://purl.org/oquo-data/evaluation-be20ef45-4174-4722-9189-743bf2e51aed>
-        a       <http://www.w3.org/ns/prov#Activity> , <http://purl.org/net/EvaluationResult#Evaluation> ;
-        <http://purl.org/net/EvaluationResult#evaluatedSubject>
-                <https://purl.org/oquo-core/v2.2.2> ;
-        <http://purl.org/net/EvaluationResult#inputData>
-                <https://purl.org/oquo-core/v2.2.2> ;
-        <http://purl.org/net/EvaluationResult#producedQualityValue>
-                <https://purl.org/oquo-data/qualityValue-c56dedcc-206b-481e-950c-955bfd406819> ;
-        <http://www.w3.org/2006/time#hasTime>
-                <https://purl.org/oquo-data/instant-d29ba266-966e-4457-9b9a-5c7bc4d453c3> ;
-        <http://www.w3.org/ns/prov#generated>
-                <https://purl.org/oquo-data/qualityValue-c56dedcc-206b-481e-950c-955bfd406819> ;
-        <http://www.w3.org/ns/prov#wasAssociatedWith>
+<https://purl.org/oquo-data/qualityValue-5dbb3455-df8f-4e49-96a0-bcaaff5f0ef9>
+        a       <http://www.w3.org/ns/prov#Entity> , <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#MeasuredValue> , <http://purl.org/net/EvaluationResult#QualityValue> ;
+        <http://purl.org/net/EvaluationResult#forMeasure>
+                <https://purl.org/oquo-data/metric-848bbd21-8f88-40f7-ad58-ecd2ac7f89bd> ;
+        <http://purl.org/net/EvaluationResult#hasLiteralValue>
+                "0.057971014492753624"^^<http://www.w3.org/2001/XMLSchema#double> ;
+        <http://purl.org/net/EvaluationResult#isMeasuredOnScale>
+                <https://purl.org/oquo-oquare#ClassRichnessMetricScale> ;
+        <http://purl.org/net/EvaluationResult#obtainedFrom>
+                <https://purl.org/oquo-data/evaluation-83960c2a-eab8-4e18-9291-010da5aa9a0c> ;
+        <http://www.w3.org/ns/prov#wasAttributedTo>
                 <https://purl.org/oquo-oquare#oquare-software-agent> ;
-        <https://purl.org/oquo#hasObservation>
-                <https://purl.org/oquo-data/observation-78eae2e6-d4fa-42ed-82cb-4efb49e0f14b> .
+        <http://www.w3.org/ns/prov#wasGeneratedBy>
+                <https://purl.org/oquo-data/evaluation-83960c2a-eab8-4e18-9291-010da5aa9a0c> .
 
-<https://purl.org/oquo-data/instant-f67bc206-4e6f-4986-aa50-80f4f2fbfea2>
-        a       <http://www.w3.org/2006/time#Instant> ;
-        <http://www.w3.org/2006/time#inXSDDateTime>
-                "2026-11-25T14:12:34.49Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-
-<https://purl.org/oquo-data/instant-6f7ed7e3-3661-4713-844f-6845998a1c57>
-        a       <http://www.w3.org/2006/time#Instant> ;
-        <http://www.w3.org/2006/time#inXSDDateTime>
-                "2026-11-25T14:12:34.49Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-
-<https://purl.org/oquo-data/metric-70b9d1f7-a975-4fc6-b870-ba4ea8eb002a>
-        a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Measurement> , <https://purl.org/oquo-oquare#RelationshipRichnessMetric> ;
-        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasValue>
-                <https://purl.org/oquo-data/qualityValue-06e8edc3-0403-418b-9340-ff8a861a4fdd> ;
-        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#measurementFor>
-                <https://purl.org/oquo-data/observation-7fcc4089-d251-4b11-8f79-b0deee48c75d> ;
-        <http://purl.org/net/QualityModel#hasScale>
-                <https://purl.org/oquo-oquare#RelationshipRichnessMetricScale> .
-
-<https://purl.org/oquo-data/observation-78eae2e6-d4fa-42ed-82cb-4efb49e0f14b>
+<https://purl.org/oquo-data/observation-ba3bd1f0-327b-4016-8358-83f5b0810f8a>
         a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Observation> ;
         <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasMeasurement>
-                <https://purl.org/oquo-data/metric-fcdcdd13-a5a5-4deb-abef-0a1e72d74d3d> ;
+                <https://purl.org/oquo-data/metric-750ce77b-3bd9-4500-8a25-748fde9e3f98> ;
         <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#ofEntity>
                 <https://purl.org/oquo-core/v2.2.2> ;
         <http://www.w3.org/2006/time#hasTime>
-                <https://purl.org/oquo-data/instant-d29ba266-966e-4457-9b9a-5c7bc4d453c3> .
+                <https://purl.org/oquo-data/instant-4774ab38-6343-4fae-b098-df57fed04ee7> .
 
-<https://purl.org/oquo-data/observation-4102487f-ea38-489f-9b04-cc39fa38905e>
-        a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Observation> ;
-        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasMeasurement>
-                <https://purl.org/oquo-data/metric-df78518f-48e8-42b9-9803-af948efc9426> ;
-        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#ofEntity>
-                <https://purl.org/oquo-core/v2.2.2> ;
-        <http://www.w3.org/2006/time#hasTime>
-                <https://purl.org/oquo-data/instant-6d4135e5-7110-4734-b153-9f32a5bf0344> .
-
-<https://purl.org/oquo-data/evaluation-7690b2eb-2bd1-4063-bcad-5c38c15c6772>
-        a       <http://www.w3.org/ns/prov#Activity> , <http://purl.org/net/EvaluationResult#Evaluation> ;
-        <http://purl.org/net/EvaluationResult#evaluatedSubject>
-                <https://purl.org/oquo-core/v2.2.2> ;
-        <http://purl.org/net/EvaluationResult#inputData>
-                <https://purl.org/oquo-core/v2.2.2> ;
-        <http://purl.org/net/EvaluationResult#producedQualityValue>
-                <https://purl.org/oquo-data/qualityValue-8a0a7394-4653-4031-bd5a-77279595f641> ;
-        <http://www.w3.org/2006/time#hasTime>
-                <https://purl.org/oquo-data/instant-6f7ed7e3-3661-4713-844f-6845998a1c57> ;
-        <http://www.w3.org/ns/prov#generated>
-                <https://purl.org/oquo-data/qualityValue-8a0a7394-4653-4031-bd5a-77279595f641> ;
-        <http://www.w3.org/ns/prov#wasAssociatedWith>
-                <https://purl.org/oquo-oquare#oquare-software-agent> ;
-        <https://purl.org/oquo#hasObservation>
-                <https://purl.org/oquo-data/observation-0a040712-457f-4ba3-9d3c-6497e173c87b> .
-
-<https://purl.org/oquo-data/metric-f0eef756-d99a-44bf-bf10-d473cd4cfc2f>
-        a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Measurement> , <https://purl.org/oquo-oquare#CouplingBetweenObjectsMetric> ;
-        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasValue>
-                <https://purl.org/oquo-data/qualityValue-720c7538-040b-4756-9c18-e5f8d1c776ae> ;
-        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#measurementFor>
-                <https://purl.org/oquo-data/observation-7076b66b-06e9-475c-89ef-1c401f28eac7> ;
-        <http://purl.org/net/QualityModel#hasScale>
-                <https://purl.org/oquo-oquare#CouplingBetweenObjectsMetricScale> .
-
-<https://purl.org/oquo-data/instant-2008649d-f258-4e22-a280-f8e6fdad36ea>
+<https://purl.org/oquo-data/instant-7bf0173f-b363-4175-9968-05634b8d14db>
         a       <http://www.w3.org/2006/time#Instant> ;
         <http://www.w3.org/2006/time#inXSDDateTime>
-                "2026-11-25T14:12:34.49Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+                "2026-12-06T14:53:21.559Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 
-<https://purl.org/oquo-data/metric-d75fba98-d2d6-441a-8ca0-32f9f3f1d3db>
-        a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Measurement> , <https://purl.org/oquo-oquare#Tangledness2Metric> ;
-        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasValue>
-                <https://purl.org/oquo-data/qualityValue-6bc82e7b-33a2-410a-bbf7-0bcbf335469a> ;
-        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#measurementFor>
-                <https://purl.org/oquo-data/observation-78b18e7c-6217-4b86-800a-cd4065664432> ;
-        <http://purl.org/net/QualityModel#hasScale>
-                <https://purl.org/oquo-oquare#Tangledness2MetricScale> .
+<https://purl.org/oquo-data/qualityValue-747204c5-ac3d-4d52-ae35-7ffc8193340f>
+        a       <http://www.w3.org/ns/prov#Entity> , <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#MeasuredValue> , <http://purl.org/net/EvaluationResult#QualityValue> ;
+        <http://purl.org/net/EvaluationResult#forMeasure>
+                <https://purl.org/oquo-data/metric-3a3fa9f9-e1be-4b21-8292-3f0120fbe7b2> ;
+        <http://purl.org/net/EvaluationResult#hasLiteralValue>
+                "3.6315789473684212"^^<http://www.w3.org/2001/XMLSchema#double> ;
+        <http://purl.org/net/EvaluationResult#isMeasuredOnScale>
+                <https://purl.org/oquo-oquare#NumberOfChildrenClassesMetricScale> ;
+        <http://purl.org/net/EvaluationResult#obtainedFrom>
+                <https://purl.org/oquo-data/evaluation-3820d4cc-ef73-43b2-837a-8c7bcb6cdce3> ;
+        <http://www.w3.org/ns/prov#wasAttributedTo>
+                <https://purl.org/oquo-oquare#oquare-software-agent> ;
+        <http://www.w3.org/ns/prov#wasGeneratedBy>
+                <https://purl.org/oquo-data/evaluation-3820d4cc-ef73-43b2-837a-8c7bcb6cdce3> .
 
 <https://purl.org/oquo-oquare#TanglednessMetricScale>
         a       <https://purl.org/oquo#RawScale> ;
         <http://purl.org/net/QualityModel#hasRankigFunction>
                 <http://purl.org/net/QualityModel#LowerBest> .
 
-<https://purl.org/oquo-data/metric-21f89c53-a691-441c-b1cd-baf39b47bf1f>
-        a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Measurement> , <https://purl.org/oquo-oquare#WeightMethodPerClassMetric> ;
+<https://purl.org/oquo-data/metric-0bf47ea5-5155-4bbd-bb96-b0b29f700e6e>
+        a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Measurement> , <https://purl.org/oquo-oquare#Tangledness2Metric> ;
         <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasValue>
-                <https://purl.org/oquo-data/qualityValue-fab14efb-04d3-4483-8c36-789bea34dfba> ;
+                <https://purl.org/oquo-data/qualityValue-6c3c704b-0a8e-41ea-88bd-2ac8e1e4ef47> ;
         <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#measurementFor>
-                <https://purl.org/oquo-data/observation-94601a48-e6f6-4cea-aa65-3a81a669927e> ;
+                <https://purl.org/oquo-data/observation-280e67eb-44f1-452f-95ca-7a4e507e3d1e> ;
         <http://purl.org/net/QualityModel#hasScale>
-                <https://purl.org/oquo-oquare#WeightMethodPerClassMetricScale> .
+                <https://purl.org/oquo-oquare#Tangledness2MetricScale> .
 
-<https://purl.org/oquo-data/observation-92f077c0-ad2c-4b73-83e1-adb4599992c3>
-        a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Observation> ;
-        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasMeasurement>
-                <https://purl.org/oquo-data/metric-a636ae1d-e9fe-4c70-bf45-7bfe5a694c82> ;
-        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#ofEntity>
-                <https://purl.org/oquo-core/v2.2.2> ;
-        <http://www.w3.org/2006/time#hasTime>
-                <https://purl.org/oquo-data/instant-c455cbc2-85c3-4b17-bbf0-7b9f939f5f70> .
+<https://purl.org/oquo-data/instant-975ca745-2301-4f6a-b1de-b9a630182145>
+        a       <http://www.w3.org/2006/time#Instant> ;
+        <http://www.w3.org/2006/time#inXSDDateTime>
+                "2026-12-06T14:53:21.559Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 
 <https://purl.org/oquo-oquare#NumberOfAncestorClassesMetricScale>
         a       <https://purl.org/oquo#RawScale> ;
         <http://purl.org/net/QualityModel#hasRankigFunction>
                 <http://purl.org/net/QualityModel#LowerBest> .
 
-<https://purl.org/oquo-data/instant-c455cbc2-85c3-4b17-bbf0-7b9f939f5f70>
+<https://purl.org/oquo-data/metric-a25e2127-74d8-4af9-9b9c-2a4289586e25>
+        a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Measurement> , <https://purl.org/oquo-oquare#LackOfCohesionInMethodsMetric> ;
+        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasValue>
+                <https://purl.org/oquo-data/qualityValue-18a35a81-5ec5-4168-ab20-5d31dce8f67e> ;
+        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#measurementFor>
+                <https://purl.org/oquo-data/observation-de762e5c-c42e-4643-94f0-b5862a974bcb> ;
+        <http://purl.org/net/QualityModel#hasScale>
+                <https://purl.org/oquo-oquare#LackOfCohesionInMethodsMetricScale> .
+
+<https://purl.org/oquo-data/instant-4774ab38-6343-4fae-b098-df57fed04ee7>
         a       <http://www.w3.org/2006/time#Instant> ;
         <http://www.w3.org/2006/time#inXSDDateTime>
-                "2026-11-25T14:12:34.49Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+                "2026-12-06T14:53:21.559Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 
-<https://purl.org/oquo-data/observation-78b18e7c-6217-4b86-800a-cd4065664432>
+<https://purl.org/oquo-data/instant-b4507200-3f6b-474e-a52f-4b2e08ba95c9>
+        a       <http://www.w3.org/2006/time#Instant> ;
+        <http://www.w3.org/2006/time#inXSDDateTime>
+                "2026-12-06T14:53:21.559Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+
+<https://purl.org/oquo-data/observation-0e3e3ebe-25d0-493b-8f23-5d5c9e107c8f>
         a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Observation> ;
         <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasMeasurement>
-                <https://purl.org/oquo-data/metric-d75fba98-d2d6-441a-8ca0-32f9f3f1d3db> ;
+                <https://purl.org/oquo-data/metric-671fb51a-65cf-4640-93ec-35396bb9af33> ;
         <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#ofEntity>
                 <https://purl.org/oquo-core/v2.2.2> ;
         <http://www.w3.org/2006/time#hasTime>
-                <https://purl.org/oquo-data/instant-a8e7a722-992f-423b-bffa-3af203c8a7ff> .
+                <https://purl.org/oquo-data/instant-48044e2a-88fe-4218-8726-8020fd2b1f45> .
 
-<https://purl.org/oquo-data/evaluation-e8a1f983-bfa9-414d-966f-b565e97a55c3>
-        a       <http://www.w3.org/ns/prov#Activity> , <http://purl.org/net/EvaluationResult#Evaluation> ;
-        <http://purl.org/net/EvaluationResult#evaluatedSubject>
-                <https://purl.org/oquo-core/v2.2.2> ;
-        <http://purl.org/net/EvaluationResult#inputData>
-                <https://purl.org/oquo-core/v2.2.2> ;
-        <http://purl.org/net/EvaluationResult#producedQualityValue>
-                <https://purl.org/oquo-data/qualityValue-c8a7aac7-f626-418e-bb98-160c06789f04> ;
-        <http://www.w3.org/2006/time#hasTime>
-                <https://purl.org/oquo-data/instant-f67bc206-4e6f-4986-aa50-80f4f2fbfea2> ;
-        <http://www.w3.org/ns/prov#generated>
-                <https://purl.org/oquo-data/qualityValue-c8a7aac7-f626-418e-bb98-160c06789f04> ;
-        <http://www.w3.org/ns/prov#wasAssociatedWith>
-                <https://purl.org/oquo-oquare#oquare-software-agent> ;
-        <https://purl.org/oquo#hasObservation>
-                <https://purl.org/oquo-data/observation-82aeee7a-f272-4d15-87de-b29b2eab96f4> .
-
-<https://purl.org/oquo-data/metric-e807f113-612a-4105-b7d8-f1560d10176c>
-        a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Measurement> , <https://purl.org/oquo-oquare#TanglednessMetric> ;
-        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasValue>
-                <https://purl.org/oquo-data/qualityValue-a8700477-e156-4d00-bcd8-81d71e58254b> ;
-        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#measurementFor>
-                <https://purl.org/oquo-data/observation-fe6ba473-1524-4101-a837-306cfcfcbd25> ;
-        <http://purl.org/net/QualityModel#hasScale>
-                <https://purl.org/oquo-oquare#TanglednessMetricScale> .
-
-<https://purl.org/oquo-data/evaluation-f4389b08-6849-4de6-85ac-2596d9375f0d>
-        a       <http://www.w3.org/ns/prov#Activity> , <http://purl.org/net/EvaluationResult#Evaluation> ;
-        <http://purl.org/net/EvaluationResult#evaluatedSubject>
-                <https://purl.org/oquo-core/v2.2.2> ;
-        <http://purl.org/net/EvaluationResult#inputData>
-                <https://purl.org/oquo-core/v2.2.2> ;
-        <http://purl.org/net/EvaluationResult#producedQualityValue>
-                <https://purl.org/oquo-data/qualityValue-2b8c466b-a2c3-4631-a320-85b421cf2c43> ;
-        <http://www.w3.org/2006/time#hasTime>
-                <https://purl.org/oquo-data/instant-c455cbc2-85c3-4b17-bbf0-7b9f939f5f70> ;
-        <http://www.w3.org/ns/prov#generated>
-                <https://purl.org/oquo-data/qualityValue-2b8c466b-a2c3-4631-a320-85b421cf2c43> ;
-        <http://www.w3.org/ns/prov#wasAssociatedWith>
-                <https://purl.org/oquo-oquare#oquare-software-agent> ;
-        <https://purl.org/oquo#hasObservation>
-                <https://purl.org/oquo-data/observation-92f077c0-ad2c-4b73-83e1-adb4599992c3> .
-
-<https://purl.org/oquo-data/metric-e3e80176-4969-4c08-a427-6d4e10524d4c>
-        a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Measurement> , <https://purl.org/oquo-oquare#NumberOfPropertiesMetric> ;
-        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasValue>
-                <https://purl.org/oquo-data/qualityValue-b72dfe31-142d-40ff-a6e6-dc9ec26b2961> ;
-        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#measurementFor>
-                <https://purl.org/oquo-data/observation-8a73ce41-dabd-46fa-be70-99e5c2e569e9> ;
-        <http://purl.org/net/QualityModel#hasScale>
-                <https://purl.org/oquo-oquare#NumberOfPropertiesMetricScale> .
-
-<https://purl.org/oquo-data/instant-6d4135e5-7110-4734-b153-9f32a5bf0344>
+<https://purl.org/oquo-data/instant-40758994-fff7-4add-bb0a-85736609ac73>
         a       <http://www.w3.org/2006/time#Instant> ;
         <http://www.w3.org/2006/time#inXSDDateTime>
-                "2026-11-25T14:12:34.49Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+                "2026-12-06T14:53:21.559Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 
-<https://purl.org/oquo-data/metric-db75e03e-b9e8-438b-b025-7debd4f26a1a>
-        a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Measurement> , <https://purl.org/oquo-oquare#PropertiesRichnessMetric> ;
+<https://purl.org/oquo-data/metric-be347b5d-4f29-4bfa-949e-29953403d90b>
+        a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Measurement> , <https://purl.org/oquo-oquare#DepthOfSubsumptionHierarchyMetric> ;
         <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasValue>
-                <https://purl.org/oquo-data/qualityValue-8a0a7394-4653-4031-bd5a-77279595f641> ;
+                <https://purl.org/oquo-data/qualityValue-89e80ddb-797c-4329-a8b9-f7a43e102e55> ;
         <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#measurementFor>
-                <https://purl.org/oquo-data/observation-0a040712-457f-4ba3-9d3c-6497e173c87b> ;
+                <https://purl.org/oquo-data/observation-21d18e4a-a9e9-476b-9fd0-31713047fdcd> ;
         <http://purl.org/net/QualityModel#hasScale>
-                <https://purl.org/oquo-oquare#PropertiesRichnessMetricScale> .
+                <https://purl.org/oquo-oquare#DepthOfSubsumptionHierarchyMetricScale> .
+
+<https://purl.org/oquo-data/observation-715d608f-d014-46f9-83d4-7af9aa93b73f>
+        a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Observation> ;
+        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasMeasurement>
+                <https://purl.org/oquo-data/metric-32d246de-7a1d-45c5-90af-6fdf3a487e5c> ;
+        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#ofEntity>
+                <https://purl.org/oquo-core/v2.2.2> ;
+        <http://www.w3.org/2006/time#hasTime>
+                <https://purl.org/oquo-data/instant-fa0b6409-c461-4464-8c0a-e17ae999b545> .
+
+<https://purl.org/oquo-data/observation-69a4d386-a76a-4dc7-a7c5-fe22324c63df>
+        a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Observation> ;
+        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasMeasurement>
+                <https://purl.org/oquo-data/metric-eb3d9902-646a-4dd0-96d4-14675f5596f4> ;
+        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#ofEntity>
+                <https://purl.org/oquo-core/v2.2.2> ;
+        <http://www.w3.org/2006/time#hasTime>
+                <https://purl.org/oquo-data/instant-00858b76-9f58-4ebb-a0e4-9bdca18309f4> .
+
+<https://purl.org/oquo-data/observation-36f96a3d-9cc7-44a5-9229-e8a737ff3e19>
+        a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Observation> ;
+        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasMeasurement>
+                <https://purl.org/oquo-data/metric-3a3fa9f9-e1be-4b21-8292-3f0120fbe7b2> ;
+        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#ofEntity>
+                <https://purl.org/oquo-core/v2.2.2> ;
+        <http://www.w3.org/2006/time#hasTime>
+                <https://purl.org/oquo-data/instant-da54f14c-650b-4224-8668-de7a2e0c484a> .
+
+<https://purl.org/oquo-data/evaluation-c6cd6426-853a-4c9c-a1c3-7d5c75a3e8b7>
+        a       <http://www.w3.org/ns/prov#Activity> , <http://purl.org/net/EvaluationResult#Evaluation> ;
+        <http://purl.org/net/EvaluationResult#evaluatedSubject>
+                <https://purl.org/oquo-core/v2.2.2> ;
+        <http://purl.org/net/EvaluationResult#inputData>
+                <https://purl.org/oquo-core/v2.2.2> ;
+        <http://purl.org/net/EvaluationResult#producedQualityValue>
+                <https://purl.org/oquo-data/qualityValue-a6b788d9-d551-48f6-a9b7-ed4bf669c438> ;
+        <http://www.w3.org/2006/time#hasTime>
+                <https://purl.org/oquo-data/instant-9da21900-beba-41e8-a8a0-455e9711fe3c> ;
+        <http://www.w3.org/ns/prov#generated>
+                <https://purl.org/oquo-data/qualityValue-a6b788d9-d551-48f6-a9b7-ed4bf669c438> ;
+        <http://www.w3.org/ns/prov#wasAssociatedWith>
+                <https://purl.org/oquo-oquare#oquare-software-agent> ;
+        <https://purl.org/oquo#hasObservation>
+                <https://purl.org/oquo-data/observation-6a503387-0002-41b5-8446-ae8d49c6eab1> .
+
+<https://purl.org/oquo-data/observation-de762e5c-c42e-4643-94f0-b5862a974bcb>
+        a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Observation> ;
+        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasMeasurement>
+                <https://purl.org/oquo-data/metric-a25e2127-74d8-4af9-9b9c-2a4289586e25> ;
+        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#ofEntity>
+                <https://purl.org/oquo-core/v2.2.2> ;
+        <http://www.w3.org/2006/time#hasTime>
+                <https://purl.org/oquo-data/instant-64bd27d5-a464-4eee-b9f0-5c8c28b58467> .
 
 <https://purl.org/oquo-oquare#NumberOfPropertiesMetricScale>
         a       <https://purl.org/oquo#RawScale> ;
         <http://purl.org/net/QualityModel#hasRankigFunction>
                 <http://purl.org/net/QualityModel#HigherBest> .
-
-<https://purl.org/oquo-data/observation-5276e028-e737-46d5-aed9-553cd281029b>
-        a       <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#Observation> ;
-        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#hasMeasurement>
-                <https://purl.org/oquo-data/metric-3a60591a-9412-4102-a3f2-c6e2531a2a28> ;
-        <http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#ofEntity>
-                <https://purl.org/oquo-core/v2.2.2> ;
-        <http://www.w3.org/2006/time#hasTime>
-                <https://purl.org/oquo-data/instant-7da2f558-e2ca-4ae8-8b73-90eba3e07d91> .
-
-<https://purl.org/oquo-data/instant-bc764f6c-ff1c-4b32-863f-948282065daa>
-        a       <http://www.w3.org/2006/time#Instant> ;
-        <http://www.w3.org/2006/time#inXSDDateTime>
-                "2026-11-25T14:12:34.49Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-
-<https://purl.org/oquo-data/instant-cdccdb5f-7225-4173-b08e-4286919a9d6d>
-        a       <http://www.w3.org/2006/time#Instant> ;
-        <http://www.w3.org/2006/time#inXSDDateTime>
-                "2026-11-25T14:12:34.49Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-
-<https://purl.org/oquo-data/instant-dc3df762-b04d-4414-81a0-dfc4e8de4c0e>
-        a       <http://www.w3.org/2006/time#Instant> ;
-        <http://www.w3.org/2006/time#inXSDDateTime>
-                "2026-11-25T14:12:34.49Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
