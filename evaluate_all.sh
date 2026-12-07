@@ -15,8 +15,7 @@
 # also saved in evaluate_all_logs/<folder>.log, and a summary is printed at the end. The
 # script ends with an error if any use case or validation failed.
 #
-# The use cases of knowledge graphs (OQuaRE-KG) access the Web and take long: about an
-# hour each with the default graph.
+# The use cases of knowledge graphs (OQuaRE-KG) access the Web and could take long depending on the network.
 #
 # Environment variables:
 #   START_SERVICES   1 to start the services before the evaluations (0)

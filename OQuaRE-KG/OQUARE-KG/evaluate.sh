@@ -21,7 +21,7 @@
 # graph on the Web, so the evaluation needs Internet access and its results may change
 # over time. The dereferenceability metric sends a request to each distinct URI of the
 # graph, one after another, with a timeout of 1 second, so the evaluation of the default
-# graph (3,679 distinct URIs) takes about an hour.
+# graph (3,679 distinct URIs) takes from a few minutes to about an hour, depending on how fast the servers of the URIs answer.
 #
 # Environment variables:
 #   DOMAIN_URI     namespace of the graph, used by the reuse of existing terms metric to
@@ -94,7 +94,7 @@ echo "[+] Graph saved in a temporary file ($(du -h "$GRAPH_FILE" | cut -f1))"
 VENV_VOLUME="oquo-oquarekg-$(sha256sum "$REQUIREMENTS" | cut -c1-12)"
 docker volume create "$VENV_VOLUME" >/dev/null
 
-echo "[+] Evaluating the graph with OQuaRE-KG in $PYTHON_IMAGE (this may take about an hour)"
+echo "[+] Evaluating the graph with OQuaRE-KG in $PYTHON_IMAGE (this may take from a few minutes to about an hour, depending on how fast the servers of the URIs answer)"
 # --init forwards Ctrl+C to OQuaRE-KG, so that interrupting the script also stops the
 # container. The files written by the container are given back to the current user,
 # so that the temporary folder can be removed.

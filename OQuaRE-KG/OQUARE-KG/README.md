@@ -72,5 +72,5 @@ The graph and the document evaluated are typed as `void:Dataset`. To obtain only
 
 ## Notes on the results
 
-- The dereferenceability metric sends a request to each distinct URI of the graph (3,679 in `pheno`), one after another, with a timeout of 1 second, so the evaluation takes about an hour. Its result depends on the availability of the servers of the URIs, so a new evaluation may give a different value. If the network of Docker resolves names slowly, the evaluation can take much longer.
+- The dereferenceability metric sends a request to each distinct URI of the graph (3,679 in `pheno`), one after another, with a timeout of 1 second, so the evaluation takes from a few minutes to about an hour, depending on how fast the servers of the URIs answer. Its result depends on the availability of the servers of the URIs, so a new evaluation may give a different value. If the network of Docker resolves names slowly, the evaluation can take much longer.
 - Some values fall outside the intervals of the conversions defined in the `oquo-oquarekg` module and are not converted (in `pheno`, those of the synonyms per instance, relations per node and evidence metrics).
