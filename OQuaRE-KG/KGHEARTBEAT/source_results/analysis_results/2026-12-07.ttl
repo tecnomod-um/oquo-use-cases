@@ -5,1047 +5,1047 @@
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<http://example.org/observation/http://sparql/sparql/Accuracy-score_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Accuracy-score_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/score/Accuracy-score> ;
     dqv:value 9.92261e-01 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Accuracy_Functional-properties-with-inconsistent-values_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Accuracy_Functional-properties-with-inconsistent-values_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Functional-properties-with-inconsistent-values> ;
     dqv:value 1e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Accuracy_Invalid-usage-of-inverse-functional-properties_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Accuracy_Invalid-usage-of-inverse-functional-properties_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Invalid-usage-of-inverse-functional-properties> ;
     dqv:value 1e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Accuracy_Triples-with-empty-annotation-problem_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Accuracy_Triples-with-empty-annotation-problem_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Triples-with-empty-annotation-problem> ;
     dqv:value 1e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Accuracy_Triples-with-malformed-data-yype-literals-problem_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Accuracy_Triples-with-malformed-data-yype-literals-problem_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Triples-with-malformed-data-yype-literals-problem> ;
     dqv:value 9.613049e-01 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Accuracy_Triples-with-white-space-in-annotation(at-the-beginning-or-at-the-end)_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Accuracy_Triples-with-white-space-in-annotation(at-the-beginning-or-at-the-end)_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Triples-with-white-space-in-annotation(at-the-beginning-or-at-the-end)> ;
     dqv:value 1e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Amount-of-data-score_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Amount-of-data-score_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/score/Amount-of-data-score> ;
     dqv:value 6.666667e-01 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Amount-of-data_Number-of-entities-counted-with-regex_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Amount-of-data_Number-of-entities-counted-with-regex_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Number-of-entities-counted-with-regex> ;
     dqv:value "-"^^xsd:string ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Amount-of-data_Number-of-entities_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Amount-of-data_Number-of-entities_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Number-of-entities> ;
     dqv:value "-"^^xsd:string ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Amount-of-data_Number-of-property_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Amount-of-data_Number-of-property_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Number-of-property> ;
     dqv:value 0e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Amount-of-data_Number-of-triples-(metadata)_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Amount-of-data_Number-of-triples-(metadata)_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Number-of-triples-(metadata)> ;
     dqv:value 0e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Amount-of-data_Number-of-triples-(query)_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Amount-of-data_Number-of-triples-(query)_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Number-of-triples-(query)> ;
     dqv:value 5.8457e+04 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Availability-score_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Availability-score_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/score/Availability-score> ;
-    dqv:value 5.058706e-01 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    dqv:value 5.05799e-01 ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Availability_Availability-of-RDF-dump-(metadata)_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Availability_Availability-of-RDF-dump-(metadata)_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Availability-of-RDF-dump-(metadata)> ;
     dqv:value -1e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Availability_Availability-of-RDF-dump-(query)_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Availability_Availability-of-RDF-dump-(query)_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Availability-of-RDF-dump-(query)> ;
     dqv:value 0e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Availability_Inactive-links_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Availability_Inactive-links_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Inactive-links> ;
     dqv:value 0e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Availability_Sparql-endpoint_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Availability_Sparql-endpoint_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Sparql-endpoint> ;
     dqv:value "Available"^^xsd:string ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Believability-score_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Believability-score_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/score/Believability-score> ;
     dqv:value 2.5e-01 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Believability_Dataset-URL_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Believability_Dataset-URL_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Dataset-URL> ;
     dqv:value "absent"^^xsd:string ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Believability_Description_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Believability_Description_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Description> ;
     dqv:value 0e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Believability_Is-on-a-trusted-provider-list_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Believability_Is-on-a-trusted-provider-list_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Is-on-a-trusted-provider-list> ;
     dqv:value 0e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Believability_Trust-value_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Believability_Trust-value_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Trust-value> ;
     dqv:value 2.5e-01 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Completeness-score_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Completeness-score_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/score/Completeness-score> ;
     dqv:value 0e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Completeness_Interlinking-completeness_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Completeness_Interlinking-completeness_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Interlinking-completeness> ;
     dqv:value 0e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Completeness_Number-of-triples-linked_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Completeness_Number-of-triples-linked_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Number-of-triples-linked> ;
     dqv:value 0e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Completeness_Number-of-triples_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Completeness_Number-of-triples_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Number-of-triples> ;
     dqv:value 5.8457e+04 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Conciseness-score_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Conciseness-score_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/score/Conciseness-score> ;
     dqv:value 4.940469e-01 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Conciseness_Extensional-conciseness_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Conciseness_Extensional-conciseness_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Extensional-conciseness> ;
     dqv:value "0.988093812545974 (out of 58457 triples considered)"^^xsd:string ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Conciseness_Intensional-conciseness_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Conciseness_Intensional-conciseness_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Intensional-conciseness> ;
     dqv:value "-"^^xsd:string ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Consistency-score_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Consistency-score_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/score/Consistency-score> ;
     dqv:value 2e-01 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Consistency_Deprecated-classes/properties-used_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Consistency_Deprecated-classes/properties-used_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Deprecated-classes/properties-used> ;
     dqv:value "-"^^xsd:string ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Consistency_Entities-as-member-of-disjoint-class_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Consistency_Entities-as-member-of-disjoint-class_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Entities-as-member-of-disjoint-class> ;
     dqv:value "-"^^xsd:string ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Consistency_Ontology-Hijacking-problem_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Consistency_Ontology-Hijacking-problem_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Ontology-Hijacking-problem> ;
     dqv:value 1e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Consistency_Triples-with-misplaced-class-problem_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Consistency_Triples-with-misplaced-class-problem_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Triples-with-misplaced-class-problem> ;
     dqv:value 1e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Consistency_Triples-with-misplaced-property-problem_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Consistency_Triples-with-misplaced-property-problem_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Triples-with-misplaced-property-problem> ;
     dqv:value 1e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Consistency_Undefined-class-used-without-declaration_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Consistency_Undefined-class-used-without-declaration_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Undefined-class-used-without-declaration> ;
     dqv:value 1e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Consistency_Undefined-properties-used-without-declaration_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Consistency_Undefined-properties-used-without-declaration_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Undefined-properties-used-without-declaration> ;
     dqv:value 9.995381e-01 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Currency-score_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Currency-score_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/score/Currency-score> ;
     dqv:value 0e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Currency_Age-of-data_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Currency_Age-of-data_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Age-of-data> ;
     dqv:value "-"^^xsd:string ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Currency_Historical-updates_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Currency_Historical-updates_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Historical-updates> ;
     dqv:value 0e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Currency_Modification-date_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Currency_Modification-date_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Modification-date> ;
     dqv:value 0e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Currency_Percentage-of-data-updated_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Currency_Percentage-of-data-updated_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Percentage-of-data-updated> ;
     dqv:value "0.0%"^^xsd:string ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Currency_Time-elapsed-since-last-modification_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Currency_Time-elapsed-since-last-modification_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Time-elapsed-since-last-modification> ;
     dqv:value "-"^^xsd:string ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Extra_Availability-VoID-file_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Extra_Availability-VoID-file_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Availability-VoID-file> ;
     dqv:value "VoID file absent"^^xsd:string ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Extra_Availability-of-a-common-accepted-Media-Type_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Extra_Availability-of-a-common-accepted-Media-Type_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Availability-of-a-common-accepted-Media-Type> ;
     dqv:value "No dump available"^^xsd:string ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Extra_CS2-value_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Extra_CS2-value_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/CS2-value> ;
     dqv:value 1e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Extra_IN3-value_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Extra_IN3-value_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/IN3-value> ;
     dqv:value 0e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Extra_IN4-value_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Extra_IN4-value_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/IN4-value> ;
     dqv:value 1e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Extra_Limited_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Extra_Limited_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Limited> ;
     dqv:value 0e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Extra_MaxTPNoOff_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Extra_MaxTPNoOff_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/MaxTPNoOff> ;
-    dqv:value 8.85e+02 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    dqv:value 8.48e+02 ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Extra_MeanTPNoOff_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Extra_MeanTPNoOff_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/MeanTPNoOff> ;
-    dqv:value 7.071e+02 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    dqv:value 6.677e+02 ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Extra_MinTPNoOff_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Extra_MinTPNoOff_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/MinTPNoOff> ;
-    dqv:value 7.82e+02 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    dqv:value 6.41e+02 ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Extra_Number-of-triples-updated_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Extra_Number-of-triples-updated_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Number-of-triples-updated> ;
     dqv:value 0e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Extra_Offline-dumps_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Extra_Offline-dumps_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Offline-dumps> ;
     dqv:value 0e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Extra_PE2-value_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Extra_PE2-value_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/PE2-value> ;
     dqv:value 1e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Extra_PE3-value_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Extra_PE3-value_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/PE3-value> ;
     dqv:value 1e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Extra_RC1-value_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Extra_RC1-value_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/RC1-value> ;
     dqv:value 0e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Extra_RC2-value_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Extra_RC2-value_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/RC2-value> ;
     dqv:value 8.747284e-01 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Extra_SPARQL_endpoint_URL_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Extra_SPARQL_endpoint_URL_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/SPARQL_endpoint_URL> ;
     dqv:value "http://sparql/sparql"^^xsd:string ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Extra_U1-value_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Extra_U1-value_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/U1-value> ;
     dqv:value 1.820141e-02 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Extra_U5-value_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Extra_U5-value_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/U5-value> ;
     dqv:value 0e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Extra_URIs-Deferenceability_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Extra_URIs-Deferenceability_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/URIs-Deferenceability> ;
-    dqv:value 2.348225e-02 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    dqv:value 2.319588e-02 ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Extra_URL-for-download-the-dataset_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Extra_URL-for-download-the-dataset_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/URL-for-download-the-dataset> ;
     dqv:value 0e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Extra_Url-file-VoID_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Extra_Url-file-VoID_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Url-file-VoID> ;
     dqv:value "NaN"^^xsd:double ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Extra_metadata-media-type_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Extra_metadata-media-type_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/metadata-media-type> ;
     dqv:value "[]"^^xsd:string ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Extra_sdTPNoOff_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Extra_sdTPNoOff_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/sdTPNoOff> ;
-    dqv:value 9.294563e+01 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    dqv:value 1.127671e+02 ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Interlinking-score_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Interlinking-score_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/score/Interlinking-score> ;
     dqv:value 0e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Interlinking_Centrality_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Interlinking_Centrality_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Centrality> ;
     dqv:value "-"^^xsd:string ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Interlinking_Clustering-coefficient_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Interlinking_Clustering-coefficient_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Clustering-coefficient> ;
     dqv:value "-"^^xsd:string ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Interlinking_Degree-of-connection_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Interlinking_Degree-of-connection_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Degree-of-connection> ;
     dqv:value "-"^^xsd:string ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Interlinking_External-links_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Interlinking_External-links_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/External-links> ;
     dqv:value "[]"^^xsd:string ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Interlinking_Number-of-samAs-chains_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Interlinking_Number-of-samAs-chains_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Number-of-samAs-chains> ;
     dqv:value 0e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Interlinking_SKOS-mapping-properties_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Interlinking_SKOS-mapping-properties_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/SKOS-mapping-properties> ;
     dqv:value 0e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Interoperability_New-terms-defined-in-the-dataset_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Interoperability_New-terms-defined-in-the-dataset_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/New-terms-defined-in-the-dataset> ;
     dqv:value 1e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Interoperability_New-vocabularies-defined-in-the-dataset_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Interoperability_New-vocabularies-defined-in-the-dataset_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/New-vocabularies-defined-in-the-dataset> ;
     dqv:value 0e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Interpretability-score_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Interpretability-score_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/score/Interpretability-score> ;
     dqv:value 9.373642e-01 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Interpretability_Number-of-blank-nodes_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Interpretability_Number-of-blank-nodes_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Number-of-blank-nodes> ;
     dqv:value 0e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Interpretability_Uses-RDF-structures_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Interpretability_Uses-RDF-structures_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Uses-RDF-structures> ;
     dqv:value 1e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/License-machine-redeable-(query)_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/License-machine-redeable-(query)_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/score/License-machine-redeable-(query)> ;
     dqv:value "-"^^xsd:string ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/License_License-human-redeable_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/License_License-human-redeable_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/License-human-redeable> ;
     dqv:value 0e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/License_License-machine-redeable-(metadata)_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/License_License-machine-redeable-(metadata)_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/License-machine-redeable-(metadata)> ;
     dqv:value 0e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Licensing-score_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Licensing-score_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/score/Licensing-score> ;
     dqv:value 0e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Median-length-URIs-(object)_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Median-length-URIs-(object)_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/score/Median-length-URIs-(object)> ;
     dqv:value 4.1e+01 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Normalized-score_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Normalized-score_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/score/Normalized-score> ;
-    dqv:value 3.2441e+01 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    dqv:value 3.244e+01 ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Performance-score_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Performance-score_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/score/Performance-score> ;
     dqv:value 1e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Performance_25th-percentile-latency_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Performance_25th-percentile-latency_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/25th-percentile-latency> ;
     dqv:value 1e-03 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Performance_25th-percentile-throughput_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Performance_25th-percentile-throughput_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/25th-percentile-throughput> ;
-    dqv:value 6.51e+02 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    dqv:value 5.725e+02 ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Performance_75th-percentile-latency_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Performance_75th-percentile-latency_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/75th-percentile-latency> ;
     dqv:value 1e-03 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Performance_75th-percentile-throughput_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Performance_75th-percentile-throughput_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/75th-percentile-throughput> ;
-    dqv:value 7.8525e+02 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    dqv:value 7.2225e+02 ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Performance_Average-latency_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Performance_Average-latency_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Average-latency> ;
     dqv:value 1e-03 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Performance_Average-throughput_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Performance_Average-throughput_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Average-throughput> ;
-    dqv:value 7.071e+02 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    dqv:value 6.677e+02 ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Performance_Maximum-latency_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Performance_Maximum-latency_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Maximum-latency> ;
-    dqv:value 3e-03 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    dqv:value 2e-03 ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Performance_Maximum-throughput_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Performance_Maximum-throughput_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Maximum-throughput> ;
-    dqv:value 8.35e+02 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    dqv:value 8.71e+02 ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Performance_Median-latency_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Performance_Median-latency_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Median-latency> ;
     dqv:value 1e-03 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Performance_Median-throughput_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Performance_Median-throughput_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Median-throughput> ;
-    dqv:value 7.27e+02 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    dqv:value 6.53e+02 ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Performance_Minimum-latency_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Performance_Minimum-latency_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Minimum-latency> ;
     dqv:value 1e-03 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Performance_Minimum-throughput_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Performance_Minimum-throughput_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Minimum-throughput> ;
-    dqv:value 5.5e+02 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    dqv:value 5.44e+02 ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Performance_Standard-deviation-of-latency_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Performance_Standard-deviation-of-latency_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Standard-deviation-of-latency> ;
-    dqv:value 1e-03 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    dqv:value 0e+00 ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Performance_Standard-deviation-of-throughput_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Performance_Standard-deviation-of-throughput_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Standard-deviation-of-throughput> ;
-    dqv:value 9.294563e+01 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    dqv:value 1.127671e+02 ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Representational-Conciseness-score_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Representational-Conciseness-score_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/score/Representational-Conciseness-score> ;
     dqv:value 4.373642e-01 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Representational-Conciseness_25th-percentile-length-URIs-(object)_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Representational-Conciseness_25th-percentile-length-URIs-(object)_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/25th-percentile-length-URIs-(object)> ;
     dqv:value 4.1e+01 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Representational-Conciseness_25th-percentile-length-URIs-(predicate)_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Representational-Conciseness_25th-percentile-length-URIs-(predicate)_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/25th-percentile-length-URIs-(predicate)> ;
     dqv:value 4.2e+01 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Representational-Conciseness_25th-percentile-length-URIs-(subject)_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Representational-Conciseness_25th-percentile-length-URIs-(subject)_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/25th-percentile-length-URIs-(subject)> ;
     dqv:value 7.3e+01 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Representational-Conciseness_75th-percentile-length-URIs-(object)_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Representational-Conciseness_75th-percentile-length-URIs-(object)_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/75th-percentile-length-URIs-(object)> ;
     dqv:value 4.1e+01 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Representational-Conciseness_75th-percentile-length-URIs-(predicate)_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Representational-Conciseness_75th-percentile-length-URIs-(predicate)_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/75th-percentile-length-URIs-(predicate)> ;
     dqv:value 4.7e+01 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Representational-Conciseness_75th-percentile-length-URIs-(subject)_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Representational-Conciseness_75th-percentile-length-URIs-(subject)_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/75th-percentile-length-URIs-(subject)> ;
     dqv:value 7.3e+01 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Representational-Conciseness_Average-length-of-URIs-(object)_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Representational-Conciseness_Average-length-of-URIs-(object)_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Average-length-of-URIs-(object)> ;
     dqv:value "41.40829875518672 (out of 11787 triples considered)"^^xsd:string ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Representational-Conciseness_Average-length-of-URIs-(predicate)_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Representational-Conciseness_Average-length-of-URIs-(predicate)_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Average-length-of-URIs-(predicate)> ;
     dqv:value "44.515151515151516 (out of 33 triples considered)"^^xsd:string ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Representational-Conciseness_Average-length-of-URIs-(subject)_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Representational-Conciseness_Average-length-of-URIs-(subject)_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Average-length-of-URIs-(subject)> ;
     dqv:value "66.21525525525526 (out of 58457 triples considered)"^^xsd:string ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Representational-Conciseness_Max-length-URIs-(object)_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Representational-Conciseness_Max-length-URIs-(object)_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Max-length-URIs-(object)> ;
     dqv:value 4.8e+01 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Representational-Conciseness_Max-length-URIs-(predicate)_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Representational-Conciseness_Max-length-URIs-(predicate)_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Max-length-URIs-(predicate)> ;
     dqv:value 5.8e+01 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Representational-Conciseness_Max-length-URIs-(subject)_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Representational-Conciseness_Max-length-URIs-(subject)_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Max-length-URIs-(subject)> ;
     dqv:value 7.3e+01 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Representational-Conciseness_Median-length-URIs-(predicate)_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Representational-Conciseness_Median-length-URIs-(predicate)_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Median-length-URIs-(predicate)> ;
     dqv:value 4.4e+01 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Representational-Conciseness_Median-length-URIs-(subject)_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Representational-Conciseness_Median-length-URIs-(subject)_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Median-length-URIs-(subject)> ;
     dqv:value 7.3e+01 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Representational-Conciseness_Min-length-URIs-(object)_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Representational-Conciseness_Min-length-URIs-(object)_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Min-length-URIs-(object)> ;
     dqv:value 3.8e+01 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Representational-Conciseness_Min-length-URIs-(predicate)_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Representational-Conciseness_Min-length-URIs-(predicate)_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Min-length-URIs-(predicate)> ;
     dqv:value 3.5e+01 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Representational-Conciseness_Min-length-URIs-(subject)_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Representational-Conciseness_Min-length-URIs-(subject)_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Min-length-URIs-(subject)> ;
     dqv:value 4.1e+01 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Representational-Conciseness_Standard-deviation-lenght-URIs-(object)_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Representational-Conciseness_Standard-deviation-lenght-URIs-(object)_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Standard-deviation-lenght-URIs-(object)> ;
     dqv:value 9.410496e-01 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Representational-Conciseness_Standard-deviation-lenght-URIs-(predicate)_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Representational-Conciseness_Standard-deviation-lenght-URIs-(predicate)_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Standard-deviation-lenght-URIs-(predicate)> ;
     dqv:value 4.991637e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Representational-Conciseness_Standard-deviation-lenght-URIs-(subject)_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Representational-Conciseness_Standard-deviation-lenght-URIs-(subject)_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Standard-deviation-lenght-URIs-(subject)> ;
     dqv:value 1.298113e+01 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Representational-Conciseness_Use-RDF-structures_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Representational-Conciseness_Use-RDF-structures_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Use-RDF-structures> ;
     dqv:value 1e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Representational-Consistency-score_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Representational-Consistency-score_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/score/Representational-Consistency-score> ;
     dqv:value 5e-01 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Reputation-score_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Reputation-score_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/score/Reputation-score> ;
     dqv:value 0e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Reputation_PageRank_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Reputation_PageRank_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/PageRank> ;
     dqv:value "-"^^xsd:string ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Score_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Score_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/score/Score> ;
     dqv:value 3.24e-01 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Security-score_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Security-score_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/score/Security-score> ;
     dqv:value 5e-01 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Security_Requires-authentication_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Security_Requires-authentication_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Requires-authentication> ;
     dqv:value 0e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Security_Use-HTTPS_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Security_Use-HTTPS_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Use-HTTPS> ;
     dqv:value 0e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Understandability-score_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Understandability-score_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/score/Understandability-score> ;
     dqv:value 4.550353e-03 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Understandability_Number-of-labels/comments-present-on-the-data_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Understandability_Number-of-labels/comments-present-on-the-data_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Number-of-labels/comments-present-on-the-data> ;
     dqv:value 1.064e+03 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Understandability_Percentage-of-triples-with-labels_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Understandability_Percentage-of-triples-with-labels_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Percentage-of-triples-with-labels> ;
     dqv:value "1.82%"^^xsd:string ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Understandability_Presence-of-example_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Understandability_Presence-of-example_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Presence-of-example> ;
     dqv:value 0e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Understandability_Regex-uri_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Understandability_Regex-uri_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Regex-uri> ;
     dqv:value "^(?i:true|false|0|1)$"^^xsd:string ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Verifiability-score_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Verifiability-score_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/score/Verifiability-score> ;
     dqv:value 0e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Verifiability_Author-(metadata)_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Verifiability_Author-(metadata)_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Author-(metadata)> ;
     dqv:value 0e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Verifiability_Author-(query)_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Verifiability_Author-(query)_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Author-(query)> ;
     dqv:value 0e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Verifiability_Contributor_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Verifiability_Contributor_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Contributor> ;
     dqv:value 0e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Verifiability_Publisher_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Verifiability_Publisher_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Publisher> ;
     dqv:value 0e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Verifiability_Signed_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Verifiability_Signed_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Signed> ;
     dqv:value 0e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Verifiability_Sources_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Verifiability_Sources_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Sources> ;
     dqv:value "Web:absent Name:absent Email:absent"^^xsd:string ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Verifiability_Vocabularies_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Verifiability_Vocabularies_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Vocabularies> ;
     dqv:value 0e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Versatility-score_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Versatility-score_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/score/Versatility-score> ;
     dqv:value 0e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Versatility_Availability-for-download-(metadata)_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Versatility_Availability-for-download-(metadata)_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Availability-for-download-(metadata)> ;
     dqv:value -1e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Versatility_Availability-for-download-(query)_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Versatility_Availability-for-download-(query)_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Availability-for-download-(query)> ;
     dqv:value 0e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Versatility_Languages-(metadata)_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Versatility_Languages-(metadata)_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Languages-(metadata)> ;
     dqv:value "absent"^^xsd:string ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Versatility_Languages-(query)_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Versatility_Languages-(query)_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Languages-(query)> ;
     dqv:value "[]"^^xsd:string ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Versatility_Serialization-formats_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Versatility_Serialization-formats_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Serialization-formats> ;
     dqv:value "[]"^^xsd:string ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Volatility-score_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Volatility-score_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/score/Volatility-score> ;
     dqv:value 0e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
-<http://example.org/observation/http://sparql/sparql/Volatility_Dataset-update-frequency_2026-12-06> a dqv:QualityMeasurement ;
+<http://example.org/observation/http://sparql/sparql/Volatility_Dataset-update-frequency_2026-12-07> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Dataset-update-frequency> ;
     dqv:value 0e+00 ;
-    prov:generatedAtTime "2026-12-06T00:00:00+00:00"^^xsd:dateTime ;
+    prov:generatedAtTime "2026-12-07T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
 <http://www.w3.org/ns/dqv> a <http://purl.org/vocommons/voaf#Vocabulary> ;

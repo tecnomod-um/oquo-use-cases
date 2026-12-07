@@ -7,6 +7,8 @@
 # Outputs:
 #   source_results/ofaire_results.json       O'FAIRe results, as returned by the service
 #   source_results/environment.txt          versions used (ontology, appliance, O'FAIRe, images)
+#   oquo_compliant_results/oquo_model.ttl   results as OQUO-compliant RDF, with the module
+#                                           oquo-ofaire and the converted values
 set -euo pipefail
 
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
@@ -17,9 +19,16 @@ ONTOPORTAL="$SERVICES/ontoportal"
 ACRONYM="OQUO-CORE"
 DATA="$HERE/ontoportal_data"
 RESULTS="$HERE/source_results"
+OQUO_RESULTS="$HERE/oquo_compliant_results"
 API_PORT="$(grep -E '^NGINX_API_PORT=' "$ONTOPORTAL/ontoportal.env" | cut -d= -f2)"
 
-mkdir -p "$RESULTS"
+# Port published by the converter (services/.env), with its default value
+env_value() {
+  grep -E "^$1=" "$SERVICES/.env" 2>/dev/null | cut -d= -f2 || true
+}
+CONVERTER_PORT="$(env_value TO_OQUO_CONVERTER_PORT)"; CONVERTER_PORT="${CONVERTER_PORT:-8001}"
+
+mkdir -p "$RESULTS" "$OQUO_RESULTS"
 
 echo "[+] Assessing $ACRONYM with O'FAIRe"
 curl -fsS "http://localhost:$API_PORT/ofaire?ontologies=$ACRONYM&sync" \
@@ -55,6 +64,9 @@ PY
 } >"$RESULTS/environment.txt"
 echo "[+] Versions saved in $RESULTS/environment.txt"
 
-# convert the results into OQUO-compliant RDF
-curl -fsS -X POST http://localhost:8001/ofaireToOquoModel -H "Content-Type: application/json" \
-    -d @"$RESULTS/ofaire_results.json" -o "$HERE/oquo_compliant_results/oquo_model.ttl"
+echo "[+] Converting the results into OQUO-compliant RDF"
+curl -fsS -X POST "http://localhost:$CONVERTER_PORT/ofaireToOquoModel" \
+     -H "Content-Type: application/json" \
+     -d @"$RESULTS/ofaire_results.json" \
+     -o "$OQUO_RESULTS/oquo_model.ttl"
+echo "[+] OQUO-compliant results saved in $OQUO_RESULTS/oquo_model.ttl"

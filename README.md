@@ -4,7 +4,7 @@ Use cases, examples and supporting services for the [Ontology QUality Ontology (
 
 OQUO is a framework-agnostic ontology for describing **quality models** (quality characteristics, subcharacteristics, metrics and measurement scales) and the **results of quality evaluations** (observations, measured values, scale conversions and detected issues). Its modular design separates a common core from the quality models and from the modules that integrate concrete evaluation frameworks, so that the outputs of independently developed tools can be represented, compared and aggregated within a single model.
 
-This repository shows OQUO in practice. It gathers complete, reproducible examples in which real ontologies are evaluated with existing quality frameworks and the results are represented as OQUO-compliant RDF.
+This repository shows OQUO in practice. It gathers complete, reproducible examples in which real ontologies and knowledge graphs are evaluated with existing quality frameworks and the results are represented as OQUO-compliant RDF.
 
 ## Purpose
 
@@ -48,6 +48,20 @@ oquo-use-cases/
 │       ├── evaluate.sh
 │       ├── source_results/
 │       └── oquo_compliant_results/
+├── OQuaRE-KG/                      use cases based on the OQuaRE-KG quality model (knowledge graphs)
+│   ├── OQUARE-KG/
+│   │   ├── evaluate.sh
+│   │   ├── requirements.txt        versions of the Python packages of OQuaRE-KG
+│   │   ├── source_results/
+│   │   └── oquo_compliant_results/
+│   └── KGHEARTBEAT/
+│       ├── KGHeartBeat-2.0/        code of the 2.0 release of KGHeartBeat
+│       ├── evaluate.sh
+│       ├── requirements.txt        versions of the Python packages of KGHeartBeat
+│       ├── source_results/
+│       ├── oquo_module/
+│       └── oquo_compliant_results/
+├── evaluate_all.sh                 runs all the use cases and validates their results
 ├── shacl_validation.sh             validation of the OQUO-compliant results with the SHACL shapes of OQUO
 ├── LICENSE
 └── README.md
@@ -55,50 +69,58 @@ oquo-use-cases/
 
 ### Quality models and frameworks
 
-The repository is organised by quality model. Each quality model has its own folder (`FAIR`, `OQuaRE`), which contains one folder per evaluation framework used to measure it. Every framework folder follows the same structure:
+The repository is organised by quality model. Each quality model has its own folder (`FAIR`, `OQuaRE`, `OQuaRE-KG`), which contains one folder per evaluation framework used to measure it. Every framework folder follows the same structure:
 
 | File or folder | Content |
 |---|---|
 | `README.md` | Description of the use case and how to reproduce it. |
-| `evaluate.sh` | Script that evaluates the OQUO core with the framework and generates the OQUO-compliant results. |
-| `source_results/` | Results of the evaluations as originally returned by the framework (JSON or Turtle), and the versions of the tools used to obtain them (`environment.txt`). |
-| `oquo_module/` | OQUO extension module of the framework: metrics and their association with the characteristics of the quality model, raw scales, conversions from the raw scales into the scale of the quality model, issue types and the software agent of the framework. Only for the frameworks whose module is maintained here (FOOPS! and O'FAIRe). |
+| `evaluate.sh` | Script that evaluates the ontology or knowledge graph of the use case with the framework and generates the OQUO-compliant results. |
+| `source_results/` | Results of the evaluations as originally returned by the framework (JSON, Turtle or CSV), and the versions of the tools used to obtain them (`environment.txt`). |
+| `oquo_module/` | OQUO extension module of the framework: metrics and their association with the characteristics of the quality model, raw scales, conversions from the raw scales into the scale of the quality model, issue types and the software agent of the framework. Only for the frameworks whose module is maintained here (FOOPS!, O'FAIRe and KGHeartBeat). |
 | `oquo_compliant_results/` | The results in `source_results/` expressed as OQUO-compliant RDF, together with the OQUO module of the framework and the values converted to the scale of the quality model (`oquo_model.ttl`). |
 
-The quality models themselves (e.g. `oquo-fair-qm`, `oquo-oquare-qm`) are maintained in the [oquo](https://github.com/tecnomod-um/oquo) repository together with the OQUO core, and are imported by the framework modules through their persistent URLs (PURLs). Frameworks that already provide their own OQUO module, such as [HURON](https://github.com/tecnomod-um/huron) and [OQuaRE](https://github.com/tecnomod-um/oquare), maintain it in their repositories, so their folders include only the script, the command-line tool and the results. See [How to use OQUO](https://github.com/tecnomod-um/oquo#how-to-use-oquo) for what each kind of module contains.
+The frameworks that are Python packages (OQuaRE-KG and KGHeartBeat) also include a `requirements.txt` file with the versions of the packages with which they are run.
+
+The quality models of ontologies (`oquo-fair-qm`, `oquo-oquare-qm`) are maintained in the [oquo](https://github.com/tecnomod-um/oquo) repository together with the OQUO core, and the OQuaRE-KG quality model (`oquo-oquarekg-qm`) in the [oquare-kg](https://github.com/tecnomod-um/oquare-kg) repository. They are imported by the framework modules through their persistent URLs (PURLs). Frameworks that already provide their own OQUO module, such as [HURON](https://github.com/tecnomod-um/huron), [OQuaRE](https://github.com/tecnomod-um/oquare) and [OQuaRE-KG](https://github.com/tecnomod-um/oquare-kg), maintain it in their repositories, so their folders do not include it. See [How to use OQUO](https://github.com/tecnomod-um/oquo#how-to-use-oquo) for what each kind of module contains.
 
 #### Current use cases
 
-| Quality model | Framework | OQUO module | Evaluated ontologies |
+| Quality model | Framework | OQUO module | Evaluated resource |
 |---|---|---|---|
 | FAIR ([`oquo-fair-qm`](https://purl.org/oquo-fair-qm)) | [FOOPS!](https://w3id.org/foops/) 0.4.0 | [`oquo-foops`](FAIR/FOOPS/oquo_module/oquo-foops.owl) (https://purl.org/oquo-foops) | OQUO core |
 | FAIR ([`oquo-fair-qm`](https://purl.org/oquo-fair-qm)) | [O'FAIRe](https://github.com/agroportal/fairness) (commit `24def6b`) | [`oquo-ofaire`](FAIR/OFAIRE/oquo_module/oquo-ofaire.owl) (https://purl.org/oquo-ofaire) | OQUO core |
 | OQuaRE ([`oquo-oquare-qm`](https://purl.org/oquo-oquare-qm)) | [HURON](https://github.com/tecnomod-um/huron) 0.0.15 | [`oquo-huron`](https://purl.org/oquo-huron) (https://purl.org/oquo-huron) | OQUO core |
 | OQuaRE ([`oquo-oquare-qm`](https://purl.org/oquo-oquare-qm)) | [OQuaRE](https://github.com/tecnomod-um/oquare) metrics 0.0.13 | [`oquo-oquare`](https://purl.org/oquo-oquare) (https://purl.org/oquo-oquare) | OQUO core |
+| OQuaRE-KG ([`oquo-oquarekg-qm`](https://purl.org/oquo-oquarekg-qm)) | [OQuaRE-KG](https://github.com/tecnomod-um/oquare-kg) 0.1.1 | [`oquo-oquarekg`](https://purl.org/oquo-oquarekg) (https://purl.org/oquo-oquarekg) | Monarch `pheno` knowledge graph |
+| OQuaRE-KG ([`oquo-oquarekg-qm`](https://purl.org/oquo-oquarekg-qm)) | [KGHeartBeat](https://github.com/isislab-unisa/KGHeartbeat) 2.0 | [`oquo-kgheartbeat`](OQuaRE-KG/KGHEARTBEAT/oquo_module/oquo-kgheartbeat.owl) (https://purl.org/oquo-kgheartbeat) | Monarch `pheno` knowledge graph |
 
 The two FAIR frameworks assess the FAIRness of ontologies in different ways: FOOPS! runs tests on the ontology and its metadata, and reports the proportion of tests passed by each check; O'FAIRe answers questions about the metadata of an ontology stored in an OntoPortal repository, and gives credits to each answer. Both modules convert their raw scales into the percentage scale of the FAIR quality model (`oquo-fair-qm:PercentageScale`), so that their results can be compared characteristic by characteristic.
 
 The two OQuaRE frameworks measure different aspects of an ontology: HURON assesses its human readability (names, descriptions, synonyms, lexical regularities and systematic naming of its labels), and OQuaRE measures its structure with metrics adapted from software engineering (depth of the subsumption hierarchy, lack of cohesion in methods, tangledness…). Both modules convert their raw scales into the five categories of the OQuaRE quality model (`oquo-oquare-qm:OquareFiveCategoriesScale`), so that their results can be compared and aggregated characteristic by characteristic.
 
-See the README of each quality model ([FAIR](FAIR/README.md), [OQuaRE](OQuaRE/README.md)) and of each framework folder for the details of each use case.
+The two OQuaRE-KG frameworks evaluate knowledge graphs: OQuaRE-KG evaluates an RDF file, with metrics of the content of the graph (names, descriptions and synonyms of its instances, types, reuse of vocabularies, provenance, licences) and of the dereferenceability of its URIs; KGHeartBeat evaluates a graph through its SPARQL endpoint, with metrics that follow the quality dimensions of Linked Data (accuracy, consistency, conciseness, interlinking, understandability…). Both modules convert their raw scales into the five categories of the OQuaRE-KG quality model (`oquo-oquarekg-qm:OquareKGFiveCategoriesScale`). The `oquo-kgheartbeat` module was defined for the evaluation of OQUO, as an example of how a framework can be added under an existing quality model, and is not endorsed by the authors of KGHeartBeat. Both frameworks evaluate the same graph, the `pheno` subset of the Monarch knowledge graph, identified by a persistent, versioned IRI (`https://purl.org/oquo-oquarekg/graphs/monarch-pheno/v1.0.0`).
+
+See the README of each quality model ([FAIR](FAIR/README.md), [OQuaRE](OQuaRE/README.md), [OQuaRE-KG](OQuaRE-KG/README.md)) and of each framework folder for the details of each use case.
 
 ### Services
 
-The `services` folder contains the services needed to evaluate an ontology and obtain its results as OQUO-compliant RDF. All of them are packaged as Docker images and can be started together with Docker Compose. HURON and OQuaRE are not services: they are run with their command-line tools, included in their folders, and only need the `oquo-instance-creator` service.
+The `services` folder contains the services needed to evaluate an ontology or a knowledge graph and obtain its results as OQUO-compliant RDF. All of them are packaged as Docker images and can be started together with Docker Compose. HURON and OQuaRE are not services: they are run with their command-line tools, included in their folders, and only need the `oquo-instance-creator` service. OQuaRE-KG and KGHeartBeat are not services either: their `evaluate.sh` scripts run them in Docker containers (KGHeartBeat, together with the SPARQL endpoint it evaluates), and only need the `to-oquo-converter` service.
 
 | Service | Default port | Endpoints | Description |
 |---|---|---|---|
 | `foops` | 8002 | `POST /assessOntology` | [FOOPS!](https://github.com/oeg-upm/fair_ontologies) server (version 0.4.0), which assesses the FAIRness of an ontology and returns the results as JSON. |
 | OntoPortal (`api`, `fairness`…) | 9393 | `GET /ofaire?ontologies=<ACRONYM>&sync` | [OntoPortal](https://ontoportal.org/) appliance with [O'FAIRe](https://github.com/agroportal/fairness), which assesses the FAIRness of the ontologies loaded in it and returns the results as JSON. See [`services/ontoportal`](services/ontoportal/README.md). |
-| `to-oquo-converter` | 8001 | `POST /foopsToOquo`, `POST /foopsToOquoModel`, `POST /ofaireToOquo`, `POST /ofaireToOquoModel` | REST service that receives the JSON returned by a framework and returns the results as OQUO-compliant RDF (Turtle), according to the OQUO module of the framework. It relies on the `oquo-instance-creator` service to generate the RDF. |
-| `oquo-instance-creator` | 8000 | `POST /toOquoObservation`, `POST /toOquoModel`, `POST /applyModel` | [REST service](https://github.com/tecnomod-um/oquo-instance-creator-endpoint) (version 0.0.6) that turns descriptions of measured values into OQUO-compliant RDF, and adds an OQUO module and the values converted by its scale conversions to OQUO-compliant RDF (`/applyModel`). |
+| `to-oquo-converter` | 8001 | `POST /foopsToOquo`, `POST /foopsToOquoModel`, `POST /ofaireToOquo`, `POST /ofaireToOquoModel`, `POST /oquarekgToOquo`, `POST /oquarekgToOquoModel`, `POST /kgheartbeatToOquo`, `POST /kgheartbeatToOquoModel` | REST service that receives the results returned by a framework (JSON for FOOPS! and O'FAIRe, CSV for OQuaRE-KG and KGHeartBeat) and returns them as OQUO-compliant RDF (Turtle), according to the OQUO module of the framework. It relies on the `oquo-instance-creator` service to generate the RDF. |
+| `oquo-instance-creator` | 8000 | `POST /toOquoObservation`, `POST /toOquoModel`, `POST /applyModel` | [REST service](https://github.com/tecnomod-um/oquo-instance-creator-endpoint) (version 0.0.7) that turns descriptions of measured values into OQUO-compliant RDF, and adds an OQUO module and the values converted by its scale conversions to OQUO-compliant RDF (`/applyModel`). |
 
 For each framework, the converter offers two methods:
 
 - **`/<framework>ToOquo`** returns the results as OQUO observations, each one with its value on the raw scale of its metric.
-- **`/<framework>ToOquoModel`** also returns the OQUO module of the framework, together with the ontologies it imports (the FAIR quality model and the OQUO core), and the values converted to the percentage scale of the FAIR quality model by the scale conversions of the module. The result is self-contained: it can be queried with SPARQL without loading any other ontology. The module can be changed with the `modelIRI` parameter; by default, it is `oquo-foops` or `oquo-ofaire`.
+- **`/<framework>ToOquoModel`** also returns the OQUO module of the framework, together with the ontologies it imports (the quality model and the OQUO core), and the values converted to the scale of the quality model by the scale conversions of the module. The result is self-contained: it can be queried with SPARQL without loading any other ontology. The module can be changed with the `modelIRI` parameter; by default, it is the module of the framework (`oquo-foops`, `oquo-ofaire`, `oquo-oquarekg` or `oquo-kgheartbeat`).
 
-The results are attributed to the software agent of the version of the framework used (FOOPS! 0.4.0 and O'FAIRe at commit `24def6b`), which is linked with `dcterms:isVersionOf` to the software agent of the framework defined in its module (`oquo-foops:foops-software-agent`, `oquo-ofaire:ofaire-software-agent`), following the [provenance model](https://github.com/tecnomod-um/oquo#provenance) of OQUO.
+FOOPS! and O'FAIRe report the IRI of the evaluated ontology in their results. OQuaRE-KG and KGHeartBeat do not identify the evaluated graph by an IRI (they use the name of its file and the URL of its SPARQL endpoint, respectively), so their converters require the IRI of the graph in the `graphIRI` parameter, preferably its version IRI. The evaluated ontologies are typed as `owl:Ontology` and the evaluated graphs as `void:Dataset`.
+
+The results are attributed to the software agent of the version of the framework used (e.g. FOOPS! 0.4.0 or O'FAIRe at commit `24def6b`), which is linked with `dcterms:isVersionOf` to the software agent of the framework defined in its module (e.g. `oquo-foops:foops-software-agent`), following the [provenance model](https://github.com/tecnomod-um/oquo#provenance) of OQUO.
 
 The evaluation pipelines are:
 
@@ -117,6 +139,16 @@ The evaluation pipelines are:
  ontology file ──▶ command-line tool ──OQUO RDF (raw values)──▶ oquo-instance-creator
                                                                 (/applyModel)   │
                                                                                 └──▶ OQUO-compliant RDF (Turtle)
+
+ OQuaRE-KG
+ graph file ──▶ oquarekg-evaluate ──CSV──▶ to-oquo-converter ──▶ oquo-instance-creator
+                (Docker container)          (/oquarekgToOquo…,           │
+                                             graphIRI)                   └──▶ OQUO-compliant RDF (Turtle)
+
+ KGHeartBeat
+ graph file ──▶ Virtuoso ──SPARQL──▶ KGHeartBeat ──CSV──▶ to-oquo-converter ──▶ oquo-instance-creator
+                (Docker containers, started by evaluate.sh)   (/kgheartbeatToOquo…,        │
+                                                               graphIRI)                   └──▶ OQUO-compliant RDF (Turtle)
 ```
 
 #### Running the services
@@ -133,10 +165,11 @@ docker compose up -d --build --wait
 
 The first start builds the images, and loads and processes in OntoPortal the ontologies described in `FAIR/OFAIRE/ontoportal_data/`, which can take several minutes. `--wait` returns once all the services are ready.
 
-To start only some of the services, give their names. For example, HURON and OQuaRE only need the instance creator, which can be started without OntoPortal:
+To start only some of the services, give their names. For example, HURON and OQuaRE only need the instance creator, and OQuaRE-KG and KGHeartBeat the converter (which also starts the instance creator), and both can be started without OntoPortal:
 
 ```bash
 docker compose up -d --build --wait oquo-instance-creator
+docker compose up -d --build --wait to-oquo-converter
 ```
 
 See [`services/ontoportal`](services/ontoportal/README.md) for how to add ontologies to OntoPortal and other options of the appliance.
@@ -235,11 +268,43 @@ curl -X POST "http://localhost:8000/applyModel" \
 
 See [`OQuaRE/HURON`](OQuaRE/HURON/README.md) and [`OQuaRE/OQUARE`](OQuaRE/OQUARE/README.md) for how to run the command-line tools.
 
+**OQuaRE-KG and KGHeartBeat**
+
+Both frameworks write their results to a CSV file, with one row per graph and one column per metric. To convert them into OQUO-compliant RDF, send the CSV to the converter, with the IRI of the evaluated graph:
+
+```bash
+curl -X POST "http://localhost:8001/oquarekgToOquoModel" \
+     --url-query "graphIRI=https://purl.org/oquo-oquarekg/graphs/monarch-pheno/v1.0.0" \
+     -H "Content-Type: text/csv" \
+     --data-binary @oquareKG_results.csv \
+     -o oquo_model.ttl
+```
+
+For KGHeartBeat, use `/kgheartbeatToOquoModel` with the CSV that it generates (`<date>.csv`); only the columns of the metrics of the `oquo-kgheartbeat` module are converted. See [`OQuaRE-KG/OQUARE-KG`](OQuaRE-KG/OQUARE-KG/README.md) and [`OQuaRE-KG/KGHEARTBEAT`](OQuaRE-KG/KGHEARTBEAT/README.md) for how to run the frameworks.
+
 **Evaluation scripts**
 
-Each framework folder contains an `evaluate.sh` script that runs the whole pipeline for the OQUO core: it evaluates the ontology, saves the results of the framework in `source_results/` together with the versions used (`environment.txt`), and saves the OQUO-compliant results in `oquo_compliant_results/oquo_model.ttl`.
+Each framework folder contains an `evaluate.sh` script that runs the whole pipeline for the ontology or graph of the use case: it evaluates it, saves the results of the framework in `source_results/` together with the versions used (`environment.txt`), and saves the OQUO-compliant results in `oquo_compliant_results/oquo_model.ttl`.
 
 The instance creator can also be called directly to generate OQUO-compliant RDF from any other source of results; see its [API reference](https://github.com/tecnomod-um/oquo-instance-creator-endpoint#api-reference).
+
+### Running all the use cases
+
+The `evaluate_all.sh` script runs the `evaluate.sh` script of every use case, one after another, and then validates their results with `shacl_validation.sh` (see [Validation of the results](#validation-of-the-results)):
+
+```bash
+./evaluate_all.sh
+```
+
+The use cases are run from the fastest to the slowest: OQuaRE, HURON, FOOPS!, O'FAIRe, OQuaRE-KG and KGHeartBeat. The use cases of knowledge graphs access the Web and take about an hour each. A failed use case does not stop the others. The output of each use case is shown and also saved in `evaluate_all_logs/`, and a summary with the duration and the result of each use case and of the validation is printed at the end. The script exits with code `1` if any use case or validation failed.
+
+To run only some use cases, give their folders:
+
+```bash
+./evaluate_all.sh FAIR/FOOPS OQuaRE/HURON
+```
+
+The services must be running; set `START_SERVICES=1` to start them first (`docker compose up -d --build --wait`). Set `SKIP_VALIDATION=1` to skip the validation.
 
 ### Validation of the results
 
@@ -278,22 +343,27 @@ INFERENCE=owlrl REPORT=1 ./shacl_validation.sh FAIR/FOOPS/oquo_compliant_results
 The use cases are designed to be reproducible:
 
 - The original outputs of the frameworks are kept, so that the OQUO-compliant RDF can be regenerated and checked against them.
-- The versions of the frameworks are fixed (FOOPS! 0.4.0, O'FAIRe at a given commit, HURON 0.0.15 and OQuaRE 0.0.13), all the services used in the pipeline are provided as Docker images, and the versions used in each run are recorded in the `source_results/environment.txt` file of each framework folder.
-- The evaluated ontology is identified by its version IRI (e.g. `https://purl.org/oquo-core/v2.2.2`), and the checksum of the content evaluated is recorded with the versions.
+- The versions of the frameworks are fixed (FOOPS! 0.4.0, O'FAIRe at a given commit, HURON 0.0.15, OQuaRE 0.0.13, OQuaRE-KG 0.1.1 and KGHeartBeat 2.0), all the services and frameworks are run in Docker containers, the versions of the Python packages of OQuaRE-KG and KGHeartBeat are pinned in their `requirements.txt` files, and the versions used in each run are recorded in the `source_results/environment.txt` file of each framework folder.
+- The evaluated ontology and graph are identified by their version IRIs (`https://purl.org/oquo-core/v2.2.2` and `https://purl.org/oquo-oquarekg/graphs/monarch-pheno/v1.0.0`), and the checksum of the content evaluated is recorded with the versions.
 - OQUO modules are imported through their PURLs, so that they can be moved to other repositories without affecting the ontologies that import them.
+- All the use cases can be run with a single command (`evaluate_all.sh`, see [Running all the use cases](#running-all-the-use-cases)).
 - The OQUO-compliant results can be validated with the [SHACL shapes of OQUO](https://github.com/tecnomod-um/oquo/tree/main/SHACL) by running `shacl_validation.sh` (see [Validation of the results](#validation-of-the-results)).
+
+Some metrics depend on external services or on the Web, such as the resolution of the IRI of an ontology, its presence in metadata registries, the dereferenceability of the URIs of a graph or the Linked Open Vocabularies service used by KGHeartBeat, so a new evaluation may give different results from the ones in this repository if those services change. See the README of each framework folder for the details.
 
 ## Related resources
 
 | Resource | Description |
 |---|---|
-| [oquo](https://github.com/tecnomod-um/oquo) | OQUO core and quality models (e.g. OQuaRE, FAIR). |
+| [oquo](https://github.com/tecnomod-um/oquo) | OQUO core and quality models of ontologies (e.g. OQuaRE, FAIR). |
 | [oquo-instance-creator-endpoint](https://github.com/tecnomod-um/oquo-instance-creator-endpoint) | REST service that turns evaluation results into OQUO-compliant RDF. |
 | [oquo-instance-creator](https://github.com/tecnomod-um/oquo-instance-creator) | Java library behind the REST service. |
 | [HURON](https://github.com/tecnomod-um/huron) | Framework for assessing the human readability of ontologies, with its own OQUO module. |
 | [OQuaRE](https://github.com/tecnomod-um/oquare) | Framework for evaluating the quality of ontologies based on SQuaRE, with its own OQUO module. |
+| [OQuaRE-KG](https://github.com/tecnomod-um/oquare-kg) | Framework for evaluating the quality of knowledge graphs based on OQuaRE, with the OQuaRE-KG quality model and its own OQUO module. |
 | [FOOPS!](https://github.com/oeg-upm/fair_ontologies) | Ontology pitfall scanner for the FAIR principles. |
 | [O'FAIRe](https://github.com/agroportal/fairness) | Ontology FAIRness evaluator of the OntoPortal repositories. |
+| [KGHeartBeat](https://github.com/isislab-unisa/KGHeartbeat) | Tool for evaluating the quality of knowledge graphs through their SPARQL endpoints. |
 | [ontoportal_docker](https://github.com/ontoportal-lirmm/ontoportal_docker) | Docker appliance of OntoPortal, on which the OntoPortal service is based. |
 | [QASAR](https://semantics.inf.um.es/qasar) | Ontology quality assurance platform whose data model is OQUO. |
 
@@ -309,7 +379,7 @@ If you use OQUO, please cite:
 
 ## License
 
-See the [LICENSE](LICENSE) file. FOOPS!, O'FAIRe and OntoPortal are distributed under their own licenses; see their repositories.
+See the [LICENSE](LICENSE) file. FOOPS!, O'FAIRe, OntoPortal and KGHeartBeat are distributed under their own licenses; see their repositories. The copy of KGHeartBeat in `OQuaRE-KG/KGHEARTBEAT/KGHeartBeat-2.0/` keeps its MIT license.
 
 ## Contact
 
