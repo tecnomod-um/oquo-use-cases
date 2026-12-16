@@ -1,7 +1,14 @@
-"""Conversion of the results of O'FAIRe (https://github.com/agroportal/fairness) to OQUO, with the module oquo-ofaire."""
+"""Conversion of the results of O'FAIRe (https://github.com/agroportal/fairness) to OQUO, with the module oquo-ofaire.
+
+- POST /ofaireToOquo, /ofaireToOquoModel: the results of one O'FAIRe request.
+- POST /ofaireBatchToOquoModel: several O'FAIRe results, each with the IRI of the assessed
+  ontology and the time of the assessment, in a single OQUO-compliant RDF with the module.
+"""
 from datetime import datetime, timezone
+from typing import List, Optional
 
 from fastapi import APIRouter, Body, HTTPException, Query, Response
+from pydantic import BaseModel
 
 from oquo_client import create_oquo_rdf
 
@@ -11,6 +18,9 @@ OQUO_OFAIRE_NS = "https://purl.org/oquo-ofaire#"
 OFAIRE_AGENT_IRI = OQUO_OFAIRE_NS + "ofaire-software-agent"
 FAIR_CATEGORIES = ("Findable", "Accessible", "Interoperable", "Reusable")
 OQUO_OFAIRE_IRI = 'https://purl.org/oquo-ofaire'
+AGENT_VERSION_DESCRIPTION = ("Version of O'FAIRe that produced the results, e.g. the commit it was built from. "
+                             "Without it, the results are attributed to the agent of O'FAIRe, with no version.")
+TIMESTAMP_DESCRIPTION = "Time of the assessment (ISO 8601). By default, the time of the conversion."
 
 
 def ofaire_question_to_oquo_metric(question_id):
@@ -33,7 +43,7 @@ def iterate_questions(assessment):
                 yield from principle["results"].items()
 
 
-def generate_oquo_observation(ontology_iri, question_id, question, timestamp):
+def generate_oquo_observation(ontology_iri, question_id, question, timestamp, agent_version):
     score = question.get("score")
     if score is None:
         return None
@@ -55,7 +65,8 @@ def generate_oquo_observation(ontology_iri, question_id, question, timestamp):
     oquo_observation['timestamp'] = timestamp
     oquo_observation['agentIRI'] = OFAIRE_AGENT_IRI
     oquo_observation['agentTypeIRI'] = 'http://www.w3.org/ns/prov#SoftwareAgent'
-    oquo_observation['agentVersion'] = '24def6b4b01fb7690e938adfc8477d6436c3cc1f'
+    if agent_version:
+        oquo_observation['agentVersion'] = agent_version
 
     explanation = question.get('explanation')
     if explanation:
@@ -64,12 +75,18 @@ def generate_oquo_observation(ontology_iri, question_id, question, timestamp):
     return oquo_observation
 
 
-def execute_convert_ofaire_to_oquo(ofaire_data: dict, ontology_iri: str = None, model_iri: str = None):
+def now():
+    return datetime.now(timezone.utc).isoformat(timespec="seconds")
+
+
+def ofaire_observations(ofaire_data: dict, ontology_iri: str = None, timestamp: str = None,
+                        agent_version: str = None):
+    """OQUO observations of the results of one O'FAIRe request."""
     ontologies = ofaire_data.get('ontologies')
     if not ontologies:
         raise HTTPException(status_code=400, detail="The O'FAIRe results contain no ontologies")
 
-    timestamp = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    timestamp = timestamp or now()
     oquo_observations = []
     for acronym, assessment in ontologies.items():
         iri = ontology_iri or get_ontology_iri(assessment)
@@ -78,17 +95,24 @@ def execute_convert_ofaire_to_oquo(ofaire_data: dict, ontology_iri: str = None, 
                                 detail=f"The IRI of the ontology {acronym} is not in the O'FAIRe results; "
                                        "give it in the parameter ontologyIRI")
         for question_id, question in iterate_questions(assessment):
-            oquo_observation = generate_oquo_observation(iri, question_id, question, timestamp)
+            oquo_observation = generate_oquo_observation(iri, question_id, question, timestamp, agent_version)
             if oquo_observation is not None:
                 oquo_observations.append(oquo_observation)
-    return create_oquo_rdf(oquo_observations, model_iri)
+    return oquo_observations
+
+
+def execute_convert_ofaire_to_oquo(ofaire_data: dict, ontology_iri: str = None, model_iri: str = None,
+                                   timestamp: str = None, agent_version: str = None):
+    return create_oquo_rdf(ofaire_observations(ofaire_data, ontology_iri, timestamp, agent_version), model_iri)
 
 
 @router.post("/ofaireToOquo")
 def convert_ofaire_to_oquo(ofaire_results: dict = Body(...),
                            ontologyIRI: str = Query(None, description="IRI of the assessed ontology. "
-                                                    "By default, the one reported by O'FAIRe (F1Q1).")):
-    turtle = execute_convert_ofaire_to_oquo(ofaire_results, ontologyIRI)
+                                                    "By default, the one reported by O'FAIRe (F1Q1)."),
+                           timestamp: str = Query(None, description=TIMESTAMP_DESCRIPTION),
+                           agentVersion: str = Query(None, description=AGENT_VERSION_DESCRIPTION)):
+    turtle = execute_convert_ofaire_to_oquo(ofaire_results, ontologyIRI, None, timestamp, agentVersion)
     return Response(content=turtle, media_type="text/turtle")
 
 
@@ -98,6 +122,33 @@ def convert_ofaire_to_oquo_model(ofaire_results: dict = Body(...),
                                                           "By default, the one reported by O'FAIRe (F1Q1)."),
                                  modelIRI: str = Query(OQUO_OFAIRE_IRI,
                                                        description="IRI of the OQUO module that describes the "
-                                                                   "O'FAIRe metrics. By default, oquo-ofaire.")):
-    turtle = execute_convert_ofaire_to_oquo(ofaire_results, ontologyIRI, modelIRI)
+                                                                   "O'FAIRe metrics. By default, oquo-ofaire."),
+                                 timestamp: str = Query(None, description=TIMESTAMP_DESCRIPTION),
+                                 agentVersion: str = Query(None, description=AGENT_VERSION_DESCRIPTION)):
+    turtle = execute_convert_ofaire_to_oquo(ofaire_results, ontologyIRI, modelIRI, timestamp, agentVersion)
+    return Response(content=turtle, media_type="text/turtle")
+
+
+class OfaireAssessment(BaseModel):
+    ontologyIRI: str                  # IRI of the assessed ontology, e.g. its version IRI
+    timestamp: Optional[str] = None   # time of the assessment (ISO 8601)
+    results: dict                     # results of O'FAIRe, as returned by the service
+
+
+class OfaireBatch(BaseModel):
+    assessments: List[OfaireAssessment]
+    agentVersion: Optional[str] = None  # version of O'FAIRe; None: unknown
+    modelIRI: str = OQUO_OFAIRE_IRI
+
+
+@router.post("/ofaireBatchToOquoModel")
+def convert_ofaire_batch_to_oquo_model(batch: OfaireBatch):
+    """Several O'FAIRe results, each about one ontology, in a single RDF with the module applied once."""
+    if not batch.assessments:
+        raise HTTPException(status_code=400, detail="The batch contains no assessments")
+    oquo_observations = []
+    for assessment in batch.assessments:
+        oquo_observations += ofaire_observations(assessment.results, assessment.ontologyIRI,
+                                                 assessment.timestamp, batch.agentVersion)
+    turtle = create_oquo_rdf(oquo_observations, batch.modelIRI)
     return Response(content=turtle, media_type="text/turtle")

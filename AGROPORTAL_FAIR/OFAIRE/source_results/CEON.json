@@ -1,0 +1,1608 @@
+{
+  "ontologies": {
+    "CEON": {
+      "Findable": {
+        "F1": {
+          "label": "Ontologies and ontology metadata are assigned a globally unique and persistent identifier. ",
+          "results": {
+            "F1Q1": {
+              "question": "Does the ontology have a \"local\" identifier, i.e., a globally unique and potentially permanent identifier assigned by the developer (or developing organization)?",
+              "score": 9.0,
+              "explanation": "Ontology URI is present and valid.",
+              "properties": {
+                "owl:ontologyIRI": "http://w3id.org/CEON/ontology/full/"
+              },
+              "maxCredits": 9.0,
+              "points": [
+                {
+                  "explanation": "Ontology URI is absent.",
+                  "score": 0.0
+                },
+                {
+                  "explanation": "Ontology URI is present but invalid.",
+                  "score": 3.0
+                },
+                {
+                  "explanation": "Ontology URI is present and valid.",
+                  "score": 9.0
+                }
+              ]
+            },
+            "F1Q2": {
+              "question": "Does the ontology provide an additional \"external\" identifier, i.e., a guarantee globally unique and persistent identifier assigned by an accredited body? If yes, is the external identifier a DOI?",
+              "score": 0.0,
+              "explanation": "External identifier is absent.",
+              "properties": {
+                "dct:identifier": "[]"
+              },
+              "maxCredits": 11.0,
+              "points": [
+                {
+                  "explanation": "External identifier is absent.",
+                  "score": 0.0
+                },
+                {
+                  "explanation": "External identifier is present but invalid.",
+                  "score": 3.0
+                },
+                {
+                  "explanation": "External identifier is present and valid.",
+                  "score": 6.0
+                },
+                {
+                  "explanation": "External identifier is an invalid DOI.",
+                  "score": 9.0
+                },
+                {
+                  "explanation": "External identifier is a valid DOI.",
+                  "score": 11.0
+                }
+              ]
+            },
+            "F1Q3": {
+              "question": "Are the ontology metadata clearly identified either by the same identifier than the ontology (if included in the ontology file) or with its own globally unique and persistent identifier?",
+              "score": 12.0,
+              "explanation": "Ontology metadata clearly identified: the repository explicitly identifies its metadata.",
+              "maxCredits": 12.0,
+              "points": [
+                {
+                  "explanation": "Ontology metadata clearly identified: the repository explicitly identifies its metadata.",
+                  "score": 12.0
+                }
+              ]
+            },
+            "F1Q4": {
+              "question": "Does the ontology provide a version-specific URI, and is this URI resolvable?",
+              "score": 4.0,
+              "explanation": "Version URI is present, valid but not resolvable.",
+              "properties": {
+                "owl:versionIRI": "http://w3id.org/CEON/ontology/full/0.2/"
+              },
+              "maxCredits": 9.0,
+              "points": [
+                {
+                  "explanation": "Version URI is absent.",
+                  "score": 0.0
+                },
+                {
+                  "explanation": "Version URI is present but invalid.",
+                  "score": 2.0
+                },
+                {
+                  "explanation": "Version URI is present, valid but not resolvable.",
+                  "score": 4.0
+                },
+                {
+                  "explanation": "Version URI is present, valid and resolvable.",
+                  "score": 9.0
+                }
+              ]
+            }
+          },
+          "score": 25.0,
+          "normalizedScore": 60,
+          "maxCredits": 41.0,
+          "portalMaxCredits": 41.0
+        },
+        "F2": {
+          "label": "Ontologies are described with rich ontology metadata.",
+          "results": {
+            "F2Q1": {
+              "question": "Is the ontology described with additional 'MIRO must' metadata properties? ",
+              "score": 16.0,
+              "explanation": "The ontology is described with 8 or more 'MIRO must' properties.",
+              "properties": {
+                "omv:knownUsage": "[]",
+                "foaf:homepage": "https://liusemweb.github.io/CEON/",
+                "void:uriRegexPattern": "http://w3id.org/CEON/ontology/.+",
+                "omv:acronym": "CEON",
+                "vann:preferredNamespaceUri": "http://w3id.org/CEON/ontology/full/",
+                "dct:subject": "[\"http://aims.fao.org/aos/agrovoc/c_c9484b9b\"]",
+                "dct:coverage": "null",
+                "dct:audience": "null",
+                "foaf:page": "https://github.com/LiUSemWeb/CEON",
+                "doap:bugDatabase": "https://github.com/LiUSemWeb/CEON/issues",
+                "skos:hiddenLabel": "[]",
+                "idot:exampleIdentifier": "http://w3id.org/CEON/ontology/actorODP/Actor",
+                "door:comesFromTheSameDomain": "[]",
+                "owl:backwardCompatibleWith": "[]",
+                "vann:example": "[]",
+                "mod:hasEvaluation": "[]",
+                "dct:alternative": "[]",
+                "doap:mailing-list": "null",
+                "dct:description": "The full module of CEON (Circular Economy Ontology Network).",
+                "omv:resourceLocator": "https://liusemweb.github.io/CEON/ontology/full/0.2/full.ttl",
+                "omv:keywords": "[]",
+                "dct:title": "Circular Economy Ontology Network",
+                "dct:publisher": "[{\"creator\":\"https://data.agroportal.eu/users/huanyu-li\",\"agentType\":\"person\",\"acronym\":null,\"created\":\"2026-12-15T18:27:06.000+00:00\",\"identifiers\":[],\"@type\":\"http://xmlns.com/foaf/0.1/Agent\",\"@context\":{\"creator\":{\"@type\":\"@id\",\"@id\":\"http://data.bioontology.org/metadata/User\"},\"@vocab\":\"http://data.bioontology.org/metadata/\",\"agentType\":\"http://data.bioontology.org/metadata/agentType\",\"acronym\":\"http://www.w3.org/2004/02/skos/core#altLabel\",\"identifiers\":\"http://www.w3.org/ns/adms#identifier\",\"created\":\"http://purl.org/dc/terms/created\",\"@language\":\"en\",\"name\":\"http://xmlns.com/foaf/0.1/name\",\"email\":\"http://xmlns.com/foaf/0.1/mbox\",\"homepage\":\"http://xmlns.com/foaf/0.1/homepage\"},\"name\":\"Onto-DESIDE\",\"links\":{\"ui\":\"https://agroportal.eu/agents/0e6e2490-dae3-013f-39ff-005056a4d287\",\"@context\":{\"ui\":\"http://xmlns.com/foaf/0.1/Agent\"}},\"id\":\"https://data.agroportal.eu/Agents/0e6e2490-dae3-013f-39ff-005056a4d287\",\"@id\":\"https://data.agroportal.eu/Agents/0e6e2490-dae3-013f-39ff-005056a4d287\",\"email\":null,\"homepage\":null},{\"creator\":\"https://data.agroportal.eu/users/LOV_migration\",\"agentType\":\"organization\",\"acronym\":null,\"created\":\"2026-01-07T10:34:12.000+01:00\",\"identifiers\":[],\"@type\":\"http://xmlns.com/foaf/0.1/Agent\",\"@context\":{\"creator\":{\"@type\":\"@id\",\"@id\":\"http://data.bioontology.org/metadata/User\"},\"@vocab\":\"http://data.bioontology.org/metadata/\",\"agentType\":\"http://data.bioontology.org/metadata/agentType\",\"acronym\":\"http://www.w3.org/2004/02/skos/core#altLabel\",\"identifiers\":\"http://www.w3.org/ns/adms#identifier\",\"created\":\"http://purl.org/dc/terms/created\",\"@language\":\"en\",\"name\":\"http://xmlns.com/foaf/0.1/name\",\"email\":\"http://xmlns.com/foaf/0.1/mbox\",\"homepage\":\"http://xmlns.com/foaf/0.1/homepage\"},\"name\":\"Onto-DESIDE\",\"links\":{\"ui\":\"https://agroportal.eu/agents/37ea1600-cdda-013e-9781-5254006dce65\",\"@context\":{\"ui\":\"http://xmlns.com/foaf/0.1/Agent\"}},\"id\":\"https://data.agroportal.eu/Agents/37ea1600-cdda-013e-9781-5254006dce65\",\"@id\":\"https://data.agroportal.eu/Agents/37ea1600-cdda-013e-9781-5254006dce65\",\"email\":null,\"homepage\":null}]",
+                "doap:repository": "https://github.com/LiUSemWeb/CEON/"
+              },
+              "maxCredits": 16.0,
+              "points": [
+                {
+                  "explanation": "The ontology is described with 0 'MIRO must' property.",
+                  "score": 0.0
+                },
+                {
+                  "explanation": "The ontology is described with 1 'MIRO must' property.",
+                  "score": 2.0
+                },
+                {
+                  "explanation": "The ontology is described with 2 'MIRO must' properties.",
+                  "score": 4.0
+                },
+                {
+                  "explanation": "The ontology is described with 3 'MIRO must' properties.",
+                  "score": 6.0
+                },
+                {
+                  "explanation": "The ontology is described with 4 'MIRO must' properties.",
+                  "score": 8.0
+                },
+                {
+                  "explanation": "The ontology is described with 5 'MIRO must' properties.",
+                  "score": 10.0
+                },
+                {
+                  "explanation": "The ontology is described with 6 'MIRO must' properties.",
+                  "score": 12.0
+                },
+                {
+                  "explanation": "The ontology is described with 7 'MIRO must' properties.",
+                  "score": 14.0
+                },
+                {
+                  "explanation": "The ontology is described with 8 or more 'MIRO must' properties.",
+                  "score": 16.0
+                }
+              ]
+            },
+            "F2Q2": {
+              "question": "Is the ontology described with additional 'MIRO should' or 'optional' metadata properties?",
+              "score": 4.0,
+              "explanation": "The ontology is described with 5 'should or optional' properties.",
+              "properties": {
+                "omv:numberOfClasses": "238",
+                "omv:numberOfProperties": "169",
+                "vann:preferredNamespacePrefix": "ceon-full",
+                "mod:metrics": "https://data.agroportal.eu/ontologies/CEON/metrics",
+                "omv:numberOfAxioms": "null",
+                "omv:numberOfIndividuals": "177"
+              },
+              "maxCredits": 4.0,
+              "points": [
+                {
+                  "explanation": "The ontology is described with 0 'should or optional' property.",
+                  "score": 0.0
+                },
+                {
+                  "explanation": "The ontology is described with 1 'should or optional' property.",
+                  "score": 1.0
+                },
+                {
+                  "explanation": "The ontology is described with 2 'should or optional' properties.",
+                  "score": 2.0
+                },
+                {
+                  "explanation": "The ontology is described with 3 'should or optional' properties.",
+                  "score": 3.0
+                },
+                {
+                  "explanation": "The ontology is described with 4 'should or optional' properties.",
+                  "score": 3.0
+                },
+                {
+                  "explanation": "The ontology is described with 5 'should or optional' properties.",
+                  "score": 4.0
+                },
+                {
+                  "explanation": "The ontology is described with 6 or more 'should or optional' properties.",
+                  "score": 4.0
+                }
+              ]
+            },
+            "F2Q3": {
+              "question": "Is the ontology described with another metadata property with no explicit corresponding MIRO requirement?",
+              "score": 7.0,
+              "explanation": "The ontology is described with 7 or more additionnal properties.",
+              "properties": {
+                "dct:hasPart": "[\"https://data.agroportal.eu/ontologies/CEON-ACTOR\",\"https://data.agroportal.eu/ontologies/CEON-ACTORODP\",\"https://data.agroportal.eu/ontologies/CEON-CVN\",\"https://data.agroportal.eu/ontologies/CEON-ENERGY\",\"https://data.agroportal.eu/ontologies/CEON-MATERIAL\",\"https://data.agroportal.eu/ontologies/CEON-PLAN\",\"https://data.agroportal.eu/ontologies/CEON-PROCESS\",\"https://data.agroportal.eu/ontologies/CEON-PROCESSODP\",\"https://data.agroportal.eu/ontologies/CEON-PRODUCT\",\"https://data.agroportal.eu/ontologies/CEON-RESOURCEODP\",\"https://data.agroportal.eu/ontologies/CEON-VALUE\"]",
+                "omv:isOfType": "http://omv.ontoware.org/2005/05/ontology#DomainOntology",
+                "omv:keyClasses": "[]",
+                "dct:dateSubmitted": "2026-01-15T00:00:00.000+00:00",
+                "dct:abstract": "The Circular Economy Ontology Network (CEON) provides a shared vocabulary in the form of a network of ontologies to support efficient decentralized sharing of industry data in circular economies.",
+                "mod:classesWithMoreThan25Children": "1",
+                "dct:created": "2025-06-12T00:00:00.000+00:00",
+                "dct:bibliographicCitation": "[]",
+                "pav:curatedOn": "[]",
+                "foaf:depiction": "[\"https://liusemweb.github.io/CEON/images/overview_v1.0.0.png\"]",
+                "void:openSearchDescription": "https://data.agroportal.eu/search?ontologies=CEON&q=",
+                "schema:comment": "[]",
+                "void:propertyPartition": "https://data.agroportal.eu/ontologies/CEON/properties",
+                "dct:valid": "null",
+                "void:classPartition": "https://data.agroportal.eu/ontologies/CEON/classes",
+                "mod:classesWithOneChild": "11",
+                "dct:modified": "2025-06-30T00:00:00.000+00:00",
+                "void:dataDump": "https://data.agroportal.eu/ontologies/CEON/download",
+                "foaf:logo": "null",
+                "void:uriLookupEndpoint": "https://data.agroportal.eu/search?ontologies=CEON&require_exact_match=true&q=",
+                "door:hasDisparateModelling": "[]",
+                "mod:classesWithNoDefinition": "55",
+                "schema:associatedMedia": "[]",
+                "schema:workTranslation": "[]",
+                "voaf:usedBy": "[]",
+                "dct:language": "http://lexvo.org/id/iso639-1/en",
+                "mod:analytics": "https://data.agroportal.eu/ontologies/CEON/analytics",
+                "owl:incompatibleWith": "[]",
+                "void:rootResource": "https://data.agroportal.eu/ontologies/CEON/classes/roots",
+                "mod:browsingUI": "https://agroportal.eu/ontologies/CEON",
+                "voaf:hasDisjunctionsWith": "[]",
+                "schema:award": "[]",
+                "voaf:toDoList": "[]",
+                "mod:maxChildCount": "46"
+              },
+              "maxCredits": 7.0,
+              "points": [
+                {
+                  "explanation": "The ontology is described with 0 additionnal property.",
+                  "score": 0.0
+                },
+                {
+                  "explanation": "The ontology is described with 1 additionnal property.",
+                  "score": 1.0
+                },
+                {
+                  "explanation": "The ontology is described with 2 additionnal properties.",
+                  "score": 2.0
+                },
+                {
+                  "explanation": "The ontology is described with 3 additionnal properties.",
+                  "score": 3.0
+                },
+                {
+                  "explanation": "The ontology is described with 4 additionnal properties.",
+                  "score": 4.0
+                },
+                {
+                  "explanation": "The ontology is described with 5 additionnal properties.",
+                  "score": 5.0
+                },
+                {
+                  "explanation": "The ontology is described with 6 additionnal properties.",
+                  "score": 6.0
+                },
+                {
+                  "explanation": "The ontology is described with 7 or more additionnal properties.",
+                  "score": 7.0
+                }
+              ]
+            }
+          },
+          "score": 27.0,
+          "normalizedScore": 100,
+          "maxCredits": 27.0,
+          "portalMaxCredits": 27.0
+        },
+        "F3": {
+          "label": "Ontology metadata clearly and explicitly include the identifier of the ontologies they describe.",
+          "results": {
+            "F3Q1": {
+              "question": "Are the ontology metadata included and maintained in the ontology file?",
+              "score": 0.0,
+              "explanation": "This question ",
+              "maxCredits": 21.0,
+              "points": [
+                {
+                  "explanation": "",
+                  "score": 21.0
+                }
+              ]
+            },
+            "F3Q2": {
+              "question": "If not, are the ontology metadata described in an external file?",
+              "score": 11.0,
+              "explanation": "The ontology repository provides ontology metadata in an external file.",
+              "maxCredits": 11.0,
+              "points": [
+                {
+                  "explanation": "The ontology repository provides ontology metadata in an external file.",
+                  "score": 11.0
+                }
+              ]
+            },
+            "F3Q3": {
+              "question": "Does that external file explicitly link to the ontology and vice-versa?",
+              "score": 10.0,
+              "explanation": "Bidirectional links between the ontology and its metadata.",
+              "maxCredits": 10.0,
+              "points": [
+                {
+                  "explanation": "No explicit link between the ontology and its metadata and vice-versa.",
+                  "score": 0.0
+                },
+                {
+                  "explanation": "One explicit link between the ontology and its metadata (but no reciprocal).",
+                  "score": 5.0
+                },
+                {
+                  "explanation": "Bidirectional links between the ontology and its metadata.",
+                  "score": 10.0
+                }
+              ]
+            }
+          },
+          "score": 21.0,
+          "normalizedScore": 100,
+          "maxCredits": 21.0,
+          "portalMaxCredits": 21.0
+        },
+        "F4": {
+          "label": "Ontologies and ontology metadata are registered or indexed in a searchable resource typically an ontology repository.",
+          "results": {
+            "F4Q1": {
+              "question": "Is the ontology registered in multiple ontology 'libraries'?",
+              "score": 4.0,
+              "explanation": "The ontology is registered in  2 ontology libraries.",
+              "properties": {
+                "schema:includedInDataCatalog": "[https://agroportal.eu, https://lov.linkeddata.es]"
+              },
+              "maxCredits": 6.0,
+              "points": [
+                {
+                  "explanation": "The ontology is registered in 0 ontology library.",
+                  "score": 0.0
+                },
+                {
+                  "explanation": "The ontology is registered in 1 ontology library.",
+                  "score": 2.0
+                },
+                {
+                  "explanation": "The ontology is registered in  2 ontology libraries.",
+                  "score": 4.0
+                },
+                {
+                  "explanation": "The ontology is registered in 3 or more ontology libraries.",
+                  "score": 6.0
+                }
+              ]
+            },
+            "F4Q2": {
+              "question": "Is the ontology registered in multiple open ontology 'repositories'?",
+              "score": 4.0,
+              "explanation": "The ontology is registered in 2 ontology repositories.",
+              "properties": {
+                "schema:includedInDataCatalog": "[https://agroportal.eu, https://lov.linkeddata.es]"
+              },
+              "maxCredits": 10.0,
+              "points": [
+                {
+                  "explanation": "The ontology is registered in 0 ontology repository.",
+                  "score": 0.0
+                },
+                {
+                  "explanation": "The ontology is registered in 1 ontology repository.",
+                  "score": 2.0
+                },
+                {
+                  "explanation": "The ontology is registered in 2 ontology repositories.",
+                  "score": 4.0
+                },
+                {
+                  "explanation": "The ontology is registered in 3 ontology repositories.",
+                  "score": 6.0
+                },
+                {
+                  "explanation": "The ontology is registered in 4 ontology repositories.",
+                  "score": 8.0
+                },
+                {
+                  "explanation": "The ontology is registered in 5 or more ontology repositories.",
+                  "score": 10.0
+                }
+              ]
+            },
+            "F4Q3": {
+              "question": "Are the ontology libraries or repositories properly indexed by Web search engines?",
+              "score": 0.0,
+              "explanation": "This question cannot be evaluated in the repository at this time.",
+              "maxCredits": 8.0,
+              "points": [
+                {
+                  "explanation": "",
+                  "score": 8.0
+                }
+              ]
+            }
+          },
+          "score": 8.0,
+          "normalizedScore": 33,
+          "maxCredits": 24.0,
+          "portalMaxCredits": 16.0
+        },
+        "score": 81.0,
+        "normalizedScore": 71,
+        "maxCredits": 113.0,
+        "portalMaxCredits": 105.0
+      },
+      "Accessible": {
+        "A1": {
+          "label": "Ontologies and ontology metadata are retrievable by their identifier using a standardized communication protocol.",
+          "results": {
+            "A1Q1": {
+              "question": "Does the ontology URI and other identifiers, if exist, resolve to the ontology?",
+              "score": 0.0,
+              "explanation": "The ontology provides 0 resolvable identifier.",
+              "properties": {
+                "owl:ontologyIRI": "http://w3id.org/CEON/ontology/full/",
+                "dct:identifier": "[]"
+              },
+              "maxCredits": 6.0,
+              "points": [
+                {
+                  "explanation": "The ontology provides 0 resolvable identifier.",
+                  "score": 0.0
+                },
+                {
+                  "explanation": "The ontology provides 1 resolvable identifier.",
+                  "score": 3.0
+                },
+                {
+                  "explanation": "The ontology provides 2 resolvable identifiers.",
+                  "score": 6.0
+                }
+              ]
+            },
+            "A1Q2": {
+              "question": "Does the ontology URI (if metadata is included in the ontology file) or the external metadata URI resolve to the metadata record?",
+              "score": 7.0,
+              "explanation": "The repository provides an external metadata URI which resolves to the metadata record.",
+              "maxCredits": 7.0,
+              "points": [
+                {
+                  "explanation": "The repository provides an external metadata URI which resolves to the metadata record.",
+                  "score": 7.0
+                }
+              ]
+            },
+            "A1Q3": {
+              "question": "Do the ontology URI and the external metadata URI (if the metadata are not included in the ontology file), support content negotiation?",
+              "score": 15.0,
+              "explanation": "Ontology and its metadata support 5 negotiation formats. (Ontology is not content-negotiable, Ontology metadata accept the following formats: [application/json, application/xml, text/html, text/plain, application/rdf+xml])",
+              "properties": {
+                "owl:ontologyIRI": "http://w3id.org/CEON/ontology/full/"
+              },
+              "maxCredits": 24.0,
+              "points": [
+                {
+                  "explanation": "Ontology and its metadata do not support content negotiation.",
+                  "score": 0.0
+                },
+                {
+                  "explanation": "Ontology or its metadata support 1 negotiation format.",
+                  "score": 3.0
+                },
+                {
+                  "explanation": "Ontology or its metadata support 2 negotiation formats.",
+                  "score": 6.0
+                },
+                {
+                  "explanation": "Ontology or its metadata support 3 negotiation formats.",
+                  "score": 9.0
+                },
+                {
+                  "explanation": "Ontology or its metadata support 4 negotiation formats.",
+                  "score": 12.0
+                },
+                {
+                  "explanation": "Ontology and its metadata support 5 negotiation formats.",
+                  "score": 15.0
+                },
+                {
+                  "explanation": "Ontology and its metadata support 6 negotiation formats.",
+                  "score": 18.0
+                },
+                {
+                  "explanation": "Ontology and its metadata support 7 negotiation formats.",
+                  "score": 21.0
+                },
+                {
+                  "explanation": "Ontology and its metadata support 8 or more negotiation formats.",
+                  "score": 24.0
+                }
+              ]
+            },
+            "A1Q4": {
+              "question": "Are the ontology and its metadata accessible through another standard protocol such as SPARQL?",
+              "score": 6.0,
+              "explanation": "The ontology declares being accessible through a SPARQL endpoint.",
+              "properties": {
+                "sd:endpoint": "[\"https://sparql.agroportal.eu\"]"
+              },
+              "maxCredits": 6.0,
+              "points": [
+                {
+                  "explanation": "The ontology is not accessible through a SPARQL endpoint.",
+                  "score": 0.0
+                },
+                {
+                  "explanation": "The ontology declares being accessible through a SPARQL endpoint.",
+                  "score": 6.0
+                }
+              ]
+            }
+          },
+          "score": 28.0,
+          "normalizedScore": 65,
+          "maxCredits": 43.0,
+          "portalMaxCredits": 43.0
+        },
+        "A1.1": {
+          "label": "The protocol to retrieve ontologies and ontology metadata is open, free and universally implementable.",
+          "results": {
+            "A1.1Q1": {
+              "question": "Is the ontology relying on HTTP/URIs for its identification and access mechanisms?",
+              "score": 20.0,
+              "explanation": "The repository uses HTTP/URIs for identification and access mechanisms.",
+              "maxCredits": 20.0,
+              "points": [
+                {
+                  "explanation": "The repository uses HTTP/URIs for identification and access mechanisms.",
+                  "score": 20.0
+                }
+              ]
+            },
+            "A1.1Q2": {
+              "question": "Is the ontology access protocol open, free, and universally implementable?",
+              "score": 4.0,
+              "explanation": "The repository access protocols (HTTP/URIs) are open, free and universally implementable.",
+              "maxCredits": 4.0,
+              "points": [
+                {
+                  "explanation": "The repository access protocols (HTTP/URIs) are open, free and universally implementable.",
+                  "score": 4.0
+                }
+              ]
+            },
+            "A1.1Q3": {
+              "question": "If the ontology and metadata are accessible through another protocol, is that protocol open, free, and universally implementable?",
+              "score": 4.0,
+              "explanation": "The repository uses another protocol (SPARQL) that is open, free and universally implementable.",
+              "maxCredits": 4.0,
+              "points": [
+                {
+                  "explanation": "The repository uses another protocol (SPARQL) that is open, free and universally implementable.",
+                  "score": 4.0
+                }
+              ]
+            }
+          },
+          "score": 28.0,
+          "normalizedScore": 100,
+          "maxCredits": 28.0,
+          "portalMaxCredits": 28.0
+        },
+        "A1.2": {
+          "label": "The protocol to retrieve ontologies and ontology metadata supports authentification and authorization when an ontology has access restriction.",
+          "results": {
+            "A1.2Q1": {
+              "question": "Is the ontology accessible through a protocol that supports authentication and authorization?",
+              "score": 11.0,
+              "explanation": "The repository supports authentification and authorization when an ontology has access restriction.",
+              "maxCredits": 11.0,
+              "points": [
+                {
+                  "explanation": "The repository supports authentification and authorization when an ontology has access restriction.",
+                  "score": 11.0
+                }
+              ]
+            },
+            "A1.2Q2": {
+              "question": "Are the ontology metadata accessible through a protocol that supports authentification and authorization?",
+              "score": 11.0,
+              "explanation": "The repository supports authentification and authorization when an ontology has access restriction.",
+              "maxCredits": 11.0,
+              "points": [
+                {
+                  "explanation": "The repository supports authentification and authorization when an ontology has access restriction.",
+                  "score": 11.0
+                }
+              ]
+            }
+          },
+          "score": 22.0,
+          "normalizedScore": 100,
+          "maxCredits": 22.0,
+          "portalMaxCredits": 22.0
+        },
+        "A2": {
+          "label": "Ontology metadata should be accessible even when the ontology is no longer available.",
+          "results": {
+            "A2Q1": {
+              "question": "Is the ontology accessible in a repository that supports versioning?",
+              "score": 7.0,
+              "explanation": "The repository supports versioning.",
+              "maxCredits": 7.0,
+              "points": [
+                {
+                  "explanation": "The repository supports versioning.",
+                  "score": 7.0
+                }
+              ]
+            },
+            "A2Q2": {
+              "question": "Are the ontology metadata of each version available?",
+              "score": 5.0,
+              "explanation": "The repository provides metadata for each version of the ontology.",
+              "maxCredits": 5.0,
+              "points": [
+                {
+                  "explanation": "The repository provides metadata for each version of the ontology.",
+                  "score": 5.0
+                }
+              ]
+            },
+            "A2Q3": {
+              "question": "Are the ontology metadata accessible even if no more versions of the ontology are available?",
+              "score": 4.0,
+              "explanation": "The repository provides metadata even if no more versions of the ontology are available.",
+              "maxCredits": 4.0,
+              "points": [
+                {
+                  "explanation": "The repository provides metadata even if no more versions of the ontology are available.",
+                  "score": 4.0
+                }
+              ]
+            },
+            "A2Q4": {
+              "question": "Is the status of the ontology clearly informed?",
+              "score": 4.0,
+              "explanation": "Ontology status fully specified.",
+              "properties": {
+                "owl:deprecated": "false",
+                "omv:status": "production"
+              },
+              "maxCredits": 4.0,
+              "points": [
+                {
+                  "explanation": "Ontology status absent.",
+                  "score": 0.0
+                },
+                {
+                  "explanation": "Ontology status partially specified.",
+                  "score": 2.0
+                },
+                {
+                  "explanation": "Ontology status fully specified.",
+                  "score": 4.0
+                }
+              ]
+            }
+          },
+          "score": 20.0,
+          "normalizedScore": 100,
+          "maxCredits": 20.0,
+          "portalMaxCredits": 20.0
+        },
+        "score": 98.0,
+        "normalizedScore": 86,
+        "maxCredits": 113.0,
+        "portalMaxCredits": 113.0
+      },
+      "Interoperable": {
+        "I1": {
+          "label": "Ontologies and ontology metadata use a formal, accessible, shared and broadly applicable language for knowledge representation.",
+          "results": {
+            "I1Q1": {
+              "question": "What is the representation language used for ontology and ontology metadata?",
+              "score": 18.0,
+              "explanation": "Ontology and ontology metadata are represented in OWL.",
+              "properties": {
+                "omv:hasOntologyLanguage": "OWL"
+              },
+              "maxCredits": 18.0,
+              "points": [
+                {
+                  "explanation": "Ontology knowledge representation language absent.",
+                  "score": 0.0
+                },
+                {
+                  "explanation": "Ontology and ontology metadata are represented in PDF.",
+                  "score": 5.0
+                },
+                {
+                  "explanation": "Ontology and ontology metadata are represented in TXT.",
+                  "score": 7.0
+                },
+                {
+                  "explanation": "Ontology and ontology metadata are represented in CSV.",
+                  "score": 9.0
+                },
+                {
+                  "explanation": "Ontology and ontology metadata are represented in XML.",
+                  "score": 10.0
+                },
+                {
+                  "explanation": "Ontology and ontology metadata are represented in OBO.",
+                  "score": 11.0
+                },
+                {
+                  "explanation": "Ontology and ontology metadata are represented in RDFS.",
+                  "score": 12.0
+                },
+                {
+                  "explanation": "Ontology and ontology metadata are represented in SKOS.",
+                  "score": 15.0
+                },
+                {
+                  "explanation": "Ontology and ontology metadata are represented in OWL.",
+                  "score": 18.0
+                }
+              ]
+            },
+            "I1Q2": {
+              "question": "Is the representation language used a W3C Recommendation?",
+              "score": 10.0,
+              "explanation": "Ontology and ontology metadata are represented using a W3C Recommendatione.",
+              "properties": {
+                "omv:hasOntologyLanguage": "OWL"
+              },
+              "maxCredits": 10.0,
+              "points": [
+                {
+                  "explanation": "Ontology and ontology metadata are not represented using a W3C Recommendation.",
+                  "score": 0.0
+                },
+                {
+                  "explanation": "Ontology and ontology metadata are represented using a W3C Recommendatione.",
+                  "score": 10.0
+                }
+              ]
+            },
+            "I1Q3": {
+              "question": "Is the syntax of the ontology informed?",
+              "score": 5.0,
+              "explanation": "Ontology syntax is present.",
+              "properties": {
+                "omv:hasOntologySyntax": "http://www.w3.org/ns/formats/Turtle"
+              },
+              "maxCredits": 5.0,
+              "points": [
+                {
+                  "explanation": "Ontology syntax is absent.",
+                  "score": 0.0
+                },
+                {
+                  "explanation": "Ontology syntax is present.",
+                  "score": 5.0
+                }
+              ]
+            },
+            "I1Q4": {
+              "question": "Is the formality level of the ontology informed?",
+              "score": 5.0,
+              "explanation": "Ontology formality level present. (http://w3id.org/nkos/nkostype#ontology)",
+              "properties": {
+                "omv:hasFormalityLevel": "http://w3id.org/nkos/nkostype#ontology"
+              },
+              "maxCredits": 5.0,
+              "points": [
+                {
+                  "explanation": "Ontology formality level absent.",
+                  "score": 0.0
+                },
+                {
+                  "explanation": "Ontology formality level present.",
+                  "score": 5.0
+                }
+              ]
+            },
+            "I1Q5": {
+              "question": "Is the availability of other syntaxes/formats informed?",
+              "score": 0.0,
+              "explanation": "No information is provided about the availability of the ontology in other formats.",
+              "properties": {
+                "dct:hasFormat": "[]",
+                "dct:isFormatOf": "null"
+              },
+              "maxCredits": 4.0,
+              "points": [
+                {
+                  "explanation": "No information is provided about the availability of the ontology in other formats.",
+                  "score": 0.0
+                },
+                {
+                  "explanation": "The availability of other ontology formats is informed.",
+                  "score": 4.0
+                }
+              ]
+            }
+          },
+          "score": 38.0,
+          "normalizedScore": 86,
+          "maxCredits": 44.0,
+          "portalMaxCredits": 44.0
+        },
+        "I2": {
+          "label": "Ontologies and ontology metadata use vocabularies that follow FAIR principles.",
+          "results": {
+            "I2Q1": {
+              "question": "Does the ontology import other FAIR vocabularies?",
+              "score": 5.0,
+              "explanation": "The ontology imports other vocabularies (independently of their level of FAIRness).",
+              "properties": {
+                "owl:imports": "[http://w3id.org/CEON/ontology/quantity/, http://w3id.org/CEON/ontology/qudt/, http://w3id.org/CEON/ontology/qudtunit/, http://w3id.org/CEON/ontology/statement/, http://w3id.org/CEON/ontology/actor/, http://w3id.org/CEON/ontology/location/, http://w3id.org/CEON/ontology/actorODP/, http://w3id.org/CEON/ontology/resourceODP/, http://w3id.org/CEON/ontology/cvn/, http://w3id.org/CEON/ontology/value/, http://w3id.org/CEON/ontology/energy/, http://w3id.org/CEON/ontology/material/, http://w3id.org/CEON/ontology/processODP/, http://w3id.org/CEON/ontology/process/, http://w3id.org/CEON/ontology/product/]"
+              },
+              "maxCredits": 5.0,
+              "points": [
+                {
+                  "explanation": "The ontology does not import other vocabularies.",
+                  "score": 0.0
+                },
+                {
+                  "explanation": "The ontology imports other vocabularies (independently of their level of FAIRness).",
+                  "score": 5.0
+                }
+              ]
+            },
+            "I2Q2": {
+              "question": "Does the ontology reuse terms from other FAIR vocabularies (URIs)?",
+              "score": 0.0,
+              "explanation": "The ontology does not declare reusing other vocabularies.",
+              "properties": {
+                "dct:relation": "[]"
+              },
+              "maxCredits": 5.0,
+              "points": [
+                {
+                  "explanation": "The ontology does not declare reusing other vocabularies.",
+                  "score": 0.0
+                },
+                {
+                  "explanation": "The ontology declares reusing terms from other vocabularies (independently of their level of FAIRness).",
+                  "score": 5.0
+                }
+              ]
+            },
+            "I2Q3": {
+              "question": "If yes, does it include the minimum information for those terms?",
+              "score": 0.0,
+              "explanation": "This question cannot be evaluated in the repository at this time.",
+              "maxCredits": 3.0,
+              "points": [
+                {
+                  "explanation": "",
+                  "score": 3.0
+                }
+              ]
+            },
+            "I2Q4": {
+              "question": "Is the ontology aligned to other FAIR vocabularies?",
+              "score": 0.0,
+              "explanation": "The ontology does not declare being aligned to other vocabularies.",
+              "properties": {
+                "voaf:hasEquivalencesWith": "[]"
+              },
+              "maxCredits": 5.0,
+              "points": [
+                {
+                  "explanation": "The ontology does not declare being aligned to other vocabularies.",
+                  "score": 0.0
+                },
+                {
+                  "explanation": "The ontology declares being aligned to other vocabularies (independently of their level of FAIRness).",
+                  "score": 5.0
+                }
+              ]
+            },
+            "I2Q5": {
+              "question": "If yes, are those alignments well represented and to unambiguous entities? If yes, are those alignements curated?",
+              "score": 0.0,
+              "explanation": "This question cannot be evaluated in the repository at this time.",
+              "maxCredits": 7.0,
+              "points": [
+                {
+                  "explanation": "",
+                  "score": 7.0
+                }
+              ]
+            },
+            "I2Q6": {
+              "question": "Does the ontology provide metadata information about relation to or influence of other FAIR vocabularies?",
+              "score": 0.0,
+              "explanation": "The ontology does not declare influential relations to other vocabularies.",
+              "properties": {
+                "schema:translationOfWork": "[]",
+                "voaf:generalizes": "[]",
+                "voaf:specializes": "[]",
+                "voaf:similar": "[]",
+                "dct:isPartOf": "null"
+              },
+              "maxCredits": 2.0,
+              "points": [
+                {
+                  "explanation": "The ontology does not declare influential relations to other vocabularies.",
+                  "score": 0.0
+                },
+                {
+                  "explanation": "The ontology declares influential relations to other vocabularies (independently of their level of FAIRness).",
+                  "score": 2.0
+                }
+              ]
+            },
+            "I2Q7": {
+              "question": "Does the ontology reuse standard and FAIR metadata vocabularies to describe its metadata?",
+              "score": 3.44,
+              "explanation": "The ontology declares reusing standards metadata vocabularies (more or less 'FAIR') to describe its metadata.",
+              "properties": {
+                "voaf:metadataVoc": "[http://www.w3.org/2002/07/owl#, http://www.w3.org/2000/01/rdf-schema#, http://purl.org/dc/terms/, http://purl.org/vocab/vann/]"
+              },
+              "maxCredits": 5.0,
+              "points": [
+                {
+                  "explanation": "The ontology does not declare reusing standards metadata vocabularies to describe its metadata.",
+                  "score": 0.0
+                },
+                {
+                  "explanation": "The ontology declares reusing standards metadata vocabularies (more or less 'FAIR') to describe its metadata.",
+                  "score": 5.0
+                }
+              ]
+            }
+          },
+          "score": 8.44,
+          "normalizedScore": 26,
+          "maxCredits": 32.0,
+          "portalMaxCredits": 22.0
+        },
+        "I3": {
+          "label": "Ontologies or ontology metadata include qualified references to other (meta)data. ",
+          "results": {
+            "I3Q1": {
+              "question": "Does an ontology provide qualified cross-references to external resources/databases?",
+              "score": 0.0,
+              "explanation": "This question cannot be evaluated in the repository at this time.",
+              "maxCredits": 20.0,
+              "points": [
+                {
+                  "explanation": "",
+                  "score": 20.0
+                }
+              ]
+            },
+            "I3Q2": {
+              "question": "If yes, are those cross-references well represented and to unambiguous entities?",
+              "score": 0.0,
+              "explanation": "This question cannot be evaluated in the repository at this time.",
+              "maxCredits": 6.0,
+              "points": [
+                {
+                  "explanation": "",
+                  "score": 6.0
+                }
+              ]
+            },
+            "I3Q3": {
+              "question": "Does the ontology use valid URIs to encode some metadata values?",
+              "score": 7.0,
+              "explanation": "The ontology provides at least 7 metadata values encoded as URIs.",
+              "properties": {
+                "dct:hasPart": "[\"https://data.agroportal.eu/ontologies/CEON-ACTOR\",\"https://data.agroportal.eu/ontologies/CEON-ACTORODP\",\"https://data.agroportal.eu/ontologies/CEON-CVN\",\"https://data.agroportal.eu/ontologies/CEON-ENERGY\",\"https://data.agroportal.eu/ontologies/CEON-MATERIAL\",\"https://data.agroportal.eu/ontologies/CEON-PLAN\",\"https://data.agroportal.eu/ontologies/CEON-PROCESS\",\"https://data.agroportal.eu/ontologies/CEON-PROCESSODP\",\"https://data.agroportal.eu/ontologies/CEON-PRODUCT\",\"https://data.agroportal.eu/ontologies/CEON-RESOURCEODP\",\"https://data.agroportal.eu/ontologies/CEON-VALUE\"]",
+                "owl:imports": "[http://w3id.org/CEON/ontology/quantity/, http://w3id.org/CEON/ontology/qudt/, http://w3id.org/CEON/ontology/qudtunit/, http://w3id.org/CEON/ontology/statement/, http://w3id.org/CEON/ontology/actor/, http://w3id.org/CEON/ontology/location/, http://w3id.org/CEON/ontology/actorODP/, http://w3id.org/CEON/ontology/resourceODP/, http://w3id.org/CEON/ontology/cvn/, http://w3id.org/CEON/ontology/value/, http://w3id.org/CEON/ontology/energy/, http://w3id.org/CEON/ontology/material/, http://w3id.org/CEON/ontology/processODP/, http://w3id.org/CEON/ontology/process/, http://w3id.org/CEON/ontology/product/]",
+                "mod:obsoleteProperty": "http://www.w3.org/2002/07/owl#deprecated",
+                "mod:synonymProperty": "http://www.w3.org/2004/02/skos/core#altLabel",
+                "omv:hasOntologySyntax": "http://www.w3.org/ns/formats/Turtle",
+                "dct:isPartOf": "null",
+                "door:comesFromTheSameDomain": "[]",
+                "mod:prefLabelProperty": "http://www.w3.org/2004/02/skos/core#prefLabel",
+                "dct:relation": "[]",
+                "dct:hasVersion": "https://data.agroportal.eu/ontologies/CEON/submissions",
+                "voaf:specializes": "[]",
+                "schema:translationOfWork": "[]",
+                "voaf:generalizes": "[]",
+                "door:hasDisparateModelling": "[]",
+                "mod:hierarchyProperty": "http://www.w3.org/2002/07/owl#subClassOf",
+                "owl:priorVersion": "null",
+                "dct:subject": "[\"http://aims.fao.org/aos/agrovoc/c_c9484b9b\"]",
+                "dct:isFormatOf": "null",
+                "schema:workTranslation": "[]",
+                "voaf:usedBy": "[]",
+                "omv:hasFormalityLevel": "http://w3id.org/nkos/nkostype#ontology",
+                "dct:license": "https://github.com/LiUSemWeb/CEON/blob/master/LICENSE",
+                "owl:backwardCompatibleWith": "[]",
+                "mod:definitionProperty": "http://www.w3.org/2004/02/skos/core#definition",
+                "voaf:hasEquivalencesWith": "[]",
+                "owl:incompatibleWith": "[]",
+                "mod:authorProperty": "http://purl.org/dc/elements/1.1/creator",
+                "dct:hasFormat": "[]",
+                "voaf:hasDisjunctionsWith": "[]",
+                "voaf:similar": "[]"
+              },
+              "maxCredits": 7.0,
+              "points": [
+                {
+                  "explanation": "The ontology does not use URIs to encode metadata values.",
+                  "score": 0.0
+                },
+                {
+                  "explanation": "The ontology provides at least 1 metadata value encoded as URI.",
+                  "score": 1.0
+                },
+                {
+                  "explanation": "The ontology provides at least 2 metadata values encoded as URIs.",
+                  "score": 2.0
+                },
+                {
+                  "explanation": "The ontology provides at least 3 metadata values encoded as URIs.",
+                  "score": 3.0
+                },
+                {
+                  "explanation": "The ontology provides at least 4 metadata values encoded as URIs.",
+                  "score": 4.0
+                },
+                {
+                  "explanation": "The ontology provides at least 5 metadata values encoded as URIs.",
+                  "score": 5.0
+                },
+                {
+                  "explanation": "The ontology provides at least 6 metadata values encoded as URIs.",
+                  "score": 6.0
+                },
+                {
+                  "explanation": "The ontology provides at least 7 metadata values encoded as URIs.",
+                  "score": 7.0
+                }
+              ]
+            }
+          },
+          "score": 7.0,
+          "normalizedScore": 21,
+          "maxCredits": 33.0,
+          "portalMaxCredits": 7.0
+        },
+        "score": 53.44,
+        "normalizedScore": 49,
+        "maxCredits": 109.0,
+        "portalMaxCredits": 73.0
+      },
+      "Reusable": {
+        "R1": {
+          "label": "Ontologies and ontology metadata are richly described with a plurality of accurate and relevant attributes.",
+          "results": {
+            "R1Q1": {
+              "question": "Does the ontology provide information about how classes or concepts are defined?",
+              "score": 5.0,
+              "explanation": "The ontology provides 5 properties to inform how classes or concepts are defined.",
+              "properties": {
+                "mod:definitionProperty": "http://www.w3.org/2004/02/skos/core#definition",
+                "mod:prefLabelProperty": "http://www.w3.org/2004/02/skos/core#prefLabel",
+                "mod:authorProperty": "http://purl.org/dc/elements/1.1/creator",
+                "mod:obsoleteProperty": "http://www.w3.org/2002/07/owl#deprecated",
+                "mod:synonymProperty": "http://www.w3.org/2004/02/skos/core#altLabel"
+              },
+              "maxCredits": 5.0,
+              "points": [
+                {
+                  "explanation": "The ontology provides 0 property to inform how classes or concepts are defined.",
+                  "score": 0.0
+                },
+                {
+                  "explanation": "The ontology provides 1 property to inform how classes or concepts are defined.",
+                  "score": 1.0
+                },
+                {
+                  "explanation": "The ontology provides 2 properties to inform how classes or concepts are defined.",
+                  "score": 2.0
+                },
+                {
+                  "explanation": "The ontology provides 3 properties to inform how classes or concepts are defined.",
+                  "score": 3.0
+                },
+                {
+                  "explanation": "The ontology provides 4 properties to inform how classes or concepts are defined.",
+                  "score": 4.0
+                },
+                {
+                  "explanation": "The ontology provides 5 properties to inform how classes or concepts are defined.",
+                  "score": 5.0
+                }
+              ]
+            },
+            "R1Q2": {
+              "question": "Does the ontology provide information about its hierarchy?",
+              "score": 2.0,
+              "explanation": "The ontology provides 2 properties to inform about its hierarchy.",
+              "properties": {
+                "mod:obsoleteParent": "null",
+                "mod:hierarchyProperty": "http://www.w3.org/2002/07/owl#subClassOf",
+                "mod:maxDepth": "0"
+              },
+              "maxCredits": 3.0,
+              "points": [
+                {
+                  "explanation": "The ontology provides 0 property to inform about its hierarchy.",
+                  "score": 0.0
+                },
+                {
+                  "explanation": "The ontology provides 1 property to inform about its hierarchy.",
+                  "score": 1.0
+                },
+                {
+                  "explanation": "The ontology provides 2 properties to inform about its hierarchy.",
+                  "score": 2.0
+                },
+                {
+                  "explanation": "The ontology provides 3 properties to inform about its hierarchy.",
+                  "score": 3.0
+                }
+              ]
+            },
+            "R1Q3": {
+              "question": "How much of the ontology objects are described with labels?",
+              "score": 0.0,
+              "explanation": "This question cannot be evaluated in the repository at this time.",
+              "maxCredits": 7.0,
+              "points": [
+                {
+                  "explanation": "",
+                  "score": 7.0
+                }
+              ]
+            },
+            "R1Q4": {
+              "question": "How much of the ontology objects are defined using a text description?",
+              "score": 0.0,
+              "explanation": "This question cannot be evaluated in the repository at this time.",
+              "maxCredits": 6.0,
+              "points": [
+                {
+                  "explanation": "",
+                  "score": 6.0
+                }
+              ]
+            },
+            "R1Q5": {
+              "question": "How much ontology objects are defined using a property restriction or an equivalent class?",
+              "score": 0.0,
+              "explanation": "This question cannot be evaluated in the repository at this time.",
+              "maxCredits": 6.0,
+              "points": [
+                {
+                  "explanation": "",
+                  "score": 6.0
+                }
+              ]
+            },
+            "R1Q6": {
+              "question": "How much of the ontology objects provide provenance information with annotation properties? ",
+              "score": 0.0,
+              "explanation": "This question cannot be evaluated in the repository at this time.",
+              "maxCredits": 5.0,
+              "points": [
+                {
+                  "explanation": "",
+                  "score": 5.0
+                }
+              ]
+            }
+          },
+          "score": 7.0,
+          "normalizedScore": 21,
+          "maxCredits": 32.0,
+          "portalMaxCredits": 5.0
+        },
+        "R1.1": {
+          "label": "Ontologies and ontology metadata are released with a clear and accessible usage license.",
+          "results": {
+            "R1.1Q1": {
+              "question": "Is the ontology license clearly specified, with an URI that is resolvable and supports content negotiation?",
+              "score": 15.0,
+              "explanation": "Ontology license is clearly specified with a valid and resolvable URI that supports content negotiation.",
+              "properties": {
+                "dct:license": "https://github.com/LiUSemWeb/CEON/blob/master/LICENSE"
+              },
+              "maxCredits": 15.0,
+              "points": [
+                {
+                  "explanation": "Ontology license absent.",
+                  "score": 0.0
+                },
+                {
+                  "explanation": "Ontology license present but not a valid URI.",
+                  "score": 4.0
+                },
+                {
+                  "explanation": "Ontology license present and valid but not resolvable.",
+                  "score": 8.0
+                },
+                {
+                  "explanation": "Ontology license present, valid, resolvable but with no content negotiation.",
+                  "score": 12.0
+                },
+                {
+                  "explanation": "Ontology license is clearly specified with a valid and resolvable URI that supports content negotiation.",
+                  "score": 15.0
+                }
+              ]
+            },
+            "R1.1Q2": {
+              "question": "Are the ontology access rights specified and permissions documented?",
+              "score": 4.0,
+              "explanation": "Ontology access rights are clearly specified.",
+              "properties": {
+                "dct:accessRights": "public",
+                "cc:morePermissions": "null"
+              },
+              "maxCredits": 7.0,
+              "points": [
+                {
+                  "explanation": "Ontology access rights and permissions absent.",
+                  "score": 0.0
+                },
+                {
+                  "explanation": "Ontology access rights are clearly specified.",
+                  "score": 4.0
+                },
+                {
+                  "explanation": "Ontology access rights are clearly specified and permissions are documented.",
+                  "score": 7.0
+                }
+              ]
+            },
+            "R1.1Q3": {
+              "question": "Are the ontology usage guidelines and copyright holder documented?",
+              "score": 15.0,
+              "explanation": "Ontology usage guidelines and copyright holder are present.",
+              "properties": {
+                "cc:useGuidelines": "https://github.com/LiUSemWeb/CEON/blob/develop/LICENSE",
+                "dct:rightsHolder": "Huanyu Li"
+              },
+              "maxCredits": 15.0,
+              "points": [
+                {
+                  "explanation": "Ontology usage guidelines and copyright holder are absent.",
+                  "score": 0.0
+                },
+                {
+                  "explanation": "Ontology usage guidelines or copyright holder is absent.",
+                  "score": 7.0
+                },
+                {
+                  "explanation": "Ontology usage guidelines and copyright holder are present.",
+                  "score": 15.0
+                }
+              ]
+            }
+          },
+          "score": 34.0,
+          "normalizedScore": 91,
+          "maxCredits": 37.0,
+          "portalMaxCredits": 37.0
+        },
+        "R1.2": {
+          "label": "Ontologies and ontology metadata are associated with detailed provenance.",
+          "results": {
+            "R1.2Q1": {
+              "question": "Does the ontology provide information about the actors involved in its development?",
+              "score": 5.0,
+              "explanation": "The ontology provides 2 properties to inform about the actors involved in its development.",
+              "properties": {
+                "schema:translator": "[]",
+                "dct:creator": "[{\"creator\":\"https://data.agroportal.eu/users/huanyu-li\",\"agentType\":\"person\",\"acronym\":null,\"created\":\"2026-12-15T18:32:37.000+00:00\",\"identifiers\":[],\"@type\":\"http://xmlns.com/foaf/0.1/Agent\",\"@context\":{\"creator\":{\"@type\":\"@id\",\"@id\":\"http://data.bioontology.org/metadata/User\"},\"@vocab\":\"http://data.bioontology.org/metadata/\",\"agentType\":\"http://data.bioontology.org/metadata/agentType\",\"acronym\":\"http://www.w3.org/2004/02/skos/core#altLabel\",\"identifiers\":\"http://www.w3.org/ns/adms#identifier\",\"created\":\"http://purl.org/dc/terms/created\",\"@language\":\"en\",\"name\":\"http://xmlns.com/foaf/0.1/name\",\"email\":\"http://xmlns.com/foaf/0.1/mbox\",\"homepage\":\"http://xmlns.com/foaf/0.1/homepage\"},\"name\":\"Huanyu Li\",\"links\":{\"ui\":\"https://agroportal.eu/agents/d348d4d0-dae3-013f-3a03-005056a4d287\",\"@context\":{\"ui\":\"http://xmlns.com/foaf/0.1/Agent\"}},\"id\":\"https://data.agroportal.eu/Agents/d348d4d0-dae3-013f-3a03-005056a4d287\",\"@id\":\"https://data.agroportal.eu/Agents/d348d4d0-dae3-013f-3a03-005056a4d287\",\"email\":null,\"homepage\":null},{\"creator\":\"https://data.agroportal.eu/users/LOV_migration\",\"agentType\":\"person\",\"acronym\":null,\"created\":\"2026-01-07T10:34:12.000+01:00\",\"identifiers\":[{\"schemaAgency\":\"ORCID\",\"creator\":\"https://data.agroportal.eu/users/jonquet\",\"notation\":\"0000-0003-1881-3969\",\"id\":\"https://data.agroportal.eu/Identifiers/ORCID:0000-0003-1881-3969\"}],\"@type\":\"http://xmlns.com/foaf/0.1/Agent\",\"@context\":{\"creator\":{\"@type\":\"@id\",\"@id\":\"http://data.bioontology.org/metadata/User\"},\"@vocab\":\"http://data.bioontology.org/metadata/\",\"agentType\":\"http://data.bioontology.org/metadata/agentType\",\"acronym\":\"http://www.w3.org/2004/02/skos/core#altLabel\",\"identifiers\":\"http://www.w3.org/ns/adms#identifier\",\"created\":\"http://purl.org/dc/terms/created\",\"@language\":\"en\",\"name\":\"http://xmlns.com/foaf/0.1/name\",\"email\":\"http://xmlns.com/foaf/0.1/mbox\",\"homepage\":\"http://xmlns.com/foaf/0.1/homepage\"},\"name\":\"Huanyu Li\",\"links\":{\"ui\":\"https://agroportal.eu/agents/370327f0-cdda-013e-9781-5254006dce65\",\"@context\":{\"ui\":\"http://xmlns.com/foaf/0.1/Agent\"}},\"id\":\"https://data.agroportal.eu/Agents/370327f0-cdda-013e-9781-5254006dce65\",\"@id\":\"https://data.agroportal.eu/Agents/370327f0-cdda-013e-9781-5254006dce65\",\"email\":\"huanyu.li@liu.se\",\"homepage\":null}]",
+                "dct:contributor": "[{\"creator\":\"https://data.agroportal.eu/users/huanyu-li\",\"agentType\":\"person\",\"acronym\":null,\"created\":\"2026-12-15T18:27:06.000+00:00\",\"identifiers\":[],\"@type\":\"http://xmlns.com/foaf/0.1/Agent\",\"@context\":{\"creator\":{\"@type\":\"@id\",\"@id\":\"http://data.bioontology.org/metadata/User\"},\"@vocab\":\"http://data.bioontology.org/metadata/\",\"agentType\":\"http://data.bioontology.org/metadata/agentType\",\"acronym\":\"http://www.w3.org/2004/02/skos/core#altLabel\",\"identifiers\":\"http://www.w3.org/ns/adms#identifier\",\"created\":\"http://purl.org/dc/terms/created\",\"@language\":\"en\",\"name\":\"http://xmlns.com/foaf/0.1/name\",\"email\":\"http://xmlns.com/foaf/0.1/mbox\",\"homepage\":\"http://xmlns.com/foaf/0.1/homepage\"},\"name\":\"Eva Blomqvist\",\"links\":{\"ui\":\"https://agroportal.eu/agents/0e072c60-dae3-013f-39ff-005056a4d287\",\"@context\":{\"ui\":\"http://xmlns.com/foaf/0.1/Agent\"}},\"id\":\"https://data.agroportal.eu/Agents/0e072c60-dae3-013f-39ff-005056a4d287\",\"@id\":\"https://data.agroportal.eu/Agents/0e072c60-dae3-013f-39ff-005056a4d287\",\"email\":null,\"homepage\":null},{\"creator\":\"https://data.agroportal.eu/users/huanyu-li\",\"agentType\":\"person\",\"acronym\":null,\"created\":\"2026-12-15T18:32:37.000+00:00\",\"identifiers\":[],\"@type\":\"http://xmlns.com/foaf/0.1/Agent\",\"@context\":{\"creator\":{\"@type\":\"@id\",\"@id\":\"http://data.bioontology.org/metadata/User\"},\"@vocab\":\"http://data.bioontology.org/metadata/\",\"agentType\":\"http://data.bioontology.org/metadata/agentType\",\"acronym\":\"http://www.w3.org/2004/02/skos/core#altLabel\",\"identifiers\":\"http://www.w3.org/ns/adms#identifier\",\"created\":\"http://purl.org/dc/terms/created\",\"@language\":\"en\",\"name\":\"http://xmlns.com/foaf/0.1/name\",\"email\":\"http://xmlns.com/foaf/0.1/mbox\",\"homepage\":\"http://xmlns.com/foaf/0.1/homepage\"},\"name\":\"Mikael Lindecrantz\",\"links\":{\"ui\":\"https://agroportal.eu/agents/d39def70-dae3-013f-3a03-005056a4d287\",\"@context\":{\"ui\":\"http://xmlns.com/foaf/0.1/Agent\"}},\"id\":\"https://data.agroportal.eu/Agents/d39def70-dae3-013f-3a03-005056a4d287\",\"@id\":\"https://data.agroportal.eu/Agents/d39def70-dae3-013f-3a03-005056a4d287\",\"email\":null,\"homepage\":null},{\"creator\":\"https://data.agroportal.eu/users/LOV_migration\",\"agentType\":\"person\",\"acronym\":null,\"created\":\"2026-01-07T10:34:12.000+01:00\",\"identifiers\":[{\"schemaAgency\":\"ORCID\",\"creator\":\"https://data.agroportal.eu/users/jonquet\",\"notation\":\"0000-0003-0036-6662\",\"id\":\"https://data.agroportal.eu/Identifiers/ORCID:0000-0003-0036-6662\"}],\"@type\":\"http://xmlns.com/foaf/0.1/Agent\",\"@context\":{\"creator\":{\"@type\":\"@id\",\"@id\":\"http://data.bioontology.org/metadata/User\"},\"@vocab\":\"http://data.bioontology.org/metadata/\",\"agentType\":\"http://data.bioontology.org/metadata/agentType\",\"acronym\":\"http://www.w3.org/2004/02/skos/core#altLabel\",\"identifiers\":\"http://www.w3.org/ns/adms#identifier\",\"created\":\"http://purl.org/dc/terms/created\",\"@language\":\"en\",\"name\":\"http://xmlns.com/foaf/0.1/name\",\"email\":\"http://xmlns.com/foaf/0.1/mbox\",\"homepage\":\"http://xmlns.com/foaf/0.1/homepage\"},\"name\":\"Eva Blomqvist\",\"links\":{\"ui\":\"https://agroportal.eu/agents/37682b60-cdda-013e-9781-5254006dce65\",\"@context\":{\"ui\":\"http://xmlns.com/foaf/0.1/Agent\"}},\"id\":\"https://data.agroportal.eu/Agents/37682b60-cdda-013e-9781-5254006dce65\",\"@id\":\"https://data.agroportal.eu/Agents/37682b60-cdda-013e-9781-5254006dce65\",\"email\":\"eva.blomqvist@liu.se\",\"homepage\":null},{\"creator\":\"https://data.agroportal.eu/users/LOV_migration\",\"agentType\":\"person\",\"acronym\":null,\"created\":\"2026-01-07T10:34:12.000+01:00\",\"identifiers\":[{\"schemaAgency\":\"ORCID\",\"creator\":\"https://data.agroportal.eu/users/jonquet\",\"notation\":\"0000-0002-5525-6439\",\"id\":\"https://data.agroportal.eu/Identifiers/ORCID:0000-0002-5525-6439\"}],\"@type\":\"http://xmlns.com/foaf/0.1/Agent\",\"@context\":{\"creator\":{\"@type\":\"@id\",\"@id\":\"http://data.bioontology.org/metadata/User\"},\"@vocab\":\"http://data.bioontology.org/metadata/\",\"agentType\":\"http://data.bioontology.org/metadata/agentType\",\"acronym\":\"http://www.w3.org/2004/02/skos/core#altLabel\",\"identifiers\":\"http://www.w3.org/ns/adms#identifier\",\"created\":\"http://purl.org/dc/terms/created\",\"@language\":\"en\",\"name\":\"http://xmlns.com/foaf/0.1/name\",\"email\":\"http://xmlns.com/foaf/0.1/mbox\",\"homepage\":\"http://xmlns.com/foaf/0.1/homepage\"},\"name\":\"Mikael Lindecrantz\",\"links\":{\"ui\":\"https://agroportal.eu/agents/377d3520-cdda-013e-9781-5254006dce65\",\"@context\":{\"ui\":\"http://xmlns.com/foaf/0.1/Agent\"}},\"id\":\"https://data.agroportal.eu/Agents/377d3520-cdda-013e-9781-5254006dce65\",\"@id\":\"https://data.agroportal.eu/Agents/377d3520-cdda-013e-9781-5254006dce65\",\"email\":\"mikael.lindecrantz@ragnsells.com\",\"homepage\":null}]",
+                "pav:curatedBy": "[]"
+              },
+              "maxCredits": 8.0,
+              "points": [
+                {
+                  "explanation": "The ontology provides 0 property to inform about the actors involved in its development.",
+                  "score": 0.0
+                },
+                {
+                  "explanation": "The ontology provides 1 property to inform about the actors involved in its development.",
+                  "score": 3.0
+                },
+                {
+                  "explanation": "The ontology provides 2 properties to inform about the actors involved in its development.",
+                  "score": 5.0
+                },
+                {
+                  "explanation": "The ontology provides 3 properties to inform about the actors involved in its development.",
+                  "score": 7.0
+                },
+                {
+                  "explanation": "The ontology provides 4 properties to inform about the actors involved in its development.",
+                  "score": 8.0
+                }
+              ]
+            },
+            "R1.2Q2": {
+              "question": "Does an ontology provide information on its general provenance?",
+              "score": 0.0,
+              "explanation": "The ontology provides O property to inform on its general provenance.",
+              "properties": {
+                "prov:wasGeneratedBy": "[]",
+                "prov:wasInvalidatedBy": "[]",
+                "dct:source": "[]"
+              },
+              "maxCredits": 6.0,
+              "points": [
+                {
+                  "explanation": "The ontology provides O property to inform on its general provenance.",
+                  "score": 0.0
+                },
+                {
+                  "explanation": "The ontology provides 1 property to inform on its general provenance.",
+                  "score": 2.0
+                },
+                {
+                  "explanation": "The ontology provides 2 properties to inform on its general provenance.",
+                  "score": 4.0
+                },
+                {
+                  "explanation": "The ontology provides 3 properties to inform on its general provenance.",
+                  "score": 6.0
+                }
+              ]
+            },
+            "R1.2Q3": {
+              "question": "Are the accrual methods and policy of the ontology documented?",
+              "score": 0.0,
+              "explanation": "The ontology provides 0 accrual property.",
+              "properties": {
+                "dct:accrualPolicy": "null",
+                "dct:accrualMethod": "[]",
+                "dct:accrualPeriodicity": "null"
+              },
+              "maxCredits": 6.0,
+              "points": [
+                {
+                  "explanation": "The ontology provides 0 accrual property.",
+                  "score": 0.0
+                },
+                {
+                  "explanation": "The ontology provides 1 accrual property.",
+                  "score": 2.0
+                },
+                {
+                  "explanation": "The ontology provides 2 accrual properties.",
+                  "score": 4.0
+                },
+                {
+                  "explanation": "The ontology provides 3 accrual properties.",
+                  "score": 6.0
+                }
+              ]
+            },
+            "R1.2Q4": {
+              "question": "Is the ontology clearly versioned with version information and links to previous versions?",
+              "score": 4.0,
+              "explanation": "The ontology provides 2 or more properties to inform about versioning.",
+              "properties": {
+                "dct:hasVersion": "https://data.agroportal.eu/ontologies/CEON/submissions",
+                "owl:priorVersion": "null",
+                "owl:versionInfo": "0.2"
+              },
+              "maxCredits": 4.0,
+              "points": [
+                {
+                  "explanation": "The ontology provides O property to inform about versioning.",
+                  "score": 0.0
+                },
+                {
+                  "explanation": "The ontology provides 1 property to inform about versioning.",
+                  "score": 2.0
+                },
+                {
+                  "explanation": "The ontology provides 2 or more properties to inform about versioning.",
+                  "score": 4.0
+                }
+              ]
+            },
+            "R1.2Q5": {
+              "question": "Are the ontology latest changes documented?",
+              "score": 0.0,
+              "explanation": "This question cannot be evaluated in the repository at this time.",
+              "maxCredits": 2.0,
+              "points": [
+                {
+                  "explanation": "",
+                  "score": 2.0
+                }
+              ]
+            },
+            "R1.2Q6": {
+              "question": "Are the methodology and tools used to build the ontology documented?",
+              "score": 0.0,
+              "explanation": "The ontology provides 0 property to inform about methodology and tools used.",
+              "properties": {
+                "omv:conformsToKnowledgeRepresentationParadigm": "null",
+                "omv:usedOntologyEngineeringTool": "[]",
+                "omv:usedOntologyEngineeringMethodology": "null"
+              },
+              "maxCredits": 6.0,
+              "points": [
+                {
+                  "explanation": "The ontology provides 0 property to inform about methodology and tools used.",
+                  "score": 0.0
+                },
+                {
+                  "explanation": "The ontology provides 1 property to inform about methodology and tools used.",
+                  "score": 2.0
+                },
+                {
+                  "explanation": "The ontology provides 2 properties to inform about methodology and tools used.",
+                  "score": 4.0
+                },
+                {
+                  "explanation": "The ontology provides 3 properties to inform about methodology and tools used.",
+                  "score": 6.0
+                }
+              ]
+            },
+            "R1.2Q7": {
+              "question": "Is the ontology rationale documented?",
+              "score": 0.0,
+              "explanation": "The ontology provides 0 property to inform about rationale documentation.",
+              "properties": {
+                "omv:designedForOntologyTask": "[]",
+                "mod:competencyQuestion": "[]"
+              },
+              "maxCredits": 4.0,
+              "points": [
+                {
+                  "explanation": "The ontology provides 0 property to inform about rationale documentation.",
+                  "score": 0.0
+                },
+                {
+                  "explanation": "The ontology provides 1 property to inform about rationale documentation.",
+                  "score": 2.0
+                },
+                {
+                  "explanation": "The ontology provides 2 properties to inform about rationale documentation.",
+                  "score": 4.0
+                }
+              ]
+            },
+            "R1.2Q8": {
+              "question": "Does an ontology inform about its funding organization?",
+              "score": 2.0,
+              "explanation": "The ontology informs about its funding organization.",
+              "properties": {
+                "foaf:fundedBy": "[{\"creator\":\"https://data.agroportal.eu/users/jonquet\",\"agentType\":\"organization\",\"acronym\":\"EC\",\"created\":\"2018-01-08T10:34:20.000+01:00\",\"identifiers\":[{\"schemaAgency\":\"ROR\",\"creator\":\"https://data.agroportal.eu/users/jonquet\",\"notation\":\"00k4n6c32\",\"id\":\"https://data.agroportal.eu/Identifiers/ROR:00k4n6c32\"}],\"@type\":\"http://xmlns.com/foaf/0.1/Agent\",\"@context\":{\"creator\":{\"@type\":\"@id\",\"@id\":\"http://data.bioontology.org/metadata/User\"},\"@vocab\":\"http://data.bioontology.org/metadata/\",\"agentType\":\"http://data.bioontology.org/metadata/agentType\",\"acronym\":\"http://www.w3.org/2004/02/skos/core#altLabel\",\"identifiers\":\"http://www.w3.org/ns/adms#identifier\",\"created\":\"http://purl.org/dc/terms/created\",\"@language\":\"en\",\"name\":\"http://xmlns.com/foaf/0.1/name\",\"email\":\"http://xmlns.com/foaf/0.1/mbox\",\"homepage\":\"http://xmlns.com/foaf/0.1/homepage\"},\"name\":\"European Commission\",\"links\":{\"ui\":\"https://agroportal.eu/agents/62d51750-7b6c-013c-7baa-5254006dce65\",\"@context\":{\"ui\":\"http://xmlns.com/foaf/0.1/Agent\"}},\"id\":\"https://data.agroportal.eu/Agents/62d51750-7b6c-013c-7baa-5254006dce65\",\"@id\":\"https://data.agroportal.eu/Agents/62d51750-7b6c-013c-7baa-5254006dce65\",\"email\":null,\"homepage\":\"https://commission.europa.eu/index_en\"}]"
+              },
+              "maxCredits": 2.0,
+              "points": [
+                {
+                  "explanation": "The ontology does not inform about its funding organization.",
+                  "score": 0.0
+                },
+                {
+                  "explanation": "The ontology informs about its funding organization.",
+                  "score": 2.0
+                }
+              ]
+            }
+          },
+          "score": 11.0,
+          "normalizedScore": 28,
+          "maxCredits": 38.0,
+          "portalMaxCredits": 36.0
+        },
+        "R1.3": {
+          "label": "Ontologies and ontology metadata meet domain-relevant community standards.",
+          "results": {
+            "R1.3Q1": {
+              "question": "Does an ontology provide information about projects using or organizations endorsing?",
+              "score": 5.0,
+              "explanation": "The ontology provide information about projects or endorsing organizations.",
+              "properties": {
+                "mod:ontologyInUse": "{id=https://data.agroportal.eu/projects/Onto-DESIDE, created=2026-01-15T22:02:14.000+01:00, creator=[https://data.agroportal.eu/users/jonquet], updated=2026-01-15T22:02:14.000+01:00, acronym=Onto-DESIDE, name=Ontology-based Decentralized Sharing of Industry Data in the European Circular Economy, description=The Onto-DESIDE project accelerates the digital and green transitions by enabling discovery and formation of new circular economy collaborations and using decentralised data sharing to exchange information securely and interoperably, and automating the execution fo circular strategies such as reuse, repair, remanufacturing, and recycling. , contacts=eva.blomqvist@liu.se, homePage=https://ontodeside.eu/, institution=Linköping University, ontologyUsed=[https://data.agroportal.eu/ontologies/CEON-ACTOR, https://data.agroportal.eu/ontologies/CEON-ACTORODP, https://data.agroportal.eu/ontologies/CEON-CVN, https://data.agroportal.eu/ontologies/CEON-ENERGY, https://data.agroportal.eu/ontologies/CEON-MATERIAL, https://data.agroportal.eu/ontologies/CEON-PLAN, https://data.agroportal.eu/ontologies/CEON-PROCESS, https://data.agroportal.eu/ontologies/CEON-PROCESSODP, https://data.agroportal.eu/ontologies/CEON-PRODUCT, https://data.agroportal.eu/ontologies/CEON-RESOURCEODP, https://data.agroportal.eu/ontologies/CEON-VALUE, https://data.agroportal.eu/ontologies/CEON], @id=https://data.agroportal.eu/projects/Onto-DESIDE, @type=http://data.bioontology.org/metadata/Project, links={ui=https://agroportal.eu/projects/Onto-DESIDE, @context={ui=http://data.bioontology.org/metadata/Project}}, @context={@vocab=http://data.bioontology.org/metadata/, acronym=http://data.bioontology.org/metadata/acronym, creator={@id=http://data.bioontology.org/metadata/User, @type=@id}, created=http://data.bioontology.org/metadata/created, updated=http://data.bioontology.org/metadata/updated, name=http://data.bioontology.org/metadata/name, homePage=http://data.bioontology.org/metadata/homePage, description=http://data.bioontology.org/metadata/description, contacts=http://data.bioontology.org/metadata/contacts, institution=http://data.bioontology.org/metadata/institution, ontologyUsed={@id=http://data.bioontology.org/metadata/Ontology, @type=@id}, @language=en}}",
+                "omv:endorsedBy": "[]"
+              },
+              "maxCredits": 10.0,
+              "points": [
+                {
+                  "explanation": "The ontology does not provide information about projects or endorsing organizations.",
+                  "score": 0.0
+                },
+                {
+                  "explanation": "The ontology provide information about projects or endorsing organizations.",
+                  "score": 5.0
+                },
+                {
+                  "explanation": "The ontology provide information about projects and endorsing organizations.",
+                  "score": 10.0
+                }
+              ]
+            },
+            "R1.3Q2": {
+              "question": "Is the ontology included in a specific community set or group?",
+              "score": 0.0,
+              "explanation": "The ontology does not provide information about its community set or group.",
+              "properties": {
+                "mod:group": "https://data.agroportal.eu/groups/EXCLU"
+              },
+              "maxCredits": 20.0,
+              "points": [
+                {
+                  "explanation": "The ontology does not provide information about its community set or group.",
+                  "score": 0.0
+                },
+                {
+                  "explanation": "The ontology is included in one of this groups: \"WHEAT\", \"CROP\", \"INRAE\".",
+                  "score": 10.0
+                },
+                {
+                  "explanation": "The ontology is included in the OBO library.",
+                  "score": 15.0
+                },
+                {
+                  "explanation": "The ontology is included in the OBO library and is part of the OBO Foundry.",
+                  "score": 20.0
+                }
+              ]
+            },
+            "R1.3Q3": {
+              "question": "Is the ontology openly and freely available?",
+              "score": 6.0,
+              "explanation": "The ontology is openly and freely available.",
+              "properties": {
+                "dct:accessRights": "public"
+              },
+              "maxCredits": 6.0,
+              "points": [
+                {
+                  "explanation": "The ontology is not openly and freely available.",
+                  "score": 0.0
+                },
+                {
+                  "explanation": "The ontology is openly and freely available.",
+                  "score": 6.0
+                }
+              ]
+            }
+          },
+          "score": 11.0,
+          "normalizedScore": 30,
+          "maxCredits": 36.0,
+          "portalMaxCredits": 36.0
+        },
+        "score": 63.0,
+        "normalizedScore": 44,
+        "maxCredits": 143.0,
+        "portalMaxCredits": 114.0
+      },
+      "score": 295.44,
+      "normalizedScore": 61,
+      "maxCredits": 478.0,
+      "executionTime": 2852
+    }
+  },
+  "status": {
+    "request": "http://services.agroportal.eu:80/fairness-assessment//?portal=agroportal&ontologies=CEON",
+    "success": true,
+    "executionTime": 216,
+    "endpoint": "https://data.agroportal.eu",
+    "useCache": true
+  }
+}

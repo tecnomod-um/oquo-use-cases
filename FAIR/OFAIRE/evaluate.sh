@@ -21,6 +21,7 @@ DATA="$HERE/ontoportal_data"
 RESULTS="$HERE/source_results"
 OQUO_RESULTS="$HERE/oquo_compliant_results"
 API_PORT="$(grep -E '^NGINX_API_PORT=' "$ONTOPORTAL/ontoportal.env" | cut -d= -f2)"
+OFAIRE_COMMIT="$(grep -E '^FAIRNESS_COMMIT=' "$ONTOPORTAL/ontoportal.env" | cut -d= -f2)"
 
 # Port published by the converter (services/.env), with its default value
 env_value() {
@@ -55,7 +56,7 @@ PY
   echo "ontology: $ontology_source"
   echo "ontology sha256: $ontology_sha256"
   echo "ontoportal_docker commit: $(grep -oE '[0-9a-f]{40}' "$ONTOPORTAL/ontoportal_docker/UPSTREAM.md" | head -1)"
-  echo "O'FAIRe commit: $(grep -E '^FAIRNESS_COMMIT=' "$ONTOPORTAL/ontoportal.env" | cut -d= -f2)"
+  echo "O'FAIRe commit: $OFAIRE_COMMIT"
   echo "images:"
   (cd "$SERVICES" && docker compose config --images) | sort -u | while read -r image; do
     digest="$(docker image inspect --format '{{range .RepoDigests}}{{.}} {{end}}' "$image" 2>/dev/null | awk '{print $1}')"
@@ -65,7 +66,8 @@ PY
 echo "[+] Versions saved in $RESULTS/environment.txt"
 
 echo "[+] Converting the results into OQUO-compliant RDF"
-curl -fsS -X POST "http://localhost:$CONVERTER_PORT/ofaireToOquoModel" \
+# The results are attributed to the version of O'FAIRe built in the appliance (its commit)
+curl -fsS -X POST "http://localhost:$CONVERTER_PORT/ofaireToOquoModel?agentVersion=$OFAIRE_COMMIT" \
      -H "Content-Type: application/json" \
      -d @"$RESULTS/ofaire_results.json" \
      -o "$OQUO_RESULTS/oquo_model.ttl"
