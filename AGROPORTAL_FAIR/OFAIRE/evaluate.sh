@@ -81,7 +81,7 @@ default_timestamp = f"{date[1]}-{date[2]}-{date[3]}T00:00:00Z" if date else None
 with open(iris_csv, newline="", encoding="utf-8") as f:
     rows = [r for r in csv.DictReader(f) if r["version IRI resolvable"] == "true"]
 
-assessments, missing, failed, timestamps_from_list = [], [], [], 0
+assessments, acronyms, missing, failed, timestamps_from_list = [], [], [], [], 0
 for row in rows:
     acronym, version_iri = row["acronym"], row["versionIRI"]
     path = results / f"{quote(acronym, safe='')}.json"
@@ -102,6 +102,7 @@ for row in rows:
     if not download.get("downloaded"):
         timestamps_from_list += 1
     assessments.append({"ontologyIRI": version_iri, "timestamp": timestamp, "results": data})
+    acronyms.append(acronym)
 
 # Questions of the current O'FAIRe of AgroPortal that the module oquo-ofaire does not define:
 # their values would have no metric, scale or conversion in the module
@@ -120,10 +121,16 @@ if module.exists():
 else:
     log(f"[!] {module} not found: questions not checked against the module")
 
-# Different AgroPortal entries with the same version IRI would be the same evaluated subject
-shared = {iri: n for iri, n in collections.Counter(a["ontologyIRI"] for a in assessments).items() if n > 1}
-for iri, n in shared.items():
-    log(f"[!] {n} ontologies share the version IRI {iri}")
+# Different AgroPortal entries with the same version IRI would be the same evaluated subject,
+# although O'FAIRe assesses each entry with its own metadata: they are skipped
+by_iri = collections.defaultdict(list)
+for acronym, a in zip(acronyms, assessments):
+    by_iri[a["ontologyIRI"]].append(acronym)
+shared = {iri: acs for iri, acs in by_iri.items() if len(acs) > 1}
+for iri, acs in shared.items():
+    log(f"[!] {', '.join(acs)} share the version IRI {iri}; skipped")
+    failed += acs
+assessments = [a for a in assessments if a["ontologyIRI"] not in shared]
 
 batch = {"assessments": assessments, "agentVersion": agent_version or None}
 Path(batch_path).write_text(json.dumps(batch, ensure_ascii=False), encoding="utf-8")
@@ -133,7 +140,7 @@ log(f"    {len(assessments)} with O'FAIRe results, converted")
 if missing:
     log(f"    {len(missing)} without a results file: {', '.join(missing)}")
 if failed:
-    log(f"    {len(failed)} with failed or mismatched results: {', '.join(failed)}")
+    log(f"    {len(failed)} skipped (failed, mismatched or shared version IRI): {', '.join(failed)}")
 if timestamps_from_list:
     log(f"    {timestamps_from_list} dated with the date of the list ({default_timestamp}), "
         "for lack of source_results/downloads.csv")

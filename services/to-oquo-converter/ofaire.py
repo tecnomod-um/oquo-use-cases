@@ -60,8 +60,11 @@ def generate_oquo_observation(ontology_iri, question_id, question, timestamp, ag
     oquo_observation['scaleTypeIRI'] = 'https://purl.org/oquo#RawScale'
     oquo_observation['rankingFunctionIRI'] = 'http://purl.org/net/QualityModel#HigherBest'
     # The raw scales of oquo-ofaire are ordinal: one category per number of credits, ranked
-    # (om:rank) by that number. The credits identify the category of the value.
-    oquo_observation['value'] = int(score)
+    # (om:rank) by that number. The credits identify the category of the value. Fractional
+    # credits (e.g. I2Q7 in recent versions of O'FAIRe) are kept as they are: they match no
+    # category, so they are not converted, but the value reported by O'FAIRe is not altered.
+    score = float(score)
+    oquo_observation['value'] = int(score) if score.is_integer() else score
     oquo_observation['timestamp'] = timestamp
     oquo_observation['agentIRI'] = OFAIRE_AGENT_IRI
     oquo_observation['agentTypeIRI'] = 'http://www.w3.org/ns/prov#SoftwareAgent'

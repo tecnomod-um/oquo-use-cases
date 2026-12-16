@@ -1,6 +1,6 @@
-date: 2026-12-16T16:11:10Z
+date: 2026-12-16T16:32:42Z
 ontology list: agroportal_iris_20261216.csv (sha256 75fa5b51f4998c952f9bdc6016ea0d65a8ec3559a6623f6aef8a8dd3891ba9f4)
-O'FAIRe results: 32 ontologies converted; sha256 of all the result files:
+O'FAIRe results: 30 ontologies converted; sha256 of all the result files:
   ebb10bb864bff3d0b90a9de4b1e0f3c05946f973e46c2e30cc0efb7e5a0ad172  AGRO.json
   01e2981dbfb7e38cc907ac8e72b09ee9e5b769a12793c9e773a944d2c44c9bdb  BFO.json
   7404861de6b905eb82f18d72a27873b05b5e185e8b3c37058ac9e6799411510c  CDAO.json

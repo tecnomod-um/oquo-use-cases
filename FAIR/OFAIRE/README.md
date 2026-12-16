@@ -6,7 +6,7 @@ O'FAIRe (Ontology FAIRness Evaluator) assesses the ontologies stored in an [Onto
 
 - one metric per question of O'FAIRe, associated with the characteristic of the FAIR quality model it measures;
 - the raw scale of each metric, an ordinal scale whose categories are the numbers of credits that O'FAIRe can give to the question, and its conversion to the percentage scale of the FAIR quality model;
-- the software agent of O'FAIRe (`oquo-ofaire:ofaire-software-agent`). The results are attributed to the agent of the version used (commit `24def6b`), which is a version of this agent (`dcterms:isVersionOf`).
+- the software agent of O'FAIRe (`oquo-ofaire:ofaire-software-agent`). The results are attributed to the agent of the version used (commit `24def6b`), which is a version of this agent (`dcterms:isVersionOf`). The version is given to the converter by `evaluate.sh`, which reads it from `FAIRNESS_COMMIT` in `services/ontoportal/ontoportal.env`.
 
 O'FAIRe does not report issues, so the module defines no issue types.
 
@@ -39,10 +39,10 @@ Then, from this folder, assess the ontology with O'FAIRe. The ontology is identi
 curl -s "http://localhost:9393/ofaire?ontologies=OQUO-CORE&sync" -o source_results/ofaire_results.json
 ```
 
-Finally, convert the results into OQUO-compliant RDF:
+Finally, convert the results into OQUO-compliant RDF, giving the version of O'FAIRe built in OntoPortal (the commit in `FAIRNESS_COMMIT`):
 
 ```bash
-curl -X POST http://localhost:8001/ofaireToOquoModel \
+curl -X POST "http://localhost:8001/ofaireToOquoModel?agentVersion=24def6b4b01fb7690e938adfc8477d6436c3cc1f" \
      -H "Content-Type: application/json" \
      -d @source_results/ofaire_results.json \
      -o oquo_compliant_results/oquo_model.ttl
@@ -61,7 +61,9 @@ The commands use the default ports of the services; if you changed them in `serv
 - the `oquo-ofaire` module and the ontologies it imports (the FAIR quality model and the OQUO core), so that it can be queried without loading any other ontology;
 - the results converted to the percentage scale of the FAIR quality model, linked to the original values with `prov:wasDerivedFrom`.
 
-To obtain only the results of O'FAIRe, without the module or the converted values, use `/ofaireToOquo` instead of `/ofaireToOquoModel`. The IRI of the assessed ontology is taken from the results of O'FAIRe; if it is missing, give it in the `ontologyIRI` parameter of the converter.
+To obtain only the results of O'FAIRe, without the module or the converted values, use `/ofaireToOquo` instead of `/ofaireToOquoModel`. The IRI of the assessed ontology is taken from the results of O'FAIRe; if it is missing, give it in the `ontologyIRI` parameter of the converter. Without `agentVersion`, the results are attributed to the agent of O'FAIRe, with no version.
+
+The same module is used to represent the assessments that AgroPortal computes for its ontologies with its own deployment of O'FAIRe; see [`AGROPORTAL_FAIR/OFAIRE`](../../AGROPORTAL_FAIR/OFAIRE/).
 
 ## Assessing another version or another ontology
 
