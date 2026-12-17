@@ -66,9 +66,9 @@ Then, from this folder:
 KGHeartBeat evaluates graphs through their SPARQL endpoint, so `evaluate.sh`:
 
 1. Downloads the graph to a temporary folder.
-2. Loads it into an [OpenLink Virtuoso](https://github.com/openlink/virtuoso-opensource) server (`openlink/virtuoso-opensource-7:7.2.16`), started for the evaluation. KGHeartBeat is developed against Virtuoso, and some of its queries use prefixes that they do not declare; the script declares in Virtuoso all the prefixes used by the queries of KGHeartBeat. It also raises the limits of Virtuoso on the number of results and the duration of the queries, which would truncate the queries that retrieve all the triples of the graph.
-3. Starts an nginx proxy (`nginx:1.27-alpine`) in front of Virtuoso, which adds the `default-graph-uri` parameter of the SPARQL protocol, with the IRI of the graph, to every request. Without it, Virtuoso answers the queries without `FROM` over all its graphs, including its system graphs. The script checks that the number of triples seen through the proxy is that of the graph.
-4. Runs KGHeartBeat with the proxy as SPARQL endpoint, in a Docker container (`python:3.10`), in a virtual environment kept in a Docker volume, so it is installed only the first time or when `requirements.txt` changes.
+2. Loads it into an [OpenLink Virtuoso](https://github.com/openlink/virtuoso-opensource) server (`openlink/virtuoso-opensource-7:7.2.16`, fixed by its digest), started for the evaluation. KGHeartBeat is developed against Virtuoso, and some of its queries use prefixes that they do not declare; the script declares in Virtuoso all the prefixes used by the queries of KGHeartBeat. It also raises the limits of Virtuoso on the number of results and the duration of the queries, which would truncate the queries that retrieve all the triples of the graph.
+3. Starts an nginx proxy (`nginx:1.27-alpine`, fixed by its digest) in front of Virtuoso, which adds the `default-graph-uri` parameter of the SPARQL protocol, with the IRI of the graph, to every request. Without it, Virtuoso answers the queries without `FROM` over all its graphs, including its system graphs. The script checks that the number of triples seen through the proxy is that of the graph.
+4. Runs KGHeartBeat with the proxy as SPARQL endpoint, in a Docker container (`python:3.10`, fixed by its digest), in a virtual environment kept in a Docker volume, so it is installed only the first time or when `requirements.txt` changes.
 5. Saves the results of KGHeartBeat in `source_results/`, and records in `source_results/environment.txt` the versions used: the graph, the checksum and number of triples of the content evaluated, KGHeartBeat, the Virtuoso and nginx images, the Python image and the checksum of `requirements.txt`.
 6. Converts the CSV of KGHeartBeat into OQUO-compliant RDF with the `/kgheartbeatToOquoModel` method of the converter. KGHeartBeat identifies the graph by the URL of the SPARQL endpoint, so the IRI of the graph is given in `graphIRI`.
 
@@ -79,11 +79,11 @@ It evaluates the `pheno` graph by default; to evaluate another graph, give its I
 | Variable | Default | Content |
 |---|---|---|
 | `KGHB_DIR` | `KGHeartBeat-2.0` | Folder with the code of KGHeartBeat. |
-| `VIRTUOSO_IMAGE` | `openlink/virtuoso-opensource-7:7.2.16` | Docker image of Virtuoso. |
+| `VIRTUOSO_IMAGE` | `openlink/virtuoso-opensource-7:7.2.16`, fixed by its digest | Docker image of Virtuoso. |
 | `VIRTUOSO_PORT` | `8890` | Port of the host where Virtuoso is published during the evaluation. |
-| `NGINX_IMAGE` | `nginx:1.27-alpine` | Docker image of the proxy. |
+| `NGINX_IMAGE` | `nginx:1.27-alpine`, fixed by its digest | Docker image of the proxy. |
 | `SPARQL_PORT` | `8899` | Port of the host where the SPARQL endpoint used by KGHeartBeat (the proxy) is published during the evaluation. |
-| `PYTHON_IMAGE` | `python:3.10` | Docker image in which KGHeartBeat is run. |
+| `PYTHON_IMAGE` | `python:3.10`, fixed by its digest | Docker image in which KGHeartBeat is run. |
 
 The port of the converter is read from `services/.env`.
 

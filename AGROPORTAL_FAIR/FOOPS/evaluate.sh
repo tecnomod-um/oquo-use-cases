@@ -4,7 +4,7 @@
 #
 # Usage: ./evaluate.sh [agroportal_iris_<date>.csv]
 #   By default, the most recent agroportal_iris_<date>.csv of AGROPORTAL_FAIR/, created by
-#   ../getVersionsIRIFromAgroportal.py. Only the ontologies with selected=true are assessed:
+#   ../selectOntologiesFromAgroportal.py. Only the ontologies with selected=true are assessed:
 #   the same ones whose O'FAIRe assessments are obtained in ../OFAIRE.
 #
 # Requires the services to be running:
@@ -57,7 +57,7 @@ if [[ $# -ge 1 ]]; then
 else
   IRIS_CSV="$(ls -1 "$HERE"/../agroportal_iris_*.csv 2>/dev/null | sort | tail -1 || true)"
 fi
-[[ -f "$IRIS_CSV" ]] || { echo "[!] No agroportal_iris_<date>.csv: run ../getVersionsIRIFromAgroportal.py first" >&2; exit 1; }
+[[ -f "$IRIS_CSV" ]] || { echo "[!] No agroportal_iris_<date>.csv: run ../selectOntologiesFromAgroportal.py first" >&2; exit 1; }
 IRIS_CSV="$(cd "$(dirname "$IRIS_CSV")" && pwd)/$(basename "$IRIS_CSV")"
 
 mkdir -p "$SOURCE_RESULTS" "$OQUO_RESULTS"

@@ -66,4 +66,6 @@ It assesses the OQUO core 2.2.2 by default; to assess another ontology, give its
 
 To obtain only the results of FOOPS!, without the module or the converted values, use `/foopsToOquo` instead of `/foopsToOquoModel`.
 
+The same module is used to represent the FOOPS! assessments of ontologies of AgroPortal; see [`AGROPORTAL_FAIR/FOOPS`](../../AGROPORTAL_FAIR/FOOPS/).
+
 Some checks of FOOPS! depend on external services, such as the resolution of the ontology IRI or its presence in metadata registries, so a new assessment may give different results from the ones in this folder if those services change.

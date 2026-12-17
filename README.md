@@ -38,9 +38,14 @@ oquo-use-cases/
 │       ├── oquo_module/
 │       └── oquo_compliant_results/
 ├── AGROPORTAL_FAIR/                FAIRness of the AgroPortal ontologies (FAIR quality model)
-│   └── OFAIRE/
-│       ├── getVersionsIRIFromAgroportal.py   selects the ontologies and downloads their O'FAIRe results
-│       ├── agroportal_iris_<date>.csv        version IRIs and whether they return an OWL ontology
+│   ├── selectOntologiesFromAgroportal.py   selects the ontologies assessed by both tools
+│   ├── requirements.txt                    Python packages of the selection script
+│   ├── agroportal_iris_<date>.csv          version IRIs and whether each ontology is selected
+│   ├── OFAIRE/                             O'FAIRe assessments computed by AgroPortal
+│   │   ├── evaluate.sh
+│   │   ├── source_results/
+│   │   └── oquo_compliant_results/
+│   └── FOOPS/                              FOOPS! assessments of the same versions
 │       ├── evaluate.sh
 │       ├── source_results/
 │       └── oquo_compliant_results/
@@ -69,6 +74,7 @@ oquo-use-cases/
 │       ├── oquo_module/
 │       └── oquo_compliant_results/
 ├── evaluate_all.sh                 runs all the use cases and validates their results
+├── clean_results.sh                removes the results of the use cases before a new run
 ├── shacl_validation.sh             validation of the OQUO-compliant results with the SHACL shapes of OQUO
 ├── LICENSE
 └── README.md
@@ -96,7 +102,8 @@ The quality models of ontologies (`oquo-fair-qm`, `oquo-oquare-qm`) are maintain
 |---|---|---|---|
 | FAIR ([`oquo-fair-qm`](https://purl.org/oquo-fair-qm)) | [FOOPS!](https://w3id.org/foops/) 0.4.0 | [`oquo-foops`](FAIR/FOOPS/oquo_module/oquo-foops.owl) (https://purl.org/oquo-foops) | OQUO core |
 | FAIR ([`oquo-fair-qm`](https://purl.org/oquo-fair-qm)) | [O'FAIRe](https://github.com/agroportal/fairness) (commit `24def6b`) | [`oquo-ofaire`](FAIR/OFAIRE/oquo_module/oquo-ofaire.owl) (https://purl.org/oquo-ofaire) | OQUO core |
-| FAIR ([`oquo-fair-qm`](https://purl.org/oquo-fair-qm)) | [O'FAIRe](https://github.com/agroportal/fairness), as deployed in AgroPortal | [`oquo-ofaire`](FAIR/OFAIRE/oquo_module/oquo-ofaire.owl) (https://purl.org/oquo-ofaire) | Ontologies of [AgroPortal](https://agroportal.eu/) with a resolvable version IRI |
+| FAIR ([`oquo-fair-qm`](https://purl.org/oquo-fair-qm)) | [O'FAIRe](https://github.com/agroportal/fairness), as deployed in AgroPortal | [`oquo-ofaire`](FAIR/OFAIRE/oquo_module/oquo-ofaire.owl) (https://purl.org/oquo-ofaire) | 26 ontologies of [AgroPortal](https://agroportal.eu/), by their version IRIs |
+| FAIR ([`oquo-fair-qm`](https://purl.org/oquo-fair-qm)) | [FOOPS!](https://w3id.org/foops/) 0.4.0 | [`oquo-foops`](FAIR/FOOPS/oquo_module/oquo-foops.owl) (https://purl.org/oquo-foops) | The same 26 ontologies of AgroPortal |
 | OQuaRE ([`oquo-oquare-qm`](https://purl.org/oquo-oquare-qm)) | [HURON](https://github.com/tecnomod-um/huron) 0.0.15 | [`oquo-huron`](https://purl.org/oquo-huron) (https://purl.org/oquo-huron) | OQUO core |
 | OQuaRE ([`oquo-oquare-qm`](https://purl.org/oquo-oquare-qm)) | [OQuaRE](https://github.com/tecnomod-um/oquare) metrics 0.0.13 | [`oquo-oquare`](https://purl.org/oquo-oquare) (https://purl.org/oquo-oquare) | OQUO core |
 | OQuaRE-KG ([`oquo-oquarekg-qm`](https://purl.org/oquo-oquarekg-qm)) | [OQuaRE-KG](https://github.com/tecnomod-um/oquare-kg) 0.1.1 | [`oquo-oquarekg`](https://purl.org/oquo-oquarekg) (https://purl.org/oquo-oquarekg) | Monarch `pheno` knowledge graph |
@@ -108,7 +115,7 @@ The two OQuaRE frameworks measure different aspects of an ontology: HURON assess
 
 The two OQuaRE-KG frameworks evaluate knowledge graphs: OQuaRE-KG evaluates an RDF file, with metrics of the content of the graph (names, descriptions and synonyms of its instances, types, reuse of vocabularies, provenance, licences) and of the dereferenceability of its URIs; KGHeartBeat evaluates a graph through its SPARQL endpoint, with metrics that follow the quality dimensions of Linked Data (accuracy, consistency, conciseness, interlinking, understandability…). Both modules convert their raw scales into the five categories of the OQuaRE-KG quality model (`oquo-oquarekg-qm:OquareKGFiveCategoriesScale`). The `oquo-kgheartbeat` module was defined for the evaluation of OQUO, as an example of how a framework can be added under an existing quality model, and is not endorsed by the authors of KGHeartBeat. Both frameworks evaluate the same graph, the `pheno` subset of the Monarch knowledge graph, identified by a persistent, versioned IRI (`https://purl.org/oquo-oquarekg/graphs/monarch-pheno/v1.0.0`).
 
-The AgroPortal use case takes the O'FAIRe assessments that AgroPortal computes for its ontologies, instead of running O'FAIRe locally, and identifies each ontology by its version IRI, so that the same versions can be assessed with FOOPS!. See [`AGROPORTAL_FAIR`](AGROPORTAL_FAIR/README.md).
+The AgroPortal use cases apply the FAIR modules to the ontologies of a repository in production. Each ontology is identified by its version IRI, and is selected if its version IRI returns an OWL ontology of at most 50 MB (the largest that FOOPS! assesses) not shared with another ontology. The O'FAIRe assessments are those that AgroPortal computes with its own deployment of O'FAIRe, and FOOPS! assesses the same version IRIs, so the results of both tools describe the same versions. See [`AGROPORTAL_FAIR`](AGROPORTAL_FAIR/README.md).
 
 See the README of each quality model ([FAIR](FAIR/README.md), [OQuaRE](OQuaRE/README.md), [OQuaRE-KG](OQuaRE-KG/README.md)) and of each framework folder for the details of each use case.
 
@@ -120,7 +127,7 @@ The `services` folder contains the services needed to evaluate an ontology or a 
 |---|---|---|---|
 | `foops` | 8002 | `POST /assessOntology` | [FOOPS!](https://github.com/oeg-upm/fair_ontologies) server (version 0.4.0), which assesses the FAIRness of an ontology and returns the results as JSON. |
 | OntoPortal (`api`, `fairness`…) | 9393 | `GET /ofaire?ontologies=<ACRONYM>&sync` | [OntoPortal](https://ontoportal.org/) appliance with [O'FAIRe](https://github.com/agroportal/fairness), which assesses the FAIRness of the ontologies loaded in it and returns the results as JSON. See [`services/ontoportal`](services/ontoportal/README.md). |
-| `to-oquo-converter` | 8001 | `POST /foopsToOquo`, `POST /foopsToOquoModel`, `POST /ofaireToOquo`, `POST /ofaireToOquoModel`, `POST /ofaireBatchToOquoModel`, `POST /oquarekgToOquo`, `POST /oquarekgToOquoModel`, `POST /kgheartbeatToOquo`, `POST /kgheartbeatToOquoModel` | REST service that receives the results returned by a framework (JSON for FOOPS! and O'FAIRe, CSV for OQuaRE-KG and KGHeartBeat) and returns them as OQUO-compliant RDF (Turtle), according to the OQUO module of the framework. It relies on the `oquo-instance-creator` service to generate the RDF. |
+| `to-oquo-converter` | 8001 | `POST /foopsToOquo`, `POST /foopsToOquoModel`, `POST /ofaireToOquo`, `POST /ofaireToOquoModel`, `POST /ofaireBatchToOquoModel`, `POST /foopsBatchToOquoModel`, `POST /oquarekgToOquo`, `POST /oquarekgToOquoModel`, `POST /kgheartbeatToOquo`, `POST /kgheartbeatToOquoModel` | REST service that receives the results returned by a framework (JSON for FOOPS! and O'FAIRe, CSV for OQuaRE-KG and KGHeartBeat) and returns them as OQUO-compliant RDF (Turtle), according to the OQUO module of the framework. It relies on the `oquo-instance-creator` service to generate the RDF. |
 | `oquo-instance-creator` | 8000 | `POST /toOquoObservation`, `POST /toOquoModel`, `POST /applyModel` | [REST service](https://github.com/tecnomod-um/oquo-instance-creator-endpoint) (version 0.0.7) that turns descriptions of measured values into OQUO-compliant RDF, and adds an OQUO module and the values converted by its scale conversions to OQUO-compliant RDF (`/applyModel`). |
 
 For each framework, the converter offers two methods:
@@ -132,7 +139,7 @@ FOOPS! and O'FAIRe report the IRI of the evaluated ontology in their results. OQ
 
 The results are attributed to the software agent of the version of the framework used (e.g. FOOPS! 0.4.0 or O'FAIRe at commit `24def6b`), which is linked with `dcterms:isVersionOf` to the software agent of the framework defined in its module (e.g. `oquo-foops:foops-software-agent`), following the [provenance model](https://github.com/tecnomod-um/oquo#provenance) of OQUO. The version of O'FAIRe is not in its results, so it is given in the `agentVersion` parameter of the converter; without it, as for the assessments of AgroPortal, whose version is unknown, the results are attributed to the agent of O'FAIRe with no version.
 
-For O'FAIRe, the converter also offers `/ofaireBatchToOquoModel`, which receives several assessments, each with the IRI of the assessed ontology and the time of the assessment, and returns them in a single RDF document with the module, as in the [AgroPortal use case](AGROPORTAL_FAIR/OFAIRE/README.md). The other O'FAIRe methods also accept the time of the assessment in the `timestamp` parameter; by default, it is the time of the conversion.
+For FOOPS! and O'FAIRe, the converter also offers `/foopsBatchToOquoModel` and `/ofaireBatchToOquoModel`, which receive several assessments, each with the IRI of the assessed ontology and the time of the assessment, and return them in a single RDF document with the module, as in the [AgroPortal use cases](AGROPORTAL_FAIR/README.md). The other FOOPS! and O'FAIRe methods also accept the IRI of the assessed ontology (`ontologyIRI`), which replaces the one in the results, and the time of the assessment (`timestamp`); by default, it is the time of the conversion.
 
 The evaluation pipelines are:
 
@@ -308,7 +315,7 @@ The `evaluate_all.sh` script runs the `evaluate.sh` script of every use case, on
 ./evaluate_all.sh
 ```
 
-The use cases are run from the fastest to the slowest: OQuaRE, HURON, FOOPS!, O'FAIRe, OQuaRE-KG and KGHeartBeat. The use cases of knowledge graphs access the Web and take about an hour each. A failed use case does not stop the others. The output of each use case is shown and also saved in `evaluate_all_logs/`, and a summary with the duration and the result of each use case and of the validation is printed at the end. The script exits with code `1` if any use case or validation failed.
+The use cases are run from the fastest to the slowest: OQuaRE, HURON, FOOPS!, O'FAIRe, the AgroPortal use cases (O'FAIRe and FOOPS!), OQuaRE-KG and KGHeartBeat. The AgroPortal use cases and those of knowledge graphs access the Web; the latter take about an hour each. A failed use case does not stop the others. The output of each use case is shown and also saved in `evaluate_all_logs/`, and a summary with the duration and the result of each use case and of the validation is printed at the end. The script exits with code `1` if any use case or validation failed.
 
 To run only some use cases, give their folders:
 
@@ -317,6 +324,27 @@ To run only some use cases, give their folders:
 ```
 
 The services must be running; set `START_SERVICES=1` to start them first (`docker compose up -d --build --wait`). Set `SKIP_VALIDATION=1` to skip the validation.
+
+The AgroPortal use cases assess the ontologies selected in the most recent `AGROPORTAL_FAIR/agroportal_iris_<date>.csv`. The selection is not repeated by default, since it needs an AgroPortal API key and gives a new list; set `RUN_SELECTION=1` to repeat it first (it needs `AGROPORTAL_API_KEY` and the packages of `AGROPORTAL_FAIR/requirements.txt`). Set `SKIP_ASSESSMENT=1` to only convert again the published results of the AgroPortal use cases, without assessing the ontologies.
+
+| Variable | Default | Description |
+|---|---|---|
+| `START_SERVICES` | `0` | Set to `1` to start the services before the evaluations. |
+| `SKIP_VALIDATION` | `0` | Set to `1` not to validate the results with SHACL. |
+| `RUN_SELECTION` | `0` | Set to `1` to select the AgroPortal ontologies again before their use cases. |
+| `SKIP_ASSESSMENT` | `0` | Set to `1` to only convert the results already downloaded in the AgroPortal use cases. |
+
+#### Removing previous results
+
+To make sure that a new run does not mix with the results of a previous one, remove them first with `clean_results.sh`:
+
+```bash
+./clean_results.sh -n    # only lists what would be removed
+./clean_results.sh       # removes it, after asking for confirmation
+./evaluate_all.sh
+```
+
+It removes the `source_results/` and `oquo_compliant_results/` folders of every use case (or of the folders given as arguments) and `evaluate_all_logs/`; `-y` skips the confirmation. The selection of the AgroPortal ontologies is kept, since repeating it needs an API key and may give a different list; set `CLEAN_SELECTION=1` to remove it too, and then run `evaluate_all.sh` with `RUN_SELECTION=1`. After cleaning, the AgroPortal use cases cannot be run with `SKIP_ASSESSMENT=1`, since there are no results left to convert.
 
 ### Validation of the results
 
@@ -342,7 +370,7 @@ The validation can be configured with the following environment variables:
 | `INFERENCE` | `none` | Inference applied by pySHACL before validating: `none`, `rdfs`, `owlrl` or `both`. With inference, assets are also validated, but the validation of HURON takes a few minutes. |
 | `REPORT` | `0` | Set to `1` to print the full validation report of each file. |
 | `PYSHACL_VERSION` | `0.40.2` | Version of pySHACL installed in the container, when `pyshacl` is not installed locally. |
-| `PYTHON_IMAGE` | `python:3.12-slim` | Docker image used when `pyshacl` is not installed locally. |
+| `PYTHON_IMAGE` | `python:3.12-slim`, fixed by its digest | Docker image used when `pyshacl` is not installed locally. |
 
 For example, to validate the results of FOOPS! with OWL RL inference and print the full report:
 
@@ -356,12 +384,13 @@ The use cases are designed to be reproducible:
 
 - The original outputs of the frameworks are kept, so that the OQUO-compliant RDF can be regenerated and checked against them.
 - The versions of the frameworks are fixed (FOOPS! 0.4.0, O'FAIRe at a given commit, HURON 0.0.15, OQuaRE 0.0.13, OQuaRE-KG 0.1.1 and KGHeartBeat 2.0), all the services and frameworks are run in Docker containers, the versions of the Python packages of OQuaRE-KG and KGHeartBeat are pinned in their `requirements.txt` files, and the versions used in each run are recorded in the `source_results/environment.txt` file of each framework folder.
+- All the Docker images are fixed by their digest (`image:tag@sha256:…`): the images of the services, those of OntoPortal (whose tags, such as `master`, change over time), the base images of the images built locally, and those run by the `evaluate.sh` scripts. A new run uses exactly the same images, and the `environment.txt` and `conversion.txt` files record the digest of each image used.
 - The evaluated ontology and graph are identified by their version IRIs (`https://purl.org/oquo-core/v2.2.2` and `https://purl.org/oquo-oquarekg/graphs/monarch-pheno/v1.0.0`), and the checksum of the content evaluated is recorded with the versions.
 - OQUO modules are imported through their PURLs, so that they can be moved to other repositories without affecting the ontologies that import them.
 - All the use cases can be run with a single command (`evaluate_all.sh`, see [Running all the use cases](#running-all-the-use-cases)).
 - The OQUO-compliant results can be validated with the [SHACL shapes of OQUO](https://github.com/tecnomod-um/oquo/tree/main/SHACL) by running `shacl_validation.sh` (see [Validation of the results](#validation-of-the-results)).
 
-The AgroPortal use case takes the assessments computed by AgroPortal at the time of the download, which cannot be repeated: the downloaded results are kept, with the time of each download, the submission assessed and the checksum of the content of each version IRI, and their conversion into OQUO-compliant RDF can be repeated with `evaluate.sh`.
+The AgroPortal use cases depend on the state of AgroPortal and of the servers of its ontologies at the time of the run, which cannot be repeated: the selection, the O'FAIRe assessments computed by AgroPortal and the FOOPS! assessments are kept, with the time of each download or assessment, the version IRI assessed and the checksum of the content of each version IRI, and their conversion into OQUO-compliant RDF can be repeated with `SKIP_ASSESSMENT=1`.
 
 Some metrics depend on external services or on the Web, such as the resolution of the IRI of an ontology, its presence in metadata registries, the dereferenceability of the URIs of a graph or the Linked Open Vocabularies service used by KGHeartBeat, so a new evaluation may give different results from the ones in this repository if those services change. See the README of each framework folder for the details.
 

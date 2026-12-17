@@ -59,6 +59,6 @@ The three steps are run by `evaluate.sh`, which downloads the ontology to a temp
 ./evaluate.sh
 ```
 
-The script expects the jar in this folder; to use another one, give its path in `HURON_JAR` (e.g. `HURON_JAR=/path/to/huron-0.0.15.jar ./evaluate.sh`). If Java is not installed, it runs HURON in a Docker container (`eclipse-temurin:17-jre` by default, which can be changed in `JAVA_IMAGE`). HURON uses up to 8 GB of memory, which can be changed in `HURON_MEMORY`.
+The script expects the jar in this folder; to use another one, give its path in `HURON_JAR` (e.g. `HURON_JAR=/path/to/huron-0.0.15.jar ./evaluate.sh`). If Java is not installed, it runs HURON in a Docker container (`eclipse-temurin:17-jre`, fixed by its digest, by default, which can be changed in `JAVA_IMAGE`). HURON uses up to 8 GB of memory, which can be changed in `HURON_MEMORY`.
 
 It evaluates the OQUO core 2.2.2 by default; to evaluate another ontology, give its IRI: `./evaluate.sh https://purl.obolibrary.org/obo/go.owl`.

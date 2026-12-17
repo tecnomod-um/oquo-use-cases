@@ -55,7 +55,7 @@ curl -X POST "http://localhost:8001/oquarekgToOquoModel" \
      -o oquo_compliant_results/oquo_model.ttl
 ```
 
-The three steps are run by `evaluate.sh`, which runs OQuaRE-KG in a Docker container (`python:3.12-slim`), in a virtual environment kept in a Docker volume, so it is installed only the first time or when `requirements.txt` changes. It downloads the graph to a temporary file, removed at the end, and records in `source_results/environment.txt` the versions used: the graph, the checksum and number of triples of the content evaluated, the version of OQuaRE-KG, the Python image and the checksum of `requirements.txt`.
+The three steps are run by `evaluate.sh`, which runs OQuaRE-KG in a Docker container (`python:3.12-slim`, fixed by its digest), in a virtual environment kept in a Docker volume, so it is installed only the first time or when `requirements.txt` changes. It downloads the graph to a temporary file, removed at the end, and records in `source_results/environment.txt` the versions used: the graph, the checksum and number of triples of the content evaluated, the version of OQuaRE-KG, the Python image and the checksum of `requirements.txt`.
 
 ```bash
 ./evaluate.sh

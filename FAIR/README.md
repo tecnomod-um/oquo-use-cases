@@ -36,6 +36,8 @@ Each framework folder contains:
 
 `OFAIRE/` also contains `ontoportal_data/`, with the descriptions of the ontologies loaded in OntoPortal to be assessed by O'FAIRe.
 
+The same modules are applied to ontologies of the AgroPortal repository in [`AGROPORTAL_FAIR`](../AGROPORTAL_FAIR/README.md), where AgroPortal's own deployment of O'FAIRe and FOOPS! assess the same versions.
+
 ## Running the evaluations
 
 The services that evaluate the ontologies and convert the results into OQUO-compliant RDF are in the [`services`](../services/) folder. See the [main README](../README.md#services) for how to start them and for examples with both frameworks.
