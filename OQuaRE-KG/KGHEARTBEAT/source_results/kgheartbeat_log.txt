@@ -1,14 +1,14 @@
 {'name': [], 'id': [], 'sparql_url': ['http://sparql/sparql']}
 Given data JSON is Valid
-2026-12-07 12:21:00,432 | INFO | http://sparql/sparql | http://sparql/sparql | Analysis started...
-2026-12-07 12:21:00,432 | INFO | http://sparql/sparql | http://sparql/sparql | SPARQL endpoint link: http://sparql/sparql
+2026-12-17 11:20:18,856 | INFO | http://sparql/sparql | http://sparql/sparql | Analysis started...
+2026-12-17 11:20:18,856 | INFO | http://sparql/sparql | http://sparql/sparql | SPARQL endpoint link: http://sparql/sparql
 Doing  checkEndPoint
 Done 
 Failed to connect to DataHub
 Dataset not found on LOD Cloud
 Connection failed
-2026-12-07 12:21:00,937 | INFO | http://sparql/sparql | http://sparql/sparql | VoID file link: None
-2026-12-07 12:21:00,938 | INFO | http://sparql/sparql | http://sparql/sparql | SPARQL endpoint availability: True
+2026-12-17 11:20:19,773 | INFO | http://sparql/sparql | http://sparql/sparql | VoID file link: None
+2026-12-17 11:20:19,774 | INFO | http://sparql/sparql | http://sparql/sparql | SPARQL endpoint availability: True
 Doing  getAllTriplesSPO
 Done 
 Doing  testLatency
@@ -18,7 +18,7 @@ Done
 Doing  getAllTypeO
 Done 
 Doing  searchTermsList
-searchTermsList took 0.99444673s to execute
+searchTermsList took 0.96781445s to execute
 Doing  getLangugeSupported
 Done 
 Doing  numBlankNode
@@ -34,7 +34,7 @@ Doing  checkDataDump
 Done 
 Doing  checkLicenseMR2
 Done 
-2026-12-07 12:21:03,904 | WARNING | http://sparql/sparql | http://sparql/sparql | Licensing | Machine-redeable license | list index out of range
+2026-12-17 11:20:22,459 | WARNING | http://sparql/sparql | http://sparql/sparql | Licensing | Machine-redeable license | list index out of range
 Doing  checkLicenseHR
 Done 
 Doing  numberOfProperty
@@ -13405,6 +13405,4960 @@ Doing  TPQuery
 Done 
 Doing  TPQuery
 Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
+Doing  checkEndPoint
+Done 
 Doing  checkEndPoint
 Done 
 Doing  checkEndPoint
@@ -21098,9 +26052,9 @@ Done
 Doing  checkEndPoint
 Done 
 Doing  getNumEntities
-2026-12-07 12:21:18,976 | WARNING | http://sparql/sparql | http://sparql/sparql | Amount of data | Scope | int() argument must be a string, a bytes-like object or a real number, not 'list'
-2026-12-07 12:21:18,976 | WARNING | http://sparql/sparql | http://sparql/sparql | Amount of data | Scope | Insufficient data
-2026-12-07 12:21:18,976 | WARNING | http://sparql/sparql | http://sparql/sparql | Amount of data | Scope | Insufficient data
+2026-12-17 11:20:37,534 | WARNING | http://sparql/sparql | http://sparql/sparql | Amount of data | Scope | int() argument must be a string, a bytes-like object or a real number, not 'list'
+2026-12-17 11:20:37,534 | WARNING | http://sparql/sparql | http://sparql/sparql | Amount of data | Scope | Insufficient data
+2026-12-17 11:20:37,534 | WARNING | http://sparql/sparql | http://sparql/sparql | Amount of data | Scope | Insufficient data
 Doing  getContributors
 Done 
 Doing  getSameAsChains
@@ -21113,7 +26067,7 @@ Doing  getFrequency
 Done 
 Doing  getCreationDateMin
 Doing  getCreationDate
-2026-12-07 12:21:19,002 | WARNING | http://sparql/sparql | http://sparql/sparql | Currency | Age of data | list index out of range
+2026-12-17 11:20:37,581 | WARNING | http://sparql/sparql | http://sparql/sparql | Currency | Age of data | list index out of range
 Doing  getModificationDateMax
 Done 
 Doing  getModificationDate
@@ -21122,7 +26076,7 @@ Doing  getDateUpdates
 Done 
 Doing  getNumUpdatedData
 Done 
-2026-12-07 12:21:19,020 | INFO | http://sparql/sparql | http://sparql/sparql | Calculating the URIs length...
+2026-12-17 11:20:37,598 | INFO | http://sparql/sparql | http://sparql/sparql | Calculating the URIs length...
 Doing  getAllObject
 Done 
 Doing  getAllPredicate2
@@ -21146,20 +26100,20 @@ Done
 Doing  getAllType
 Done 
 Doing  searchTermsList
-searchTermsList took 0.96738421s to execute
+searchTermsList took 0.98690355s to execute
 Doing  searchTermsList
-searchTermsList took 0.96533657s to execute
+searchTermsList took 0.98752431s to execute
 Doing  getAllPredicate
 Done 
 Doing  searchTermsList
-searchTermsList took 0.95940400s to execute
-2026-12-07 12:21:22,899 | INFO | http://sparql/sparql | http://sparql/sparql | Bloom filter parameter: 
+searchTermsList took 0.98946219s to execute
+2026-12-17 11:20:41,570 | INFO | http://sparql/sparql | http://sparql/sparql | Bloom filter parameter: 
  -Size of bit array: 364492
  -False positive Probability:0.05
  -Number of hash functions:4
 Doing  getAllPropertySP
 Done 
-2026-12-07 12:21:23,007 | WARNING | http://sparql/sparql | http://sparql/sparql | Conciseness | Intensional conciseness | division by zero
+2026-12-17 11:20:41,686 | WARNING | http://sparql/sparql | http://sparql/sparql | Conciseness | Intensional conciseness | division by zero
 Doing  getSign
 Done 
 Doing  getUris
@@ -21171,714 +26125,10 @@ Failed to connect to DataHub
 Failed to connect to DataHub
 Dataset not found on LOD Cloud
 Connection failed
-2026-12-07 12:28:17,973 | WARNING | http://sparql/sparql | http://sparql/sparql | Consistency | Entities as members of disjoint classes | invalid literal for int() with base 10: '-'
-2026-12-07 12:28:17,974 | WARNING | http://sparql/sparql | http://sparql/sparql | Consistency | Entities as members of disjoint classes | invalid literal for int() with base 10: '-'
-2026-12-07 12:28:17,974 | WARNING | http://sparql/sparql | http://sparql/sparql | Consistecy | Use of members of deprecated classes or properties | Insufficient data
-2026-12-07 12:28:17,974 | WARNING | http://sparql/sparql | http://sparql/sparql | Currency | Use of dates as the point in time of the last verification of a statement represented by dcterms:modified | Insufficient data to compute this metric
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
+2026-12-17 11:30:47,318 | WARNING | http://sparql/sparql | http://sparql/sparql | Consistency | Entities as members of disjoint classes | invalid literal for int() with base 10: '-'
+2026-12-17 11:30:47,318 | WARNING | http://sparql/sparql | http://sparql/sparql | Consistency | Entities as members of disjoint classes | invalid literal for int() with base 10: '-'
+2026-12-17 11:30:47,318 | WARNING | http://sparql/sparql | http://sparql/sparql | Consistecy | Use of members of deprecated classes or properties | Insufficient data
+2026-12-17 11:30:47,318 | WARNING | http://sparql/sparql | http://sparql/sparql | Currency | Use of dates as the point in time of the last verification of a statement represented by dcterms:modified | Insufficient data to compute this metric
 Doing  TPQuery
 Done 
 Doing  TPQuery

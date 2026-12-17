@@ -134,7 +134,7 @@
                 "omv:resourceLocator": "http://purl.obolibrary.org/obo/pso.owl",
                 "omv:keywords": "[]",
                 "dct:title": "Plant Stress Ontology",
-                "dct:publisher": "[{\"creator\":\"https://data.agroportal.eu/users/jonquet\",\"agentType\":\"organization\",\"acronym\":\"OSU\",\"created\":\"2015-06-23T22:00:50.000+02:00\",\"identifiers\":[{\"schemaAgency\":\"ROR\",\"creator\":\"https://data.agroportal.eu/users/jonquet\",\"notation\":\"00ysfqy60\",\"id\":\"https://data.agroportal.eu/Identifiers/ROR:00ysfqy60\"}],\"@type\":\"http://xmlns.com/foaf/0.1/Agent\",\"@context\":{\"creator\":{\"@type\":\"@id\",\"@id\":\"http://data.bioontology.org/metadata/User\"},\"@vocab\":\"http://data.bioontology.org/metadata/\",\"agentType\":\"http://data.bioontology.org/metadata/agentType\",\"acronym\":\"http://www.w3.org/2004/02/skos/core#altLabel\",\"identifiers\":\"http://www.w3.org/ns/adms#identifier\",\"created\":\"http://purl.org/dc/terms/created\",\"@language\":\"en\",\"name\":\"http://xmlns.com/foaf/0.1/name\",\"email\":\"http://xmlns.com/foaf/0.1/mbox\",\"homepage\":\"http://xmlns.com/foaf/0.1/homepage\"},\"name\":\"Oregon State University\",\"links\":{\"ui\":\"https://agroportal.eu/agents/180766e0-ffd1-013c-6e23-5254006dce65\",\"@context\":{\"ui\":\"http://xmlns.com/foaf/0.1/Agent\"}},\"id\":\"https://data.agroportal.eu/Agents/180766e0-ffd1-013c-6e23-5254006dce65\",\"@id\":\"https://data.agroportal.eu/Agents/180766e0-ffd1-013c-6e23-5254006dce65\",\"email\":null,\"homepage\":\"http://oregonstate.edu/\"},{\"creator\":\"https://data.agroportal.eu/users/jonquet\",\"agentType\":\"organization\",\"acronym\":\"PLANTEOME\",\"created\":\"2015-06-23T22:00:50.000+02:00\",\"identifiers\":[],\"@type\":\"http://xmlns.com/foaf/0.1/Agent\",\"@context\":{\"creator\":{\"@type\":\"@id\",\"@id\":\"http://data.bioontology.org/metadata/User\"},\"@vocab\":\"http://data.bioontology.org/metadata/\",\"agentType\":\"http://data.bioontology.org/metadata/agentType\",\"acronym\":\"http://www.w3.org/2004/02/skos/core#altLabel\",\"identifiers\":\"http://www.w3.org/ns/adms#identifier\",\"created\":\"http://purl.org/dc/terms/created\",\"@language\":\"en\",\"name\":\"http://xmlns.com/foaf/0.1/name\",\"email\":\"http://xmlns.com/foaf/0.1/mbox\",\"homepage\":\"http://xmlns.com/foaf/0.1/homepage\"},\"name\":\"Planteome\",\"links\":{\"ui\":\"https://agroportal.eu/agents/81ad5a30-7b4f-013c-7b33-5254006dce65\",\"@context\":{\"ui\":\"http://xmlns.com/foaf/0.1/Agent\"}},\"id\":\"https://data.agroportal.eu/Agents/81ad5a30-7b4f-013c-7b33-5254006dce65\",\"@id\":\"https://data.agroportal.eu/Agents/81ad5a30-7b4f-013c-7b33-5254006dce65\",\"email\":null,\"homepage\":\"http://www.planteome.org/\"}]",
+                "dct:publisher": "[{\"creator\":\"https://data.agroportal.eu/users/jonquet\",\"agentType\":\"organization\",\"acronym\":\"PLANTEOME\",\"created\":\"2015-06-23T22:00:50.000+02:00\",\"identifiers\":[],\"@type\":\"http://xmlns.com/foaf/0.1/Agent\",\"@context\":{\"creator\":{\"@type\":\"@id\",\"@id\":\"http://data.bioontology.org/metadata/User\"},\"@vocab\":\"http://data.bioontology.org/metadata/\",\"agentType\":\"http://data.bioontology.org/metadata/agentType\",\"acronym\":\"http://www.w3.org/2004/02/skos/core#altLabel\",\"identifiers\":\"http://www.w3.org/ns/adms#identifier\",\"created\":\"http://purl.org/dc/terms/created\",\"@language\":\"en\",\"name\":\"http://xmlns.com/foaf/0.1/name\",\"email\":\"http://xmlns.com/foaf/0.1/mbox\",\"homepage\":\"http://xmlns.com/foaf/0.1/homepage\"},\"name\":\"Planteome\",\"links\":{\"ui\":\"https://agroportal.eu/agents/81ad5a30-7b4f-013c-7b33-5254006dce65\",\"@context\":{\"ui\":\"http://xmlns.com/foaf/0.1/Agent\"}},\"id\":\"https://data.agroportal.eu/Agents/81ad5a30-7b4f-013c-7b33-5254006dce65\",\"@id\":\"https://data.agroportal.eu/Agents/81ad5a30-7b4f-013c-7b33-5254006dce65\",\"email\":null,\"homepage\":\"http://www.planteome.org/\"}]",
                 "doap:repository": "https://github.com/Planteome/plant-stress-ontology"
               },
               "maxCredits": 16.0,
@@ -184,7 +184,7 @@
               "properties": {
                 "omv:numberOfClasses": "4900",
                 "omv:numberOfProperties": "141",
-                "vann:preferredNamespacePrefix": "pso",
+                "vann:preferredNamespacePrefix": "plant_stress_ontology",
                 "mod:metrics": "https://data.agroportal.eu/ontologies/PSO/metrics",
                 "omv:numberOfAxioms": "null",
                 "omv:numberOfIndividuals": "48"
@@ -1595,13 +1595,13 @@
       "score": 338.44,
       "normalizedScore": 70,
       "maxCredits": 478.0,
-      "executionTime": 1078
+      "executionTime": 1179
     }
   },
   "status": {
     "request": "http://services.agroportal.eu:80/fairness-assessment//?portal=agroportal&ontologies=PSO",
     "success": true,
-    "executionTime": 175,
+    "executionTime": 180,
     "endpoint": "https://data.agroportal.eu",
     "useCache": true
   }

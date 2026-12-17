@@ -1595,13 +1595,13 @@
       "score": 325.75,
       "normalizedScore": 68,
       "maxCredits": 478.0,
-      "executionTime": 1567
+      "executionTime": 1449
     }
   },
   "status": {
     "request": "http://services.agroportal.eu:80/fairness-assessment//?portal=agroportal&ontologies=CDAO",
     "success": true,
-    "executionTime": 185,
+    "executionTime": 201,
     "endpoint": "https://data.agroportal.eu",
     "useCache": true
   }

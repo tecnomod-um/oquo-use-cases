@@ -1,17 +1,25 @@
 #!/usr/bin/env python3
-"""List the version IRIs in AgroPortal, check which ones return an OWL ontology,
-and download the O'FAIRe results for those ontologies.
+"""Select the AgroPortal ontologies of the use case: those whose version IRI returns an OWL
+ontology that both FOOPS! and O'FAIRe can assess.
+
+An ontology is selected if:
+  - its latest submission in AgroPortal declares a version IRI;
+  - the version IRI returns an OWL ontology (requested as the OWL API does);
+  - the content is not larger than 50 MB, the largest file that FOOPS! 0.4.0 assesses;
+  - no other ontology of AgroPortal declares the same version IRI (otherwise the results of
+    both, identified by the version IRI, would describe the same subject).
 
 Requirements:  pip install -r requirements.txt
-Usage:         AGROPORTAL_API_KEY=<your key> python3 getVersionsIRIFromAgroportal.py
+Usage:         AGROPORTAL_API_KEY=<your key> python3 selectOntologiesFromAgroportal.py
 
 Outputs (in this folder):
-  agroportal_submissions_<date>.json  submissions as returned by the AgroPortal API
-  agroportal_iris_<date>.csv          version IRIs, whether they resolve to an OWL ontology,
-                                      and the sha256 of the content they returned
-  source_results/<acronym>.json       O'FAIRe results, as returned by AgroPortal
-  source_results/downloads.csv        time of each download and submission assessed
-  source_results/environment.txt      date, services and versions used
+  agroportal_submissions_<date>.json   submissions as returned by the AgroPortal API
+  agroportal_iris_<date>.csv           one row per ontology: version IRI, whether it returns an
+                                       OWL ontology, size and sha256 of its content, and whether
+                                       the ontology is selected, and why not
+  agroportal_environment_<date>.txt    date, services and versions used
+The O'FAIRe and FOOPS! assessments of the selected ontologies are obtained by the evaluate.sh
+scripts of the OFAIRE and FOOPS folders.
 """
 import csv
 import datetime
@@ -25,7 +33,6 @@ import tempfile
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
-from urllib.parse import quote
 from xml.etree import ElementTree
 
 import requests
@@ -34,17 +41,16 @@ from rdflib.namespace import OWL, RDF
 
 API_KEY = os.environ.get("AGROPORTAL_API_KEY")  # personal key: never in the code
 API_URL = "https://data.agroportal.eu/submissions"
-OFAIRE_URL = "https://services.agroportal.eu/ofaire/"
 HERE = Path(__file__).resolve().parent
 TODAY = datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%d')
 CSV_FILE = HERE / f"agroportal_iris_{TODAY}.csv"
 SUBMISSIONS_FILE = HERE / f"agroportal_submissions_{TODAY}.json"
-RESULTS_DIR = HERE / "source_results"
+ENVIRONMENT_FILE = HERE / f"agroportal_environment_{TODAY}.txt"
 
 WORKERS = 8                   # version IRIs checked in parallel
 TIMEOUT = (60, 60)            # seconds: connect, wait between data
 MAX_SECONDS = 600             # maximum download time per ontology
-MAX_BYTES = 5 * (1024 ** 3)   # maximum size per ontology (5 GB)
+MAX_BYTES = 52428800          # 50 MB: largest file assessed by FOOPS! 0.4.0 (MAX_ONTOLOGY_SIZE)
 ATTEMPTS = 3                  # attempts on timeouts, 429 and 5xx
 
 USER_AGENT = "agroportal-version-iri-check/1.0 (python-requests)"
@@ -98,11 +104,6 @@ def get_submissions():
         sys.exit(f"Unexpected response from AgroPortal: HTTP {r.status_code} "
                  f"-> {r.headers.get('Location')}")
     return sorted(r.json(), key=lambda s: s["ontology"]["acronym"])
-
-
-def latest_submissions():
-    """Submission id of each ontology, as AgroPortal reports it now."""
-    return {s["ontology"]["acronym"]: str(s["submissionId"]) for s in get_submissions()}
 
 
 # --- 2. Version IRI check -----------------------------------------------------
@@ -159,11 +160,11 @@ def owl_format(path, content_type):
 
 
 def check_version_iri(iri):
-    """Return (resolvable, detail, sha256 of the content returned)."""
+    """Return (resolvable, detail, size in bytes and sha256 of the content returned)."""
     if not iri:
-        return False, "no version IRI", ""
+        return False, "no version IRI", "", ""
     if not re.match(r"https?://", iri, re.I):
-        return False, "not an http(s) IRI", ""
+        return False, "not an http(s) IRI", "", ""
 
     fd, tmp = tempfile.mkstemp(suffix=".owl")
     try:
@@ -172,7 +173,7 @@ def check_version_iri(iri):
             headers={"Accept": OWLAPI_ACCEPT, "User-Agent": USER_AGENT},
         ) as r:
             if r.status_code != 200:
-                return False, f"HTTP {r.status_code}", ""
+                return False, f"HTTP {r.status_code}", "", ""
             content_type = r.headers.get("Content-Type", "").split(";")[0].strip().lower()
             start, size, sha256 = time.monotonic(), 0, hashlib.sha256()
             for chunk in r.iter_content(1 << 16):
@@ -180,15 +181,15 @@ def check_version_iri(iri):
                 sha256.update(chunk)
                 size += len(chunk)
                 if size > MAX_BYTES:
-                    return False, "not checked: exceeds MAX_BYTES", ""
+                    return False, "not checked: larger than 50 MB", f">{MAX_BYTES}", ""
                 if time.monotonic() - start > MAX_SECONDS:
-                    return False, "not checked: exceeds MAX_SECONDS", ""
+                    return False, "not checked: download longer than MAX_SECONDS", "", ""
         fmt = owl_format(tmp, content_type)
         if fmt:
-            return True, fmt, sha256.hexdigest()
-        return False, f"not OWL (Content-Type: {content_type or 'unknown'})", sha256.hexdigest()
+            return True, fmt, str(size), sha256.hexdigest()
+        return False, f"not OWL (Content-Type: {content_type or 'unknown'})", str(size), sha256.hexdigest()
     except Exception as e:  # one problematic IRI must not stop the rest
-        return False, f"error: {type(e).__name__}", ""
+        return False, f"error: {type(e).__name__}", "", ""
     finally:
         os.unlink(tmp)
 
@@ -204,25 +205,6 @@ def check_all(iris):
     return results
 
 
-# --- 3. O'FAIRe results -------------------------------------------------------
-
-def download_ofaire(acronym):
-    r = get_with_retries(
-        OFAIRE_URL,
-        params={"portal": "agroportal", "ontologies": acronym},
-        headers={"User-Agent": USER_AGENT},
-        timeout=(10, 300),
-    )
-    r.raise_for_status()
-    data = r.json()
-    # The service may answer 200 even if the assessment failed
-    if not data.get("status", {}).get("success") or not data.get("ontologies", {}).get(acronym):
-        raise ValueError("O'FAIRe returned no results")
-    path = RESULTS_DIR / f"{quote(acronym, safe='')}.json"
-    path.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
-    return hashlib.sha256(path.read_bytes()).hexdigest()
-
-
 def main():
     started = now()
     submissions = get_submissions()
@@ -234,57 +216,42 @@ def main():
     checks = check_all(iris)
     checks[None] = check_version_iri(None)
 
-    resolvable = []
+    # Version IRIs that return an OWL ontology and are declared by several ontologies
+    owners = {}
+    for s in submissions:
+        if checks[s.get("versionIRI") or None][0]:
+            owners.setdefault(s["versionIRI"], []).append(s["ontology"]["acronym"])
+
+    selected = 0
     with CSV_FILE.open("w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(["acronym", "submission", "URI", "versionIRI", "version",
-                    "version IRI resolvable", "detail", "sha256"])
+                    "version IRI resolvable", "detail", "bytes", "sha256", "selected", "reason"])
         for s in submissions:
             acronym = s["ontology"]["acronym"]
-            ok, detail, sha256 = checks[s.get("versionIRI") or None]
+            ok, detail, size, sha256 = checks[s.get("versionIRI") or None]
+            others = [a for a in owners.get(s.get("versionIRI"), []) if a != acronym]
+            if not ok:
+                reason = detail
+            elif others:
+                reason = f"version IRI shared with {' '.join(others)}"
+            else:
+                reason = ""
+            selected += not reason
             w.writerow([acronym, s["submissionId"], s.get("URI"), s.get("versionIRI"),
-                        s.get("version"), str(ok).lower(), detail, sha256])
-            if ok:
-                resolvable.append(acronym)
-    print(f"\n{len(resolvable)} ontologies with a resolvable version IRI -> {CSV_FILE}")
-
-    RESULTS_DIR.mkdir(exist_ok=True)
-    failed, downloads = [], {}
-    for n, acronym in enumerate(resolvable, 1):
-        try:
-            sha256 = download_ofaire(acronym)
-            downloads[acronym] = {"downloaded": now(), "sha256": sha256}
-            print(f"[{n}/{len(resolvable)}] O'FAIRe {acronym}: ok")
-        except (requests.RequestException, ValueError, OSError) as e:
-            failed.append(acronym)
-            print(f"[{n}/{len(resolvable)}] O'FAIRe {acronym}: {e}", file=sys.stderr)
-
-    # O'FAIRe assesses the latest submission. If it changed during the run, the result may
-    # not correspond to the version IRI listed: evaluate.sh skips those ontologies.
-    latest = latest_submissions()
-    submitted = {s["ontology"]["acronym"]: str(s["submissionId"]) for s in submissions}
-    with (RESULTS_DIR / "downloads.csv").open("w", newline="", encoding="utf-8") as f:
-        w = csv.writer(f)
-        w.writerow(["acronym", "submission", "downloaded", "sha256"])
-        for acronym, d in downloads.items():
-            w.writerow([acronym, latest.get(acronym, ""), d["downloaded"], d["sha256"]])
-            if latest.get(acronym) != submitted.get(acronym):
-                print(f"[!] {acronym}: new submission during the run", file=sys.stderr)
+                        s.get("version"), str(ok).lower(), detail, size, sha256,
+                        str(not reason).lower(), reason])
 
     versions = {p: importlib.metadata.version(p) for p in ("requests", "rdflib")}
-    (RESULTS_DIR / "environment.txt").write_text(
+    ENVIRONMENT_FILE.write_text(
         f"started: {started}\nfinished: {now()}\n"
-        f"AgroPortal API: {API_URL}\nO'FAIRe service: {OFAIRE_URL}\n"
-        f"ontology list: {CSV_FILE.name}\n"
-        f"ontologies: {len(submissions)}, with a resolvable version IRI: {len(resolvable)}, "
-        f"with O'FAIRe results: {len(downloads)}\n"
+        f"AgroPortal API: {API_URL}\n"
+        f"ontologies: {len(submissions)}, selected: {selected}\n"
+        f"maximum size: {MAX_BYTES} bytes\n"
         f"python: {sys.version.split()[0]}, "
         + ", ".join(f"{p} {v}" for p, v in versions.items()) + "\n",
         encoding="utf-8")
-
-    print(f"{len(downloads)} JSON files -> {RESULTS_DIR}/")
-    if failed:
-        print("No O'FAIRe results for:", ", ".join(failed), file=sys.stderr)
+    print(f"\n{selected} ontologies selected -> {CSV_FILE.name}")
 
 
 if __name__ == "__main__":

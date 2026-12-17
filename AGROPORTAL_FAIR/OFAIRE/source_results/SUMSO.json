@@ -117,7 +117,7 @@
                 "void:uriRegexPattern": "http://purl.obolibrary.org/obo/BFO_[0-9]{7}",
                 "omv:acronym": "SUMSO",
                 "vann:preferredNamespaceUri": "http://purl.obolibrary.org/obo/BFO_",
-                "dct:subject": "[]",
+                "dct:subject": "[\"https://data.agroportal.lirmm.fr/categories/AGRI\",\"https://data.agroportal.lirmm.fr/categories/FOOD\",\"https://data.agroportal.lirmm.fr/categories/AGRI-PROD\",\"https://data.agroportal.lirmm.fr/categories/ECOSYS\"]",
                 "dct:coverage": "null",
                 "dct:audience": "null",
                 "foaf:page": "https://air.unimi.it/handle/2434/1161515",
@@ -1021,8 +1021,8 @@
                 "voaf:generalizes": "[]",
                 "door:hasDisparateModelling": "[]",
                 "mod:hierarchyProperty": "http://www.w3.org/2002/07/owl#subClassOf",
-                "owl:priorVersion": "https://agroportal.eu/ontologies/SUMSO/submissions/2",
-                "dct:subject": "[]",
+                "owl:priorVersion": "https://github.com/gioUbbiali/Sustainable-Meat-Systems-Ontology/releases/tag/v1.0.0",
+                "dct:subject": "[\"https://data.agroportal.lirmm.fr/categories/AGRI\",\"https://data.agroportal.lirmm.fr/categories/FOOD\",\"https://data.agroportal.lirmm.fr/categories/AGRI-PROD\",\"https://data.agroportal.lirmm.fr/categories/ECOSYS\"]",
                 "dct:isFormatOf": "null",
                 "schema:workTranslation": "[]",
                 "voaf:usedBy": "[]",
@@ -1307,7 +1307,7 @@
               "explanation": "The ontology provides 2 properties to inform about the actors involved in its development.",
               "properties": {
                 "schema:translator": "[]",
-                "dct:creator": "[{\"creator\":\"https://data.agroportal.eu/users/GioUbbi\",\"agentType\":\"person\",\"acronym\":null,\"created\":\"2025-08-09T00:00:00.000+00:00\",\"identifiers\":[{\"schemaAgency\":\"ORCID\",\"creator\":\"https://data.agroportal.eu/users/asbage\",\"notation\":\"0000-0001-7872-1770\",\"id\":\"https://data.agroportal.eu/Identifiers/ORCID:0000-0001-7872-1770\"}],\"@type\":\"http://xmlns.com/foaf/0.1/Agent\",\"@context\":{\"creator\":{\"@type\":\"@id\",\"@id\":\"http://data.bioontology.org/metadata/User\"},\"@vocab\":\"http://data.bioontology.org/metadata/\",\"agentType\":\"http://data.bioontology.org/metadata/agentType\",\"acronym\":\"http://www.w3.org/2004/02/skos/core#altLabel\",\"identifiers\":\"http://www.w3.org/ns/adms#identifier\",\"created\":\"http://purl.org/dc/terms/created\",\"@language\":\"en\",\"name\":\"http://xmlns.com/foaf/0.1/name\",\"email\":\"http://xmlns.com/foaf/0.1/mbox\",\"homepage\":\"http://xmlns.com/foaf/0.1/homepage\"},\"name\":\"Giorgio A. Ubbiali\",\"links\":{\"ui\":\"https://agroportal.eu/agents/84e033c0-8982-013d-d735-5254006dce65\",\"@context\":{\"ui\":\"http://xmlns.com/foaf/0.1/Agent\"}},\"id\":\"https://data.agroportal.eu/Agents/84e033c0-8982-013d-d735-5254006dce65\",\"@id\":\"https://data.agroportal.eu/Agents/84e033c0-8982-013d-d735-5254006dce65\",\"email\":null,\"homepage\":null}]",
+                "dct:creator": "[{\"creator\":\"https://data.agroportal.eu/users/GioUbbi\",\"agentType\":\"person\",\"acronym\":null,\"created\":\"2025-08-09T00:00:00.000+00:00\",\"identifiers\":[{\"schemaAgency\":\"ORCID\",\"creator\":\"https://data.agroportal.eu/users/asbage\",\"notation\":\"0000-0001-7872-1770\",\"id\":\"https://data.agroportal.eu/Identifiers/ORCID:0000-0001-7872-1770\"}],\"@type\":\"http://xmlns.com/foaf/0.1/Agent\",\"@context\":{\"creator\":{\"@type\":\"@id\",\"@id\":\"http://data.bioontology.org/metadata/User\"},\"@vocab\":\"http://data.bioontology.org/metadata/\",\"agentType\":\"http://data.bioontology.org/metadata/agentType\",\"acronym\":\"http://www.w3.org/2004/02/skos/core#altLabel\",\"identifiers\":\"http://www.w3.org/ns/adms#identifier\",\"created\":\"http://purl.org/dc/terms/created\",\"@language\":\"en\",\"name\":\"http://xmlns.com/foaf/0.1/name\",\"email\":\"http://xmlns.com/foaf/0.1/mbox\",\"homepage\":\"http://xmlns.com/foaf/0.1/homepage\"},\"name\":\"Giorgio A. Ubbiali\",\"links\":{\"ui\":\"https://agroportal.eu/agents/84e033c0-8982-013d-d735-5254006dce65\",\"@context\":{\"ui\":\"http://xmlns.com/foaf/0.1/Agent\"}},\"id\":\"https://data.agroportal.eu/Agents/84e033c0-8982-013d-d735-5254006dce65\",\"@id\":\"https://data.agroportal.eu/Agents/84e033c0-8982-013d-d735-5254006dce65\",\"email\":null,\"homepage\":null},{\"creator\":null,\"agentType\":null,\"acronym\":null,\"created\":null,\"identifiers\":[],\"@type\":\"http://xmlns.com/foaf/0.1/Agent\",\"@context\":{\"creator\":{\"@type\":\"@id\",\"@id\":\"http://data.bioontology.org/metadata/User\"},\"@vocab\":\"http://data.bioontology.org/metadata/\",\"agentType\":\"http://data.bioontology.org/metadata/agentType\",\"acronym\":\"http://www.w3.org/2004/02/skos/core#altLabel\",\"identifiers\":\"http://www.w3.org/ns/adms#identifier\",\"created\":\"http://purl.org/dc/terms/created\",\"@language\":\"en\",\"name\":\"http://xmlns.com/foaf/0.1/name\",\"email\":\"http://xmlns.com/foaf/0.1/mbox\",\"homepage\":\"http://xmlns.com/foaf/0.1/homepage\"},\"name\":null,\"links\":{\"ui\":\"https://agroportal.eu/agents/0bbdbff0-576e-013e-1bf0-5254006dce65\",\"@context\":{\"ui\":\"http://xmlns.com/foaf/0.1/Agent\"}},\"id\":\"https://data.agroportal.eu/Agents/0bbdbff0-576e-013e-1bf0-5254006dce65\",\"@id\":\"https://data.agroportal.eu/Agents/0bbdbff0-576e-013e-1bf0-5254006dce65\",\"email\":null,\"homepage\":null}]",
                 "dct:contributor": "[{\"creator\":\"https://data.agroportal.eu/users/jonquet\",\"agentType\":\"person\",\"acronym\":null,\"created\":\"2023-01-19T16:49:56.000+01:00\",\"identifiers\":[],\"@type\":\"http://xmlns.com/foaf/0.1/Agent\",\"@context\":{\"creator\":{\"@type\":\"@id\",\"@id\":\"http://data.bioontology.org/metadata/User\"},\"@vocab\":\"http://data.bioontology.org/metadata/\",\"agentType\":\"http://data.bioontology.org/metadata/agentType\",\"acronym\":\"http://www.w3.org/2004/02/skos/core#altLabel\",\"identifiers\":\"http://www.w3.org/ns/adms#identifier\",\"created\":\"http://purl.org/dc/terms/created\",\"@language\":\"en\",\"name\":\"http://xmlns.com/foaf/0.1/name\",\"email\":\"http://xmlns.com/foaf/0.1/mbox\",\"homepage\":\"http://xmlns.com/foaf/0.1/homepage\"},\"name\":\"Matthew Lange\",\"links\":{\"ui\":\"https://agroportal.eu/agents/2e56c5d0-7b6f-013c-7bb9-5254006dce65\",\"@context\":{\"ui\":\"http://xmlns.com/foaf/0.1/Agent\"}},\"id\":\"https://data.agroportal.eu/Agents/2e56c5d0-7b6f-013c-7bb9-5254006dce65\",\"@id\":\"https://data.agroportal.eu/Agents/2e56c5d0-7b6f-013c-7bb9-5254006dce65\",\"email\":null,\"homepage\":null},{\"creator\":\"https://data.agroportal.eu/users/GioUbbi\",\"agentType\":\"person\",\"acronym\":null,\"created\":\"2025-08-09T00:00:00.000+00:00\",\"identifiers\":[{\"schemaAgency\":\"ORCID\",\"creator\":\"https://data.agroportal.eu/users/GioUbbi\",\"notation\":\"0000-0002-2239-1482\",\"id\":\"https://data.agroportal.eu/Identifiers/ORCID:0000-0002-2239-1482\"}],\"@type\":\"http://xmlns.com/foaf/0.1/Agent\",\"@context\":{\"creator\":{\"@type\":\"@id\",\"@id\":\"http://data.bioontology.org/metadata/User\"},\"@vocab\":\"http://data.bioontology.org/metadata/\",\"agentType\":\"http://data.bioontology.org/metadata/agentType\",\"acronym\":\"http://www.w3.org/2004/02/skos/core#altLabel\",\"identifiers\":\"http://www.w3.org/ns/adms#identifier\",\"created\":\"http://purl.org/dc/terms/created\",\"@language\":\"en\",\"name\":\"http://xmlns.com/foaf/0.1/name\",\"email\":\"http://xmlns.com/foaf/0.1/mbox\",\"homepage\":\"http://xmlns.com/foaf/0.1/homepage\"},\"name\":\"Andrea Borghini\",\"links\":{\"ui\":\"https://agroportal.eu/agents/65c4e440-898a-013d-38f9-5254006dce65\",\"@context\":{\"ui\":\"http://xmlns.com/foaf/0.1/Agent\"}},\"id\":\"https://data.agroportal.eu/Agents/65c4e440-898a-013d-38f9-5254006dce65\",\"@id\":\"https://data.agroportal.eu/Agents/65c4e440-898a-013d-38f9-5254006dce65\",\"email\":null,\"homepage\":null}]",
                 "pav:curatedBy": "[]"
               },
@@ -1399,7 +1399,7 @@
               "explanation": "The ontology provides 2 or more properties to inform about versioning.",
               "properties": {
                 "dct:hasVersion": "https://data.agroportal.eu/ontologies/SUMSO/submissions",
-                "owl:priorVersion": "https://agroportal.eu/ontologies/SUMSO/submissions/2",
+                "owl:priorVersion": "https://github.com/gioUbbiali/Sustainable-Meat-Systems-Ontology/releases/tag/v1.0.0",
                 "owl:versionInfo": "2025-06-13"
               },
               "maxCredits": 4.0,
@@ -1595,13 +1595,13 @@
       "score": 294.5,
       "normalizedScore": 61,
       "maxCredits": 478.0,
-      "executionTime": 1408
+      "executionTime": 1449
     }
   },
   "status": {
     "request": "http://services.agroportal.eu:80/fairness-assessment//?portal=agroportal&ontologies=SUMSO",
     "success": true,
-    "executionTime": 189,
+    "executionTime": 257,
     "endpoint": "https://data.agroportal.eu",
     "useCache": true
   }

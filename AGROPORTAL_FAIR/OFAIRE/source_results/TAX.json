@@ -1595,13 +1595,13 @@
       "score": 268.5,
       "normalizedScore": 56,
       "maxCredits": 478.0,
-      "executionTime": 1233
+      "executionTime": 1374
     }
   },
   "status": {
     "request": "http://services.agroportal.eu:80/fairness-assessment//?portal=agroportal&ontologies=TAX",
     "success": true,
-    "executionTime": 206,
+    "executionTime": 208,
     "endpoint": "https://data.agroportal.eu",
     "useCache": true
   }

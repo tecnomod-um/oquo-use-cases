@@ -1595,13 +1595,13 @@
       "score": 295.44,
       "normalizedScore": 61,
       "maxCredits": 478.0,
-      "executionTime": 2852
+      "executionTime": 2932
     }
   },
   "status": {
     "request": "http://services.agroportal.eu:80/fairness-assessment//?portal=agroportal&ontologies=CEON",
     "success": true,
-    "executionTime": 216,
+    "executionTime": 204,
     "endpoint": "https://data.agroportal.eu",
     "useCache": true
   }

@@ -117,7 +117,7 @@
                 "void:uriRegexPattern": "http://purl.obolibrary.org/obo/VT_[0-9]{7}",
                 "omv:acronym": "VT",
                 "vann:preferredNamespaceUri": "http://purl.obolibrary.org/obo/VT_",
-                "dct:subject": "[]",
+                "dct:subject": "[\"https://data.agroportal.eu/categories/ANIMAL\"]",
                 "dct:coverage": "null",
                 "dct:audience": "null",
                 "foaf:page": "https://github.com/AnimalGenome/vertebrate-trait-ontology",
@@ -184,7 +184,7 @@
               "properties": {
                 "omv:numberOfClasses": "3920",
                 "omv:numberOfProperties": "2",
-                "vann:preferredNamespacePrefix": "vt",
+                "vann:preferredNamespacePrefix": "Trait.ontology",
                 "mod:metrics": "https://data.agroportal.eu/ontologies/VT/metrics",
                 "omv:numberOfAxioms": "null",
                 "omv:numberOfIndividuals": "0"
@@ -1022,7 +1022,7 @@
                 "door:hasDisparateModelling": "[]",
                 "mod:hierarchyProperty": "http://www.w3.org/2002/07/owl#subClassOf",
                 "owl:priorVersion": "https://data.agroportal.eu/ontologies/VT/submissions/75",
-                "dct:subject": "[]",
+                "dct:subject": "[\"https://data.agroportal.eu/categories/ANIMAL\"]",
                 "dct:isFormatOf": "http://purl.obolibrary.org/obo/vt.obo",
                 "schema:workTranslation": "[]",
                 "voaf:usedBy": "[]",
@@ -1595,13 +1595,13 @@
       "score": 340.44,
       "normalizedScore": 71,
       "maxCredits": 478.0,
-      "executionTime": 1189
+      "executionTime": 1242
     }
   },
   "status": {
     "request": "http://services.agroportal.eu:80/fairness-assessment//?portal=agroportal&ontologies=VT",
     "success": true,
-    "executionTime": 184,
+    "executionTime": 188,
     "endpoint": "https://data.agroportal.eu",
     "useCache": true
   }

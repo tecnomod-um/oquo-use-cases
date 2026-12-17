@@ -1593,13 +1593,13 @@
             "score": 253.0,
             "normalizedScore": 52,
             "maxCredits": 478.0,
-            "executionTime": 3413
+            "executionTime": 4412
         }
     },
     "status": {
         "request": "http://localhost:9393/?ontologies=OQUO-CORE&sync",
         "success": true,
-        "executionTime": 4132,
+        "executionTime": 5416,
         "endpoint": "http://api:9393",
         "useCache": false
     }

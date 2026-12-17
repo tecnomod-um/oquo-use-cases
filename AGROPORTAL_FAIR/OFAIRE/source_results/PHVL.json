@@ -132,9 +132,9 @@
                 "doap:mailing-list": "null",
                 "dct:description": "PHVL is an application ontology that maps the class labels of 25 public plant disease, pest and weed image datasets (PlantVillage, PlantDoc, PlantWild, PlantSeg, Deep-Plant-Disease, IP102, DeepWeeds and others) to 725 host?condition concepts over 70 hosts. Hosts and 368 causal agents are NCBI Taxonomy taxa, linked to EPPO codes, AGROVOC and Wikidata; diseases are linked to the Plant Stress Ontology when an equivalent term exists (77 concepts), and the organ named in a label is a Plant Ontology term. Each concept records the relation type (exact, generic, symptom, abiotic, deficiency, multiple, healthy), a parent (generic ? specific; severity grade ? base condition), what the images show (symptom, organism, healthy plant), curation confidence and an implausibility flag. Original dataset labels are hidden labels. Curation was assisted by large language models and checked against NCBI Taxonomy; low-confidence concepts are flagged. Companion data (per-image manifest of 1.25 million images with copy groups): https://doi.org/10.5281/zenodo.23893673., Host-condition concepts that map the class labels of public plant disease, pest and weed image datasets to a common vocabulary, with links to NCBI Taxonomy, EPPO, AGROVOC, Wikidata, the Plant Ontology and the Plant Stress Ontology.",
                 "omv:resourceLocator": "null",
-                "omv:keywords": "[\"plant pests\",\"plant disease\",\"weeds\",\"dataset harmonisation\",\"host-pathogen\",\"image datasets\",\"vision-language models\"]",
+                "omv:keywords": "[\"weeds\",\"plant pests\",\"plant disease\",\"dataset harmonisation\",\"host-pathogen\",\"image datasets\",\"vision-language models\"]",
                 "dct:title": "Plant Health Vision-Language ontology",
-                "dct:publisher": "[]",
+                "dct:publisher": "[{\"creator\":\"https://data.agroportal.eu/users/siriani\",\"agentType\":\"person\",\"acronym\":null,\"created\":\"2026-12-16T05:55:11.000+00:00\",\"identifiers\":[],\"@type\":\"http://xmlns.com/foaf/0.1/Agent\",\"@context\":{\"creator\":{\"@type\":\"@id\",\"@id\":\"http://data.bioontology.org/metadata/User\"},\"@vocab\":\"http://data.bioontology.org/metadata/\",\"agentType\":\"http://data.bioontology.org/metadata/agentType\",\"acronym\":\"http://www.w3.org/2004/02/skos/core#altLabel\",\"identifiers\":\"http://www.w3.org/ns/adms#identifier\",\"created\":\"http://purl.org/dc/terms/created\",\"@language\":\"en\",\"name\":\"http://xmlns.com/foaf/0.1/name\",\"email\":\"http://xmlns.com/foaf/0.1/mbox\",\"homepage\":\"http://xmlns.com/foaf/0.1/homepage\"},\"name\":null,\"links\":{\"ui\":\"https://agroportal.eu/agents/2e49d900-db43-013f-3afd-005056a4d287\",\"@context\":{\"ui\":\"http://xmlns.com/foaf/0.1/Agent\"}},\"id\":\"https://data.agroportal.eu/Agents/2e49d900-db43-013f-3afd-005056a4d287\",\"@id\":\"https://data.agroportal.eu/Agents/2e49d900-db43-013f-3afd-005056a4d287\",\"email\":null,\"homepage\":null}]",
                 "doap:repository": "null"
               },
               "maxCredits": 16.0,
@@ -1485,10 +1485,10 @@
             },
             "R1.2Q8": {
               "question": "Does an ontology inform about its funding organization?",
-              "score": 0.0,
-              "explanation": "The ontology does not inform about its funding organization.",
+              "score": 2.0,
+              "explanation": "The ontology informs about its funding organization.",
               "properties": {
-                "foaf:fundedBy": "[]"
+                "foaf:fundedBy": "[{\"creator\":\"https://data.agroportal.eu/users/siriani\",\"agentType\":\"person\",\"acronym\":null,\"created\":\"2026-12-16T05:55:12.000+00:00\",\"identifiers\":[],\"@type\":\"http://xmlns.com/foaf/0.1/Agent\",\"@context\":{\"creator\":{\"@type\":\"@id\",\"@id\":\"http://data.bioontology.org/metadata/User\"},\"@vocab\":\"http://data.bioontology.org/metadata/\",\"agentType\":\"http://data.bioontology.org/metadata/agentType\",\"acronym\":\"http://www.w3.org/2004/02/skos/core#altLabel\",\"identifiers\":\"http://www.w3.org/ns/adms#identifier\",\"created\":\"http://purl.org/dc/terms/created\",\"@language\":\"en\",\"name\":\"http://xmlns.com/foaf/0.1/name\",\"email\":\"http://xmlns.com/foaf/0.1/mbox\",\"homepage\":\"http://xmlns.com/foaf/0.1/homepage\"},\"name\":\"https://ror.org/02ddkpn78\",\"links\":{\"ui\":\"https://agroportal.eu/agents/2e8127a0-db43-013f-3afd-005056a4d287\",\"@context\":{\"ui\":\"http://xmlns.com/foaf/0.1/Agent\"}},\"id\":\"https://data.agroportal.eu/Agents/2e8127a0-db43-013f-3afd-005056a4d287\",\"@id\":\"https://data.agroportal.eu/Agents/2e8127a0-db43-013f-3afd-005056a4d287\",\"email\":null,\"homepage\":null}]"
               },
               "maxCredits": 2.0,
               "points": [
@@ -1503,8 +1503,8 @@
               ]
             }
           },
-          "score": 19.0,
-          "normalizedScore": 50,
+          "score": 21.0,
+          "normalizedScore": 55,
           "maxCredits": 38.0,
           "portalMaxCredits": 36.0
         },
@@ -1587,21 +1587,21 @@
           "maxCredits": 36.0,
           "portalMaxCredits": 36.0
         },
-        "score": 66.0,
-        "normalizedScore": 46,
+        "score": 68.0,
+        "normalizedScore": 47,
         "maxCredits": 143.0,
         "portalMaxCredits": 114.0
       },
-      "score": 325.0,
-      "normalizedScore": 67,
+      "score": 327.0,
+      "normalizedScore": 68,
       "maxCredits": 478.0,
-      "executionTime": 1521
+      "executionTime": 1465
     }
   },
   "status": {
     "request": "http://services.agroportal.eu:80/fairness-assessment//?portal=agroportal&ontologies=PHVL",
     "success": true,
-    "executionTime": 180,
+    "executionTime": 224,
     "endpoint": "https://data.agroportal.eu",
     "useCache": true
   }

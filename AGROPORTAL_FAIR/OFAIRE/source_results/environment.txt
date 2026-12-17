@@ -1,7 +1,5 @@
-started: 2026-12-16T15:45:10+00:00
-finished: 2026-12-16T15:50:06+00:00
-AgroPortal API: https://data.agroportal.eu/submissions
-O'FAIRe service: https://services.agroportal.eu/ofaire/
-ontology list: agroportal_iris_20261216.csv
-ontologies: 266, with a resolvable version IRI: 32, with O'FAIRe results: 32
-python: 3.12.3, requests 2.34.2, rdflib 7.6.0
+date: 2026-12-17T11:08:47Z
+ontology list: agroportal_iris_20261217.csv (sha256 b8b4cd2e4c99457ff2d51fb7268652c31caced0651f9e50c9c8fdf25057a9d76)
+ontologies selected: 26
+O'FAIRe service: https://services.agroportal.eu/ofaire/ (portal=agroportal)
+O'FAIRe version: not reported by AgroPortal

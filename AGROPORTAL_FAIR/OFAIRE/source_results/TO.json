@@ -134,7 +134,7 @@
                 "omv:resourceLocator": "http://purl.obolibrary.org/obo/to.owl",
                 "omv:keywords": "[\"phenotypic traits of plants \"]",
                 "dct:title": "Plant Trait Ontology",
-                "dct:publisher": "[{\"creator\":\"https://data.agroportal.eu/users/jonquet\",\"agentType\":\"organization\",\"acronym\":\"OSU\",\"created\":\"2015-06-23T22:00:50.000+02:00\",\"identifiers\":[{\"schemaAgency\":\"ROR\",\"creator\":\"https://data.agroportal.eu/users/jonquet\",\"notation\":\"00ysfqy60\",\"id\":\"https://data.agroportal.eu/Identifiers/ROR:00ysfqy60\"}],\"@type\":\"http://xmlns.com/foaf/0.1/Agent\",\"@context\":{\"creator\":{\"@type\":\"@id\",\"@id\":\"http://data.bioontology.org/metadata/User\"},\"@vocab\":\"http://data.bioontology.org/metadata/\",\"agentType\":\"http://data.bioontology.org/metadata/agentType\",\"acronym\":\"http://www.w3.org/2004/02/skos/core#altLabel\",\"identifiers\":\"http://www.w3.org/ns/adms#identifier\",\"created\":\"http://purl.org/dc/terms/created\",\"@language\":\"en\",\"name\":\"http://xmlns.com/foaf/0.1/name\",\"email\":\"http://xmlns.com/foaf/0.1/mbox\",\"homepage\":\"http://xmlns.com/foaf/0.1/homepage\"},\"name\":\"Oregon State University\",\"links\":{\"ui\":\"https://agroportal.eu/agents/180766e0-ffd1-013c-6e23-5254006dce65\",\"@context\":{\"ui\":\"http://xmlns.com/foaf/0.1/Agent\"}},\"id\":\"https://data.agroportal.eu/Agents/180766e0-ffd1-013c-6e23-5254006dce65\",\"@id\":\"https://data.agroportal.eu/Agents/180766e0-ffd1-013c-6e23-5254006dce65\",\"email\":null,\"homepage\":\"http://oregonstate.edu/\"},{\"creator\":\"https://data.agroportal.eu/users/jonquet\",\"agentType\":\"organization\",\"acronym\":\"PLANTEOME\",\"created\":\"2015-06-23T22:00:50.000+02:00\",\"identifiers\":[],\"@type\":\"http://xmlns.com/foaf/0.1/Agent\",\"@context\":{\"creator\":{\"@type\":\"@id\",\"@id\":\"http://data.bioontology.org/metadata/User\"},\"@vocab\":\"http://data.bioontology.org/metadata/\",\"agentType\":\"http://data.bioontology.org/metadata/agentType\",\"acronym\":\"http://www.w3.org/2004/02/skos/core#altLabel\",\"identifiers\":\"http://www.w3.org/ns/adms#identifier\",\"created\":\"http://purl.org/dc/terms/created\",\"@language\":\"en\",\"name\":\"http://xmlns.com/foaf/0.1/name\",\"email\":\"http://xmlns.com/foaf/0.1/mbox\",\"homepage\":\"http://xmlns.com/foaf/0.1/homepage\"},\"name\":\"Planteome\",\"links\":{\"ui\":\"https://agroportal.eu/agents/81ad5a30-7b4f-013c-7b33-5254006dce65\",\"@context\":{\"ui\":\"http://xmlns.com/foaf/0.1/Agent\"}},\"id\":\"https://data.agroportal.eu/Agents/81ad5a30-7b4f-013c-7b33-5254006dce65\",\"@id\":\"https://data.agroportal.eu/Agents/81ad5a30-7b4f-013c-7b33-5254006dce65\",\"email\":null,\"homepage\":\"http://www.planteome.org/\"}]",
+                "dct:publisher": "[{\"creator\":\"https://data.agroportal.eu/users/jonquet\",\"agentType\":\"organization\",\"acronym\":\"PLANTEOME\",\"created\":\"2015-06-23T22:00:50.000+02:00\",\"identifiers\":[],\"@type\":\"http://xmlns.com/foaf/0.1/Agent\",\"@context\":{\"creator\":{\"@type\":\"@id\",\"@id\":\"http://data.bioontology.org/metadata/User\"},\"@vocab\":\"http://data.bioontology.org/metadata/\",\"agentType\":\"http://data.bioontology.org/metadata/agentType\",\"acronym\":\"http://www.w3.org/2004/02/skos/core#altLabel\",\"identifiers\":\"http://www.w3.org/ns/adms#identifier\",\"created\":\"http://purl.org/dc/terms/created\",\"@language\":\"en\",\"name\":\"http://xmlns.com/foaf/0.1/name\",\"email\":\"http://xmlns.com/foaf/0.1/mbox\",\"homepage\":\"http://xmlns.com/foaf/0.1/homepage\"},\"name\":\"Planteome\",\"links\":{\"ui\":\"https://agroportal.eu/agents/81ad5a30-7b4f-013c-7b33-5254006dce65\",\"@context\":{\"ui\":\"http://xmlns.com/foaf/0.1/Agent\"}},\"id\":\"https://data.agroportal.eu/Agents/81ad5a30-7b4f-013c-7b33-5254006dce65\",\"@id\":\"https://data.agroportal.eu/Agents/81ad5a30-7b4f-013c-7b33-5254006dce65\",\"email\":null,\"homepage\":\"http://www.planteome.org/\"}]",
                 "doap:repository": "https://github.com/Planteome/plant-trait-ontology"
               },
               "maxCredits": 16.0,
@@ -184,7 +184,7 @@
               "properties": {
                 "omv:numberOfClasses": "5050",
                 "omv:numberOfProperties": "151",
-                "vann:preferredNamespacePrefix": "to",
+                "vann:preferredNamespacePrefix": "plant_trait_ontology",
                 "mod:metrics": "https://data.agroportal.eu/ontologies/TO/metrics",
                 "omv:numberOfAxioms": "null",
                 "omv:numberOfIndividuals": "9"
@@ -850,7 +850,7 @@
               "score": 5.0,
               "explanation": "The ontology imports other vocabularies (independently of their level of FAIRness).",
               "properties": {
-                "owl:imports": "[http://purl.obolibrary.org/obo/po/imports/ncbitaxon_import.owl, http://purl.obolibrary.org/obo/po/imports/ro_import.owl, http://purl.obolibrary.org/obo/to/imports/chebi_import.owl, http://purl.obolibrary.org/obo/to/imports/envo_import.owl, http://purl.obolibrary.org/obo/to/imports/go_import.owl, http://purl.obolibrary.org/obo/to/imports/ncbitaxon_import.owl, http://purl.obolibrary.org/obo/to/imports/pato_import.owl, http://purl.obolibrary.org/obo/to/imports/peco_import.owl, http://purl.obolibrary.org/obo/to/patterns/merge_patterns.owl, https://data.agroportal.eu/ontologies/PO]"
+                "owl:imports": "[http://purl.obolibrary.org/obo/po.owl, http://purl.obolibrary.org/obo/po/imports/ncbitaxon_import.owl, http://purl.obolibrary.org/obo/po/imports/ro_import.owl, http://purl.obolibrary.org/obo/to/imports/chebi_import.owl, http://purl.obolibrary.org/obo/to/imports/envo_import.owl, http://purl.obolibrary.org/obo/to/imports/go_import.owl, http://purl.obolibrary.org/obo/to/imports/ncbitaxon_import.owl, http://purl.obolibrary.org/obo/to/imports/pato_import.owl, http://purl.obolibrary.org/obo/to/imports/peco_import.owl, http://purl.obolibrary.org/obo/to/patterns/merge_patterns.owl, https://data.agroportal.eu/ontologies/PO]"
               },
               "maxCredits": 5.0,
               "points": [
@@ -1007,7 +1007,7 @@
               "explanation": "The ontology provides at least 7 metadata values encoded as URIs.",
               "properties": {
                 "dct:hasPart": "[]",
-                "owl:imports": "[http://purl.obolibrary.org/obo/po/imports/ncbitaxon_import.owl, http://purl.obolibrary.org/obo/po/imports/ro_import.owl, http://purl.obolibrary.org/obo/to/imports/chebi_import.owl, http://purl.obolibrary.org/obo/to/imports/envo_import.owl, http://purl.obolibrary.org/obo/to/imports/go_import.owl, http://purl.obolibrary.org/obo/to/imports/ncbitaxon_import.owl, http://purl.obolibrary.org/obo/to/imports/pato_import.owl, http://purl.obolibrary.org/obo/to/imports/peco_import.owl, http://purl.obolibrary.org/obo/to/patterns/merge_patterns.owl, https://data.agroportal.eu/ontologies/PO]",
+                "owl:imports": "[http://purl.obolibrary.org/obo/po.owl, http://purl.obolibrary.org/obo/po/imports/ncbitaxon_import.owl, http://purl.obolibrary.org/obo/po/imports/ro_import.owl, http://purl.obolibrary.org/obo/to/imports/chebi_import.owl, http://purl.obolibrary.org/obo/to/imports/envo_import.owl, http://purl.obolibrary.org/obo/to/imports/go_import.owl, http://purl.obolibrary.org/obo/to/imports/ncbitaxon_import.owl, http://purl.obolibrary.org/obo/to/imports/pato_import.owl, http://purl.obolibrary.org/obo/to/imports/peco_import.owl, http://purl.obolibrary.org/obo/to/patterns/merge_patterns.owl, https://data.agroportal.eu/ontologies/PO]",
                 "mod:obsoleteProperty": "http://www.w3.org/2002/07/owl#deprecated",
                 "mod:synonymProperty": "http://www.w3.org/2004/02/skos/core#altLabel",
                 "omv:hasOntologySyntax": "http://www.w3.org/ns/formats/RDF_XML",
@@ -1595,13 +1595,13 @@
       "score": 367.33,
       "normalizedScore": 76,
       "maxCredits": 478.0,
-      "executionTime": 1145
+      "executionTime": 1201
     }
   },
   "status": {
     "request": "http://services.agroportal.eu:80/fairness-assessment//?portal=agroportal&ontologies=TO",
     "success": true,
-    "executionTime": 229,
+    "executionTime": 234,
     "endpoint": "https://data.agroportal.eu",
     "useCache": true
   }

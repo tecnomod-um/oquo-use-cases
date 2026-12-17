@@ -1595,13 +1595,13 @@
       "score": 346.44,
       "normalizedScore": 72,
       "maxCredits": 478.0,
-      "executionTime": 1131
+      "executionTime": 1290
     }
   },
   "status": {
     "request": "http://services.agroportal.eu:80/fairness-assessment//?portal=agroportal&ontologies=PATO",
     "success": true,
-    "executionTime": 209,
+    "executionTime": 227,
     "endpoint": "https://data.agroportal.eu",
     "useCache": true
   }

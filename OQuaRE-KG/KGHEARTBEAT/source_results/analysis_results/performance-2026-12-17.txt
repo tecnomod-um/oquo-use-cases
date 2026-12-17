@@ -1,0 +1,52 @@
+Availability | SPARQL endpoint availability check for http://sparql/sparql took 0.0074312686920166016s
+Availability | VoID file availability check for http://sparql/sparql took 0.0002593994140625s
+Extra | Recovery of all triples for http://sparql/sparql took 1.6108598709106445s
+Performance | Total latancy measurement for http://sparql/sparql took 0.011283159255981445s
+Amount of data | Number of triples check for http://sparql/sparql took 0.0024306774139404297s
+Interoperability | New terms check for http://sparql/sparql took 0.9691710472106934s
+Versatility | Languages check for http://sparql/sparql took 0.046408653259277344s
+Interpretability | Number of blank nodes check for http://sparql/sparql took 0.001931905746459961s
+Interpretability | RDF structures check for http://sparql/sparql took 0.0331270694732666s
+Versatility | Serialization formats check for http://sparql/sparql took 0.0035636425018310547s
+Availability | RDF dump link check for http://sparql/sparql took 0.0011749267578125s
+License | MR license check for http://sparql/sparql took 0.0024666786193847656s
+License | HR license check for http://sparql/sparql took 0.03523969650268555s
+Amount of data | Number of property check for http://sparql/sparql took 0.00405430793762207s
+Understandability | Number of label check for http://sparql/sparql took 0.006811857223510742s
+Understandability | URI regex check for http://sparql/sparql took 0.003928661346435547s
+Understandability | Vocabs check for http://sparql/sparql took 0.002649068832397461s
+Verifiability | Authors check for http://sparql/sparql took 0.003397703170776367s
+Verifiability | Publishers check for http://sparql/sparql took 0.0030252933502197266s
+Performance | Throughput check for http://sparql/sparql took 10.008095502853394s
+Amount of data | Check the number of entities for http://sparql/sparql took 2.384185791015625e-05s
+Verifiability | Contribs. check for http://sparql/sparql took 0.0034782886505126953s
+Interlinking | sameAs chians check for http://sparql/sparql took 0.003423929214477539s
+Interlinking | skos check for http://sparql/sparql took 0.004542827606201172s
+Interlinking | skos check for http://sparql/sparql took 0.005383014678955078s
+Timeliness | dataset update frequency check for http://sparql/sparql took 0.005090236663818359s
+Currency | Creation date check for http://sparql/sparql took 0.02473759651184082s
+Currency | Modification date check for http://sparql/sparql took 0.014834880828857422s
+Rep.Conc. | URIs length for http://sparql/sparql took 0.3355574607849121s
+Interoperability | New vocabularies check for http://sparql/sparql took 1.9073486328125e-06s
+Consistency | Deprecated classes/propertiers check for http://sparql/sparql took 0.0020751953125s
+Accuracy | Check Functional Property for http://sparql/sparql took 0.005574941635131836s
+Accuracy | Check Inverse Functional Property for http://sparql/sparql took 0.005594015121459961s
+Accuracy | Check Empty annotation labels for http://sparql/sparql took 0.015195131301879883s
+Accuracy | Check White space in annotation for http://sparql/sparql took 0.002331972122192383s
+Accuracy | Check Datatype consistency for http://sparql/sparql took 0.17699837684631348s
+Consistency | Disjoint class check for http://sparql/sparql took 0.008431196212768555s
+Consistency | Check Misplaced properties for http://sparql/sparql took 0.0041332244873046875s
+Consistency | Misplaced classes for http://sparql/sparql took 0.3811154365539551s
+Consistency | Check Ontology hijacking for http://sparql/sparql took 1.0178353786468506s
+Consistency | Check Invalid usage of undefined classes for http://sparql/sparql took 0.9876065254211426s
+Consistency | Check Invalid usage of undefined properties for http://sparql/sparql took 0.9969403743743896s
+Conciseness | Check Extensional conciseness for http://sparql/sparql took 0.13472390174865723s
+Security | Sign check for http://sparql/sparql took 0.00410151481628418s
+Availability | Check URIs Dereferenciability for http://sparql/sparql took 604.2783713340759s
+Completeness | Calculation of interlinking completeness for http://sparql/sparql took 0.6225121021270752s
+Interoperability | Check the re-using of existing vocabs for http://sparql/sparql took 1.6927719116210938e-05s
+Believability | Calculation of trust value for http://sparql/sparql took 1.52587890625e-05s
+INFO | --- Analysis for http://sparql/sparql took 632.7291555404663s
+
+--- Total time for analysis:632.8623797893524s ---
+--- Total time for analysis:0.17579510549704233 hours ---

@@ -17,14 +17,25 @@
 #
 # The use cases of knowledge graphs (OQuaRE-KG) access the Web and could take long depending on the network.
 #
+# The AgroPortal use cases (AGROPORTAL_FAIR) assess the ontologies selected in the most recent
+# AGROPORTAL_FAIR/agroportal_iris_<date>.csv. The selection is not repeated by default, since it
+# needs an AgroPortal API key and gives a new list; with RUN_SELECTION=1, it is repeated first
+# with AGROPORTAL_FAIR/selectOntologiesFromAgroportal.py (needs AGROPORTAL_API_KEY and the
+# Python packages of AGROPORTAL_FAIR/requirements.txt).
+#
 # Environment variables:
 #   START_SERVICES   1 to start the services before the evaluations (0)
 #   SKIP_VALIDATION  1 not to validate the results with SHACL at the end (0)
+#   RUN_SELECTION    1 to select again the AgroPortal ontologies before their use cases (0)
+#   SKIP_ASSESSMENT  1 to only convert the results already downloaded in the AgroPortal use
+#                    cases, without assessing the ontologies again (0); passed to their
+#                    evaluate.sh scripts, ignored by the other use cases
 set -uo pipefail
 
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 START_SERVICES="${START_SERVICES:-0}"
 SKIP_VALIDATION="${SKIP_VALIDATION:-0}"
+RUN_SELECTION="${RUN_SELECTION:-0}"
 LOG_DIR="$HERE/evaluate_all_logs"
 
 # From the fastest to the slowest
@@ -33,6 +44,8 @@ DEFAULT_USE_CASES=(
   OQuaRE/HURON
   FAIR/FOOPS
   FAIR/OFAIRE
+  AGROPORTAL_FAIR/OFAIRE
+  AGROPORTAL_FAIR/FOOPS
   OQuaRE-KG/OQUARE-KG
   OQuaRE-KG/KGHEARTBEAT
 )
@@ -61,6 +74,24 @@ fi
 mkdir -p "$LOG_DIR"
 declare -A STATUS DURATION
 failed=0
+
+# Selection of the AgroPortal ontologies, only if asked and if an AgroPortal use case is run
+if [ "$RUN_SELECTION" = "1" ] && printf '%s\n' "${USE_CASES[@]}" | grep -q '^AGROPORTAL_FAIR/'; then
+  echo
+  echo "================================================================"
+  echo "[+] Selection of the AgroPortal ontologies ($(date '+%Y-%m-%d %H:%M:%S'))"
+  echo "================================================================"
+  if [ -z "${AGROPORTAL_API_KEY:-}" ]; then
+    echo "[!] RUN_SELECTION=1 needs the AgroPortal API key in AGROPORTAL_API_KEY" >&2
+    exit 1
+  fi
+  (cd "$HERE/AGROPORTAL_FAIR" && python3 selectOntologiesFromAgroportal.py) 2>&1 \
+    | tee "$LOG_DIR/AGROPORTAL_FAIR_selection.log"
+  if [ "${PIPESTATUS[0]}" -ne 0 ]; then
+    echo "[!] The selection of the AgroPortal ontologies failed (see ${LOG_DIR#$HERE/}/AGROPORTAL_FAIR_selection.log)" >&2
+    exit 1
+  fi
+fi
 for folder in "${USE_CASES[@]}"; do
   log="$LOG_DIR/${folder//\//_}.log"
   echo

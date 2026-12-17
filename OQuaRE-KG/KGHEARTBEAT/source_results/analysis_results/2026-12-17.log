@@ -1,0 +1,19 @@
+2026-12-17 11:20:18,856 | INFO | http://sparql/sparql | http://sparql/sparql | Analysis started...
+2026-12-17 11:20:18,856 | INFO | http://sparql/sparql | http://sparql/sparql | SPARQL endpoint link: http://sparql/sparql
+2026-12-17 11:20:19,773 | INFO | http://sparql/sparql | http://sparql/sparql | VoID file link: None
+2026-12-17 11:20:19,774 | INFO | http://sparql/sparql | http://sparql/sparql | SPARQL endpoint availability: True
+2026-12-17 11:20:22,459 | WARNING | http://sparql/sparql | http://sparql/sparql | Licensing | Machine-redeable license | list index out of range
+2026-12-17 11:20:37,534 | WARNING | http://sparql/sparql | http://sparql/sparql | Amount of data | Scope | int() argument must be a string, a bytes-like object or a real number, not 'list'
+2026-12-17 11:20:37,534 | WARNING | http://sparql/sparql | http://sparql/sparql | Amount of data | Scope | Insufficient data
+2026-12-17 11:20:37,534 | WARNING | http://sparql/sparql | http://sparql/sparql | Amount of data | Scope | Insufficient data
+2026-12-17 11:20:37,581 | WARNING | http://sparql/sparql | http://sparql/sparql | Currency | Age of data | list index out of range
+2026-12-17 11:20:37,598 | INFO | http://sparql/sparql | http://sparql/sparql | Calculating the URIs length...
+2026-12-17 11:20:41,570 | INFO | http://sparql/sparql | http://sparql/sparql | Bloom filter parameter: 
+ -Size of bit array: 364492
+ -False positive Probability:0.05
+ -Number of hash functions:4
+2026-12-17 11:20:41,686 | WARNING | http://sparql/sparql | http://sparql/sparql | Conciseness | Intensional conciseness | division by zero
+2026-12-17 11:30:47,318 | WARNING | http://sparql/sparql | http://sparql/sparql | Consistency | Entities as members of disjoint classes | invalid literal for int() with base 10: '-'
+2026-12-17 11:30:47,318 | WARNING | http://sparql/sparql | http://sparql/sparql | Consistency | Entities as members of disjoint classes | invalid literal for int() with base 10: '-'
+2026-12-17 11:30:47,318 | WARNING | http://sparql/sparql | http://sparql/sparql | Consistecy | Use of members of deprecated classes or properties | Insufficient data
+2026-12-17 11:30:47,318 | WARNING | http://sparql/sparql | http://sparql/sparql | Currency | Use of dates as the point in time of the last verification of a statement represented by dcterms:modified | Insufficient data to compute this metric
