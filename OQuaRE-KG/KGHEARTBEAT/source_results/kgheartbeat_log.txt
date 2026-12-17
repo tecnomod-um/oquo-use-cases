@@ -1,14 +1,14 @@
 {'name': [], 'id': [], 'sparql_url': ['http://sparql/sparql']}
 Given data JSON is Valid
-2026-12-17 11:20:18,856 | INFO | http://sparql/sparql | http://sparql/sparql | Analysis started...
-2026-12-17 11:20:18,856 | INFO | http://sparql/sparql | http://sparql/sparql | SPARQL endpoint link: http://sparql/sparql
+2026-12-17 12:21:11,247 | INFO | http://sparql/sparql | http://sparql/sparql | Analysis started...
+2026-12-17 12:21:11,247 | INFO | http://sparql/sparql | http://sparql/sparql | SPARQL endpoint link: http://sparql/sparql
 Doing  checkEndPoint
 Done 
 Failed to connect to DataHub
 Dataset not found on LOD Cloud
 Connection failed
-2026-12-17 11:20:19,773 | INFO | http://sparql/sparql | http://sparql/sparql | VoID file link: None
-2026-12-17 11:20:19,774 | INFO | http://sparql/sparql | http://sparql/sparql | SPARQL endpoint availability: True
+2026-12-17 12:21:12,209 | INFO | http://sparql/sparql | http://sparql/sparql | VoID file link: None
+2026-12-17 12:21:12,210 | INFO | http://sparql/sparql | http://sparql/sparql | SPARQL endpoint availability: True
 Doing  getAllTriplesSPO
 Done 
 Doing  testLatency
@@ -18,7 +18,7 @@ Done
 Doing  getAllTypeO
 Done 
 Doing  searchTermsList
-searchTermsList took 0.96781445s to execute
+searchTermsList took 1.01872618s to execute
 Doing  getLangugeSupported
 Done 
 Doing  numBlankNode
@@ -34,7 +34,7 @@ Doing  checkDataDump
 Done 
 Doing  checkLicenseMR2
 Done 
-2026-12-17 11:20:22,459 | WARNING | http://sparql/sparql | http://sparql/sparql | Licensing | Machine-redeable license | list index out of range
+2026-12-17 12:21:15,088 | WARNING | http://sparql/sparql | http://sparql/sparql | Licensing | Machine-redeable license | list index out of range
 Doing  checkLicenseHR
 Done 
 Doing  numberOfProperty
@@ -17037,909 +17037,95 @@ Doing  TPQuery
 Done 
 Doing  TPQuery
 Done 
-Doing  TPQuery
+Doing  checkEndPoint
 Done 
-Doing  TPQuery
+Doing  checkEndPoint
 Done 
-Doing  TPQuery
+Doing  checkEndPoint
 Done 
-Doing  TPQuery
+Doing  checkEndPoint
 Done 
-Doing  TPQuery
+Doing  checkEndPoint
 Done 
-Doing  TPQuery
+Doing  checkEndPoint
 Done 
-Doing  TPQuery
+Doing  checkEndPoint
 Done 
-Doing  TPQuery
+Doing  checkEndPoint
 Done 
-Doing  TPQuery
+Doing  checkEndPoint
 Done 
-Doing  TPQuery
+Doing  checkEndPoint
 Done 
-Doing  TPQuery
+Doing  checkEndPoint
 Done 
-Doing  TPQuery
+Doing  checkEndPoint
 Done 
-Doing  TPQuery
+Doing  checkEndPoint
 Done 
-Doing  TPQuery
+Doing  checkEndPoint
 Done 
-Doing  TPQuery
+Doing  checkEndPoint
 Done 
-Doing  TPQuery
+Doing  checkEndPoint
 Done 
-Doing  TPQuery
+Doing  checkEndPoint
 Done 
-Doing  TPQuery
+Doing  checkEndPoint
 Done 
-Doing  TPQuery
+Doing  checkEndPoint
 Done 
-Doing  TPQuery
+Doing  checkEndPoint
 Done 
-Doing  TPQuery
+Doing  checkEndPoint
 Done 
-Doing  TPQuery
+Doing  checkEndPoint
 Done 
-Doing  TPQuery
+Doing  checkEndPoint
 Done 
-Doing  TPQuery
+Doing  checkEndPoint
 Done 
-Doing  TPQuery
+Doing  checkEndPoint
 Done 
-Doing  TPQuery
+Doing  checkEndPoint
 Done 
-Doing  TPQuery
+Doing  checkEndPoint
 Done 
-Doing  TPQuery
+Doing  checkEndPoint
 Done 
-Doing  TPQuery
+Doing  checkEndPoint
 Done 
-Doing  TPQuery
+Doing  checkEndPoint
 Done 
-Doing  TPQuery
+Doing  checkEndPoint
 Done 
-Doing  TPQuery
+Doing  checkEndPoint
 Done 
-Doing  TPQuery
+Doing  checkEndPoint
 Done 
-Doing  TPQuery
+Doing  checkEndPoint
 Done 
-Doing  TPQuery
+Doing  checkEndPoint
 Done 
-Doing  TPQuery
+Doing  checkEndPoint
 Done 
-Doing  TPQuery
+Doing  checkEndPoint
 Done 
-Doing  TPQuery
+Doing  checkEndPoint
 Done 
-Doing  TPQuery
+Doing  checkEndPoint
 Done 
-Doing  TPQuery
+Doing  checkEndPoint
 Done 
-Doing  TPQuery
+Doing  checkEndPoint
 Done 
-Doing  TPQuery
+Doing  checkEndPoint
 Done 
-Doing  TPQuery
+Doing  checkEndPoint
 Done 
-Doing  TPQuery
+Doing  checkEndPoint
 Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
-Done 
-Doing  TPQuery
+Doing  checkEndPoint
 Done 
 Doing  checkEndPoint
 Done 
@@ -26052,9 +25238,9 @@ Done
 Doing  checkEndPoint
 Done 
 Doing  getNumEntities
-2026-12-17 11:20:37,534 | WARNING | http://sparql/sparql | http://sparql/sparql | Amount of data | Scope | int() argument must be a string, a bytes-like object or a real number, not 'list'
-2026-12-17 11:20:37,534 | WARNING | http://sparql/sparql | http://sparql/sparql | Amount of data | Scope | Insufficient data
-2026-12-17 11:20:37,534 | WARNING | http://sparql/sparql | http://sparql/sparql | Amount of data | Scope | Insufficient data
+2026-12-17 12:21:30,163 | WARNING | http://sparql/sparql | http://sparql/sparql | Amount of data | Scope | int() argument must be a string, a bytes-like object or a real number, not 'list'
+2026-12-17 12:21:30,163 | WARNING | http://sparql/sparql | http://sparql/sparql | Amount of data | Scope | Insufficient data
+2026-12-17 12:21:30,163 | WARNING | http://sparql/sparql | http://sparql/sparql | Amount of data | Scope | Insufficient data
 Doing  getContributors
 Done 
 Doing  getSameAsChains
@@ -26067,7 +25253,7 @@ Doing  getFrequency
 Done 
 Doing  getCreationDateMin
 Doing  getCreationDate
-2026-12-17 11:20:37,581 | WARNING | http://sparql/sparql | http://sparql/sparql | Currency | Age of data | list index out of range
+2026-12-17 12:21:30,221 | WARNING | http://sparql/sparql | http://sparql/sparql | Currency | Age of data | list index out of range
 Doing  getModificationDateMax
 Done 
 Doing  getModificationDate
@@ -26076,7 +25262,7 @@ Doing  getDateUpdates
 Done 
 Doing  getNumUpdatedData
 Done 
-2026-12-17 11:20:37,598 | INFO | http://sparql/sparql | http://sparql/sparql | Calculating the URIs length...
+2026-12-17 12:21:30,253 | INFO | http://sparql/sparql | http://sparql/sparql | Calculating the URIs length...
 Doing  getAllObject
 Done 
 Doing  getAllPredicate2
@@ -26100,20 +25286,20 @@ Done
 Doing  getAllType
 Done 
 Doing  searchTermsList
-searchTermsList took 0.98690355s to execute
+searchTermsList took 0.99742533s to execute
 Doing  searchTermsList
-searchTermsList took 0.98752431s to execute
+searchTermsList took 1.00246714s to execute
 Doing  getAllPredicate
 Done 
 Doing  searchTermsList
-searchTermsList took 0.98946219s to execute
-2026-12-17 11:20:41,570 | INFO | http://sparql/sparql | http://sparql/sparql | Bloom filter parameter: 
+searchTermsList took 1.01046471s to execute
+2026-12-17 12:21:34,339 | INFO | http://sparql/sparql | http://sparql/sparql | Bloom filter parameter: 
  -Size of bit array: 364492
  -False positive Probability:0.05
  -Number of hash functions:4
 Doing  getAllPropertySP
 Done 
-2026-12-17 11:20:41,686 | WARNING | http://sparql/sparql | http://sparql/sparql | Conciseness | Intensional conciseness | division by zero
+2026-12-17 12:21:34,455 | WARNING | http://sparql/sparql | http://sparql/sparql | Conciseness | Intensional conciseness | division by zero
 Doing  getSign
 Done 
 Doing  getUris
@@ -26125,10 +25311,346 @@ Failed to connect to DataHub
 Failed to connect to DataHub
 Dataset not found on LOD Cloud
 Connection failed
-2026-12-17 11:30:47,318 | WARNING | http://sparql/sparql | http://sparql/sparql | Consistency | Entities as members of disjoint classes | invalid literal for int() with base 10: '-'
-2026-12-17 11:30:47,318 | WARNING | http://sparql/sparql | http://sparql/sparql | Consistency | Entities as members of disjoint classes | invalid literal for int() with base 10: '-'
-2026-12-17 11:30:47,318 | WARNING | http://sparql/sparql | http://sparql/sparql | Consistecy | Use of members of deprecated classes or properties | Insufficient data
-2026-12-17 11:30:47,318 | WARNING | http://sparql/sparql | http://sparql/sparql | Currency | Use of dates as the point in time of the last verification of a statement represented by dcterms:modified | Insufficient data to compute this metric
+2026-12-17 12:30:45,064 | WARNING | http://sparql/sparql | http://sparql/sparql | Consistency | Entities as members of disjoint classes | invalid literal for int() with base 10: '-'
+2026-12-17 12:30:45,064 | WARNING | http://sparql/sparql | http://sparql/sparql | Consistency | Entities as members of disjoint classes | invalid literal for int() with base 10: '-'
+2026-12-17 12:30:45,064 | WARNING | http://sparql/sparql | http://sparql/sparql | Consistecy | Use of members of deprecated classes or properties | Insufficient data
+2026-12-17 12:30:45,064 | WARNING | http://sparql/sparql | http://sparql/sparql | Currency | Use of dates as the point in time of the last verification of a statement represented by dcterms:modified | Insufficient data to compute this metric
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
+Doing  TPQuery
+Done 
 Doing  TPQuery
 Done 
 Doing  TPQuery

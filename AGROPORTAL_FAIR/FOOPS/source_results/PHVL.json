@@ -23,7 +23,7 @@
     "category_id": "Findable",
     "status": "ok",
     "title": "Ontology URI is resolvable",
-    "explanation": "Ontology URL is resolvable in application/ld+json",
+    "explanation": "Ontology URL is resolvable in application/rdf+xml",
     "abbreviation": "URI1",
     "description": "\u003cp\u003eThis test verifies if the ontology URI that was found within the ontology document is resolvable. \nNote that the ontology URI found in the ontology may be different from the URI used in the assessment.\nThe test will pass if the vocabulary is resolvable in any of the following RDF serializations: RDF/XML, TTL, N-Triples, JSON-LD. The test will fail if no known RDF serialization is returned, or the serialization returned is not among one of the aforementioned. \u003c/p\u003e",
     "total_passed_tests": 1,

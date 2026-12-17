@@ -1601,7 +1601,7 @@
   "status": {
     "request": "http://services.agroportal.eu:80/fairness-assessment//?portal=agroportal&ontologies=SAREF4ENVI",
     "success": true,
-    "executionTime": 208,
+    "executionTime": 309,
     "endpoint": "https://data.agroportal.eu",
     "useCache": true
   }

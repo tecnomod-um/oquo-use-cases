@@ -32,7 +32,7 @@ MODULE_IRI="https://purl.org/oquo-huron"
 ONTOLOGY_IRI="${1:-https://purl.org/oquo-core/v2.2.2}"
 HURON_JAR="${HURON_JAR:-$HERE/huron-0.0.15.jar}"
 HURON_MEMORY="${HURON_MEMORY:-8g}"
-JAVA_IMAGE="${JAVA_IMAGE:-eclipse-temurin:17-jre}"
+JAVA_IMAGE="${JAVA_IMAGE:-eclipse-temurin:17-jre@sha256:7b3f930567d8ba7b2abb76dda6a57a4ee8d626e561358e59913dd10a86284acf}"
 
 # Port of oquo-instance-creator-endpoint (services/.env), 8000 by default
 INSTANCE_CREATOR_PORT="$(grep -E '^OQUO_INSTANCE_CREATOR_PORT=' "$SERVICES/.env" 2>/dev/null | cut -d= -f2 || true)"

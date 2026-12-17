@@ -8,8 +8,8 @@
 # The build context is ontoportal_docker/config/fairness (set by start.sh), which
 # provides entrypoint.sh and fairness-cache.
 
-ARG MAVEN_IMAGE=maven:3.9-eclipse-temurin-11
-ARG TOMCAT_IMAGE=tomcat:9.0-jre11-temurin
+ARG MAVEN_IMAGE=maven:3.9-eclipse-temurin-11@sha256:7bb84a451705605a47d24eb844d4d9ab03e33e131a507db76aafe25db3907f64
+ARG TOMCAT_IMAGE=tomcat:9.0-jre11-temurin@sha256:36b59191ac205cb6b3ac6103c211c13f356b5a86ee789311ad7133edc2eba4a3
 
 FROM ${MAVEN_IMAGE} AS build
 

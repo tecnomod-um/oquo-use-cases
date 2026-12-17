@@ -1601,7 +1601,7 @@
   "status": {
     "request": "http://services.agroportal.eu:80/fairness-assessment//?portal=agroportal&ontologies=BFO",
     "success": true,
-    "executionTime": 197,
+    "executionTime": 242,
     "endpoint": "https://data.agroportal.eu",
     "useCache": true
   }

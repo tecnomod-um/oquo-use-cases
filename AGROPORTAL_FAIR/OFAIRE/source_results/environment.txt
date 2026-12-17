@@ -1,4 +1,4 @@
-date: 2026-12-17T11:08:47Z
+date: 2026-12-17T12:10:15Z
 ontology list: agroportal_iris_20261217.csv (sha256 b8b4cd2e4c99457ff2d51fb7268652c31caced0651f9e50c9c8fdf25057a9d76)
 ontologies selected: 26
 O'FAIRe service: https://services.agroportal.eu/ofaire/ (portal=agroportal)

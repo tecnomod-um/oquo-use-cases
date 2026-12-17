@@ -30,7 +30,7 @@
 #                  of OQuaRE-KG (monarch-pheno)
 #   GRAPH_FORMAT   extension of the downloaded file, from which OQuaRE-KG guesses the RDF
 #                  syntax (ttl)
-#   PYTHON_IMAGE   Docker image in which OQuaRE-KG is run (python:3.12-slim)
+#   PYTHON_IMAGE   Docker image in which OQuaRE-KG is run (python:3.12-slim, fixed by its digest)
 #
 # Outputs:
 #   source_results/oquareKG_results.csv   values of the OQuaRE-KG metrics, as generated
@@ -52,7 +52,7 @@ GRAPH_IRI="${1:-https://purl.org/oquo-oquarekg/graphs/monarch-pheno/v1.0.0}"
 DOMAIN_URI="${DOMAIN_URI:-https://monarchinitiative.org/}"
 GRAPH_NAME="${GRAPH_NAME:-monarch-pheno}"
 GRAPH_FORMAT="${GRAPH_FORMAT:-ttl}"
-PYTHON_IMAGE="${PYTHON_IMAGE:-python:3.12-slim}"
+PYTHON_IMAGE="${PYTHON_IMAGE:-python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016}"
 REQUIREMENTS="$HERE/requirements.txt"
 
 SOURCE_RESULTS="$HERE/source_results"

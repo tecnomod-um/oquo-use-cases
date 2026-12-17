@@ -1,4 +1,4 @@
-date: 2026-12-17T11:12:15Z
+date: 2026-12-17T12:13:07Z
 ontology list: agroportal_iris_20261217.csv (sha256 b8b4cd2e4c99457ff2d51fb7268652c31caced0651f9e50c9c8fdf25057a9d76)
 FOOPS! results: 26 ontologies converted; sha256 of all the result files:
   2d17331fe6d4bcad0ac15c18b9bdde98576e28d627f4d5e02406ab74a454dbf9  AGRO.json
@@ -12,7 +12,7 @@ FOOPS! results: 26 ontologies converted; sha256 of all the result files:
   268e88e5a698028384d1f2ca083f6f950162a03ef9825ec475af267a7281a392  MOD.json
   7e21ec5efdded00fa7c36ecd4e9b11941d4dc18be54a91f260d9007085fe0f9c  PATO.json
   dad26ee40820a8c68ac604a706c09a5e962f438a575be542dd8f32fc114da14b  PCO.json
-  48470627a77024a782f59b775046fbb9c5f0e69bd1a50da6a6b97bd88c879830  PHVL.json
+  3a2546833422e1e58bddb4b6bb61e2b5558ce35dde5395cea589d9421e909ae2  PHVL.json
   088a56afd29cf11aa6317c3bbeb9eb53256535b138c65fa73ce0d0a4f9cdd704  PO.json
   42d82b115f4ac55120bedde19428cdbc8aafc9c973d706c1cefa3d713a93c2ff  PSO.json
   f69fcc315fbb3713e577bbce7ab904619e8f6bd85fa52bdfdd0e28053cf53e76  RO.json
@@ -29,13 +29,13 @@ FOOPS! results: 26 ontologies converted; sha256 of all the result files:
   b4eac03e7dc6cfc776c3265e74503a4cf47fdbc1faa94d4924ce9b68a13f8a70  VT.json
 images:
   agroportal/fairness:oquo-24def6b -> built locally
-  agroportal/ncbo_cron:master -> agroportal/ncbo_cron@sha256:c4ea7794b2b7316c7fefbf40891b7fc94661f5c916e817157e3505a93f4344c3
-  agroportal/ontologies_api:master -> agroportal/ontologies_api@sha256:03d58696a84584c16caacbdbfd96eb40055e17222df809f31643bfaf5beff9fd
-  nginx:1.27-alpine -> nginx@sha256:65645c7bb6a0661892a8b03b89d0743208a18dd2f3f17a54ef4b76fb8e2f2a10
-  ontoportal/mgrep-ncbo:0.1 -> ontoportal/mgrep-ncbo@sha256:c5499148deff2a1c548fb19247e3d60f7e1f17ebb60f1e4035c25cba56d1a5a2
-  redis -> redis@sha256:e490f9a6ba3361161b216cfd6f2fc4126c6e41d63b4c3611fb36dd3f14757030
+  agroportal/ncbo_cron:master@sha256:c4ea7794b2b7316c7fefbf40891b7fc94661f5c916e817157e3505a93f4344c3 -> agroportal/ncbo_cron@sha256:c4ea7794b2b7316c7fefbf40891b7fc94661f5c916e817157e3505a93f4344c3
+  agroportal/ontologies_api:master@sha256:03d58696a84584c16caacbdbfd96eb40055e17222df809f31643bfaf5beff9fd -> agroportal/ontologies_api@sha256:03d58696a84584c16caacbdbfd96eb40055e17222df809f31643bfaf5beff9fd
+  nginx:1.27-alpine@sha256:65645c7bb6a0661892a8b03b89d0743208a18dd2f3f17a54ef4b76fb8e2f2a10 -> nginx@sha256:65645c7bb6a0661892a8b03b89d0743208a18dd2f3f17a54ef4b76fb8e2f2a10
+  ontoportal/mgrep-ncbo:0.1@sha256:c5499148deff2a1c548fb19247e3d60f7e1f17ebb60f1e4035c25cba56d1a5a2 -> ontoportal/mgrep-ncbo@sha256:c5499148deff2a1c548fb19247e3d60f7e1f17ebb60f1e4035c25cba56d1a5a2
+  redis@sha256:e490f9a6ba3361161b216cfd6f2fc4126c6e41d63b4c3611fb36dd3f14757030 -> redis@sha256:e490f9a6ba3361161b216cfd6f2fc4126c6e41d63b4c3611fb36dd3f14757030
   services-foops -> built locally
   services-oquo-instance-creator -> built locally
   services-to-oquo-converter -> built locally
-  solr:8 -> solr@sha256:122a041ef84b9567336ebfd7769512fc21a476cee740ce7b06c5971fd7055710
-  tenforce/virtuoso:virtuoso7.2.5 -> tenforce/virtuoso@sha256:de97286328aa0babb9e06e9626321d91363ba3f260529b9083d1fa02f36ad664
+  solr:8@sha256:122a041ef84b9567336ebfd7769512fc21a476cee740ce7b06c5971fd7055710 -> solr@sha256:122a041ef84b9567336ebfd7769512fc21a476cee740ce7b06c5971fd7055710
+  tenforce/virtuoso:virtuoso7.2.5@sha256:de97286328aa0babb9e06e9626321d91363ba3f260529b9083d1fa02f36ad664 -> tenforce/virtuoso@sha256:de97286328aa0babb9e06e9626321d91363ba3f260529b9083d1fa02f36ad664

@@ -1601,7 +1601,7 @@
   "status": {
     "request": "http://services.agroportal.eu:80/fairness-assessment//?portal=agroportal&ontologies=VT",
     "success": true,
-    "executionTime": 188,
+    "executionTime": 333,
     "endpoint": "https://data.agroportal.eu",
     "useCache": true
   }

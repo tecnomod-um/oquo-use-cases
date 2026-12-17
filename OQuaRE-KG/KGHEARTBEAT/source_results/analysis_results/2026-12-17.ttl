@@ -351,21 +351,21 @@
 <http://example.org/observation/http://sparql/sparql/Extra_MaxTPNoOff_2026-12-17> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/MaxTPNoOff> ;
-    dqv:value 9.56e+02 ;
+    dqv:value 9.43e+02 ;
     prov:generatedAtTime "2026-12-17T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
 <http://example.org/observation/http://sparql/sparql/Extra_MeanTPNoOff_2026-12-17> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/MeanTPNoOff> ;
-    dqv:value 8.945e+02 ;
+    dqv:value 8.493e+02 ;
     prov:generatedAtTime "2026-12-17T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
 <http://example.org/observation/http://sparql/sparql/Extra_MinTPNoOff_2026-12-17> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/MinTPNoOff> ;
-    dqv:value 6.59e+02 ;
+    dqv:value 6.72e+02 ;
     prov:generatedAtTime "2026-12-17T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
@@ -463,7 +463,7 @@
 <http://example.org/observation/http://sparql/sparql/Extra_sdTPNoOff_2026-12-17> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/sdTPNoOff> ;
-    dqv:value 8.459108e+01 ;
+    dqv:value 1.143268e+02 ;
     prov:generatedAtTime "2026-12-17T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
@@ -610,7 +610,7 @@
 <http://example.org/observation/http://sparql/sparql/Performance_25th-percentile-throughput_2026-12-17> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/25th-percentile-throughput> ;
-    dqv:value 8.2725e+02 ;
+    dqv:value 7.9e+02 ;
     prov:generatedAtTime "2026-12-17T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
@@ -624,35 +624,35 @@
 <http://example.org/observation/http://sparql/sparql/Performance_75th-percentile-throughput_2026-12-17> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/75th-percentile-throughput> ;
-    dqv:value 9.6675e+02 ;
+    dqv:value 9.3e+02 ;
     prov:generatedAtTime "2026-12-17T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
 <http://example.org/observation/http://sparql/sparql/Performance_Average-latency_2026-12-17> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Average-latency> ;
-    dqv:value 1e-03 ;
+    dqv:value 2e-03 ;
     prov:generatedAtTime "2026-12-17T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
 <http://example.org/observation/http://sparql/sparql/Performance_Average-throughput_2026-12-17> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Average-throughput> ;
-    dqv:value 8.945e+02 ;
+    dqv:value 8.493e+02 ;
     prov:generatedAtTime "2026-12-17T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
 <http://example.org/observation/http://sparql/sparql/Performance_Maximum-latency_2026-12-17> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Maximum-latency> ;
-    dqv:value 2e-03 ;
+    dqv:value 3e-03 ;
     prov:generatedAtTime "2026-12-17T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
 <http://example.org/observation/http://sparql/sparql/Performance_Maximum-throughput_2026-12-17> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Maximum-throughput> ;
-    dqv:value 9.95e+02 ;
+    dqv:value 9.52e+02 ;
     prov:generatedAtTime "2026-12-17T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
@@ -666,7 +666,7 @@
 <http://example.org/observation/http://sparql/sparql/Performance_Median-throughput_2026-12-17> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Median-throughput> ;
-    dqv:value 9.2e+02 ;
+    dqv:value 9.045e+02 ;
     prov:generatedAtTime "2026-12-17T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
@@ -680,21 +680,21 @@
 <http://example.org/observation/http://sparql/sparql/Performance_Minimum-throughput_2026-12-17> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Minimum-throughput> ;
-    dqv:value 7.23e+02 ;
+    dqv:value 5.98e+02 ;
     prov:generatedAtTime "2026-12-17T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
 <http://example.org/observation/http://sparql/sparql/Performance_Standard-deviation-of-latency_2026-12-17> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Standard-deviation-of-latency> ;
-    dqv:value 0e+00 ;
+    dqv:value 1e-03 ;
     prov:generatedAtTime "2026-12-17T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 
 <http://example.org/observation/http://sparql/sparql/Performance_Standard-deviation-of-throughput_2026-12-17> a dqv:QualityMeasurement ;
     dqv:computedOn <http://example.org/dataset/http://sparql/sparql> ;
     dqv:isMeasurementOf <http://example.org/metric/Standard-deviation-of-throughput> ;
-    dqv:value 8.459108e+01 ;
+    dqv:value 1.143268e+02 ;
     prov:generatedAtTime "2026-12-17T00:00:00+00:00"^^xsd:dateTime ;
     prov:wasAttributedTo <http://example.org/assessment-tool/KGHeartBeat> .
 

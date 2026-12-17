@@ -1601,7 +1601,7 @@
   "status": {
     "request": "http://services.agroportal.eu:80/fairness-assessment//?portal=agroportal&ontologies=SIO",
     "success": true,
-    "executionTime": 195,
+    "executionTime": 273,
     "endpoint": "https://data.agroportal.eu",
     "useCache": true
   }

@@ -1,17 +1,17 @@
-date: 2026-12-17T11:08:31Z
+date: 2026-12-17T12:09:52Z
 ontology: https://purl.org/oquo-core/v2.2.2
 ontology sha256: 48d799dc3c2a85e2990a59fc6dcee3b6ba12892725802f3ab734869663febf17
 ontoportal_docker commit: da4f2a6c9ee3be691d279d34f20088f660775bc8
 O'FAIRe commit: 24def6b4b01fb7690e938adfc8477d6436c3cc1f
 images:
   agroportal/fairness:oquo-24def6b -> built locally
-  agroportal/ncbo_cron:master -> agroportal/ncbo_cron@sha256:c4ea7794b2b7316c7fefbf40891b7fc94661f5c916e817157e3505a93f4344c3
-  agroportal/ontologies_api:master -> agroportal/ontologies_api@sha256:03d58696a84584c16caacbdbfd96eb40055e17222df809f31643bfaf5beff9fd
-  nginx:1.27-alpine -> nginx@sha256:65645c7bb6a0661892a8b03b89d0743208a18dd2f3f17a54ef4b76fb8e2f2a10
-  ontoportal/mgrep-ncbo:0.1 -> ontoportal/mgrep-ncbo@sha256:c5499148deff2a1c548fb19247e3d60f7e1f17ebb60f1e4035c25cba56d1a5a2
-  redis -> redis@sha256:e490f9a6ba3361161b216cfd6f2fc4126c6e41d63b4c3611fb36dd3f14757030
+  agroportal/ncbo_cron:master@sha256:c4ea7794b2b7316c7fefbf40891b7fc94661f5c916e817157e3505a93f4344c3 -> agroportal/ncbo_cron@sha256:c4ea7794b2b7316c7fefbf40891b7fc94661f5c916e817157e3505a93f4344c3
+  agroportal/ontologies_api:master@sha256:03d58696a84584c16caacbdbfd96eb40055e17222df809f31643bfaf5beff9fd -> agroportal/ontologies_api@sha256:03d58696a84584c16caacbdbfd96eb40055e17222df809f31643bfaf5beff9fd
+  nginx:1.27-alpine@sha256:65645c7bb6a0661892a8b03b89d0743208a18dd2f3f17a54ef4b76fb8e2f2a10 -> nginx@sha256:65645c7bb6a0661892a8b03b89d0743208a18dd2f3f17a54ef4b76fb8e2f2a10
+  ontoportal/mgrep-ncbo:0.1@sha256:c5499148deff2a1c548fb19247e3d60f7e1f17ebb60f1e4035c25cba56d1a5a2 -> ontoportal/mgrep-ncbo@sha256:c5499148deff2a1c548fb19247e3d60f7e1f17ebb60f1e4035c25cba56d1a5a2
+  redis@sha256:e490f9a6ba3361161b216cfd6f2fc4126c6e41d63b4c3611fb36dd3f14757030 -> redis@sha256:e490f9a6ba3361161b216cfd6f2fc4126c6e41d63b4c3611fb36dd3f14757030
   services-foops -> built locally
   services-oquo-instance-creator -> built locally
   services-to-oquo-converter -> built locally
-  solr:8 -> solr@sha256:122a041ef84b9567336ebfd7769512fc21a476cee740ce7b06c5971fd7055710
-  tenforce/virtuoso:virtuoso7.2.5 -> tenforce/virtuoso@sha256:de97286328aa0babb9e06e9626321d91363ba3f260529b9083d1fa02f36ad664
+  solr:8@sha256:122a041ef84b9567336ebfd7769512fc21a476cee740ce7b06c5971fd7055710 -> solr@sha256:122a041ef84b9567336ebfd7769512fc21a476cee740ce7b06c5971fd7055710
+  tenforce/virtuoso:virtuoso7.2.5@sha256:de97286328aa0babb9e06e9626321d91363ba3f260529b9083d1fa02f36ad664 -> tenforce/virtuoso@sha256:de97286328aa0babb9e06e9626321d91363ba3f260529b9083d1fa02f36ad664

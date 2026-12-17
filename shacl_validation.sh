@@ -18,7 +18,8 @@
 #   SHAPES           IRI or path of the shapes (by default, those of OQUO version
 #                    v2.2.2 in the oquo repository)
 #   PYSHACL_VERSION  version of pySHACL installed in the container (0.40.2)
-#   PYTHON_IMAGE     Docker image used when pyshacl is not installed (python:3.12-slim)
+#   PYTHON_IMAGE     Docker image used when pyshacl is not installed (python:3.12-slim,
+#                    fixed by its digest)
 #   INFERENCE        inference applied by pySHACL before validating: none (default),
 #                    rdfs, owlrl or both. With inference, the validation of HURON
 #                    takes a few minutes.
@@ -30,7 +31,7 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 SHAPES="${SHAPES:-https://raw.githubusercontent.com/tecnomod-um/oquo/v2.2.2/SHACL/oquo-shapes.ttl}"
 PYSHACL_VERSION="${PYSHACL_VERSION:-0.40.2}"
-PYTHON_IMAGE="${PYTHON_IMAGE:-python:3.12-slim}"
+PYTHON_IMAGE="${PYTHON_IMAGE:-python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016}"
 INFERENCE="${INFERENCE:-none}"
 REPORT="${REPORT:-0}"
 
