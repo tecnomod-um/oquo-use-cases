@@ -1,0 +1,9 @@
+date: 2026-12-22T15:41:49Z
+ontology: http://d3fend.mitre.org/ontologies/d3fend/1.6.0/d3fend.owl
+ontology sha256: b12b73afaff79435a39a292bfb50c7c2236ead5c9ef3357bbbe763865f9d1f19
+HURON: huron-0.0.16.jar
+HURON sha256: fe64846427dc6213fa0aa593206f32e83e89b0c62c7657c3f44130f1db4a59f4
+HURON properties: D3FEND/HURON/huron_properties.json
+HURON properties sha256: 746ef1951b9720547241803845fd8e2b8c2b2748aad66d0932d5f52ce81e3777
+Java: openjdk version "21.0.11" 2026-04-21
+OQUO module: https://purl.org/oquo-huron

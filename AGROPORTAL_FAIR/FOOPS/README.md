@@ -1,10 +1,10 @@
 # FOOPS! assessments of AgroPortal ontologies
 
-Representation as OQUO-compliant RDF of the FAIRness assessments that [FOOPS!](https://w3id.org/foops/) 0.4.0 produces for ontologies of [AgroPortal](https://agroportal.eu/), according to the [FAIR quality model](../../FAIR/README.md#the-fair-quality-model).
+Representation as OQUO-compliant RDF of the FAIRness assessments that [FOOPS!](https://w3id.org/foops/) 0.4.0 produces for ontologies of [AgroPortal](https://agroportal.eu/), according to the [FAIR quality model](../../OQUO_EVALUATION/README.md#the-fair-quality-model).
 
 FOOPS! assesses the same versions of the same ontologies whose assessments by AgroPortal, with its own deployment of O'FAIRe, are represented in [`../OFAIRE`](../OFAIRE/). Since both are identified by the same version IRIs, the results of both tools can be queried and combined ontology by ontology.
 
-The results are described with the same [`oquo-foops`](../../FAIR/FOOPS/oquo_module/oquo-foops.owl) module (`https://purl.org/oquo-foops`) as the [FOOPS! use case of the OQUO core](../../FAIR/FOOPS/), and attributed to the software agent of FOOPS! 0.4.0.
+The results are described with the same [`oquo-foops`](../../modules/oquo-foops.owl) module (`https://purl.org/oquo-foops`) as the [evaluation of the OQUO core with FOOPS!](../../OQUO_EVALUATION/FOOPS/), and attributed to the software agent of FOOPS! 0.4.0.
 
 ## How the assessments are obtained
 
@@ -30,7 +30,7 @@ The 26 selected ontologies were assessed and converted into OQUO-compliant RDF. 
 |---|---|
 | `evaluate.sh` | Script that assesses the selected ontologies with FOOPS! and converts the results into OQUO-compliant RDF. |
 | `source_results/` | FOOPS! results of each ontology as returned by the service (`<acronym>.json`); the time of each assessment, its result, and the size and checksum of the content of the version IRI (`assessments.csv`); and the date, the list of ontologies, the FOOPS! service and the Docker images (`environment.txt`). |
-| `oquo_compliant_results/` | The results as OQUO-compliant RDF, with the `oquo-foops` module and the converted values (`oquo_model.ttl`), and the details of the conversion (`conversion.txt`): date, list of ontologies, result files with their checksums and Docker images. |
+| `oquo_compliant_results/` | The results as OQUO-compliant RDF, with the `oquo-foops` module and the converted values (`oquo_model.ttl.gz`), and the details of the conversion (`conversion.txt`): date, list of ontologies, result files with their checksums and Docker images. |
 
 ## Reproducing the results
 

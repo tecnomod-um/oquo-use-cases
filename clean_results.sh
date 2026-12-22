@@ -4,7 +4,7 @@
 #
 # Usage: ./clean_results.sh [-n] [-y] [use case folder...]
 #   By default, it cleans every use case (*/*/evaluate.sh). To clean only some of them,
-#   give their folders, e.g. ./clean_results.sh FAIR/FOOPS OQuaRE/HURON
+#   give their folders, e.g. ./clean_results.sh OQUO_EVALUATION/FOOPS D3FEND/HURON
 #   -n  only list what would be removed (dry run)
 #   -y  do not ask for confirmation
 #

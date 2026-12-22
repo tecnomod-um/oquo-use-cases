@@ -3,8 +3,9 @@
 # and prints the result of each validation to the console.
 #
 # Usage: ./shacl_validation.sh [results file...]
-#   By default, it validates the oquo_model.ttl file of every use case
-#   (*/*/oquo_compliant_results/oquo_model.ttl).
+#   By default, it validates the results of every use case
+#   (*/*/oquo_compliant_results/oquo_model.ttl or, if it is compressed, oquo_model.ttl.gz).
+#   Compressed files (*.ttl.gz) are decompressed to a temporary file before validating them.
 #
 # Each oquo_model.ttl file is self-contained: it includes the results, the OQUO module
 # of the framework and the ontologies it imports (quality model and OQUO core), so the
@@ -39,7 +40,16 @@ cd "$ROOT"
 if [ "$#" -gt 0 ]; then
   FILES=("$@")
 else
-  mapfile -t FILES < <(ls -1 */*/oquo_compliant_results/oquo_model.ttl)
+  # The results of each use case, uncompressed (oquo_model.ttl) or compressed with gzip
+  # (oquo_model.ttl.gz); if both exist, the uncompressed one, which is the most recent
+  FILES=()
+  for dir in */*/oquo_compliant_results; do
+    if [ -f "$dir/oquo_model.ttl" ]; then
+      FILES+=("$dir/oquo_model.ttl")
+    elif [ -f "$dir/oquo_model.ttl.gz" ]; then
+      FILES+=("$dir/oquo_model.ttl.gz")
+    fi
+  done
 fi
 
 # Temporary folder for the shapes, removed on exit
@@ -57,7 +67,7 @@ if command -v pyshacl >/dev/null 2>&1; then
   echo "[+] Using the local $(pyshacl --version 2>&1)"
   run_pyshacl() { pyshacl "$@"; }
   SHAPES_ARG="$SHAPES_FILE"
-  data_arg() { echo "$1"; }
+  data_arg() { case "$1" in /*) echo "$1" ;; *) echo "$ROOT/$1" ;; esac; }
 else
   echo "[+] No local pyshacl: running pySHACL $PYSHACL_VERSION in $PYTHON_IMAGE"
   docker volume create oquo-pyshacl >/dev/null
@@ -69,7 +79,8 @@ else
       "$PYTHON_IMAGE" /venv/bin/pyshacl "$@"
   }
   SHAPES_ARG="/shapes/oquo-shapes.ttl"
-  data_arg() { echo "/data/$1"; }
+  # Files in the root folder are mounted in /data, and the decompressed ones in /shapes
+  data_arg() { case "$1" in "$TMP_DIR"/*) echo "/shapes/${1#$TMP_DIR/}" ;; *) echo "/data/$1" ;; esac; }
 fi
 
 failed=0
@@ -77,10 +88,16 @@ for file in "${FILES[@]}"; do
   echo
   echo "[+] Validating $file (inference: $INFERENCE)"
   start=$(date +%s)
+  data="$file"
+  if [[ "$file" == *.gz ]]; then
+    # pySHACL does not read gzip files: the file is decompressed to the temporary folder
+    data="$TMP_DIR/data.ttl"
+    gzip -dc "$file" >"$data"
+  fi
   set +e
   report="$(run_pyshacl --shacl "$SHAPES_ARG" --shacl-file-format turtle \
                         --data-file-format turtle --inference "$INFERENCE" \
-                        --format human "$(data_arg "$file")" 2>&1)"
+                        --format human "$(data_arg "$data")" 2>&1)"
   code=$?
   set -e
   seconds=$(( $(date +%s) - start ))

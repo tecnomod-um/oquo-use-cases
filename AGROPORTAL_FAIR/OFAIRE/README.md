@@ -1,10 +1,10 @@
 # O'FAIRe assessments of AgroPortal
 
-Representation as OQUO-compliant RDF of the FAIRness assessments that [O'FAIRe](https://github.com/agroportal/fairness) produces for the ontologies of [AgroPortal](https://agroportal.eu/), according to the [FAIR quality model](../../FAIR/README.md#the-fair-quality-model).
+Representation as OQUO-compliant RDF of the FAIRness assessments that [O'FAIRe](https://github.com/agroportal/fairness) produces for the ontologies of [AgroPortal](https://agroportal.eu/), according to the [FAIR quality model](../../OQUO_EVALUATION/README.md#the-fair-quality-model).
 
-Unlike the [O'FAIRe use case of the OQUO core](../../FAIR/OFAIRE/), which runs O'FAIRe in a local OntoPortal appliance, this use case takes the assessments that AgroPortal itself computes with its own deployment of O'FAIRe. It shows how the results of a repository in production can be integrated with OQUO and, with the [FOOPS! assessments](../FOOPS/) of the same versions, combined with those of an external tool.
+Unlike the [evaluation of the OQUO core with O'FAIRe](../../OQUO_EVALUATION/OFAIRE/), which runs O'FAIRe in a local OntoPortal appliance, this use case takes the assessments that AgroPortal itself computes with its own deployment of O'FAIRe. It shows how the results of a repository in production can be integrated with OQUO and, with the [FOOPS! assessments](../FOOPS/) of the same versions, combined with those of an external tool.
 
-The results are described with the same [`oquo-ofaire`](../../FAIR/OFAIRE/oquo_module/oquo-ofaire.owl) module (`https://purl.org/oquo-ofaire`) as the O'FAIRe use case of the OQUO core.
+The results are described with the same [`oquo-ofaire`](../../modules/oquo-ofaire.owl) module (`https://purl.org/oquo-ofaire`) as the evaluation of the OQUO core with O'FAIRe.
 
 ## How the assessments are obtained
 
@@ -26,7 +26,7 @@ The assessments of the 26 selected ontologies were downloaded, all of them of th
 
 The `oquo-ofaire` module was defined for O'FAIRe at commit `24def6b`, the version run in the local OntoPortal. AgroPortal runs its own deployment of O'FAIRe, whose version it does not report, so:
 
-- The results are attributed to the software agent of O'FAIRe (`oquo-ofaire:ofaire-software-agent`), without a version, whereas those of the O'FAIRe use case of the OQUO core are attributed to the agent of commit `24def6b`. A version can be given in the `OFAIRE_AGENT_VERSION` environment variable.
+- The results are attributed to the software agent of O'FAIRe (`oquo-ofaire:ofaire-software-agent`), without a version, whereas those of the evaluation of the OQUO core are attributed to the agent of commit `24def6b`. A version can be given in the `OFAIRE_AGENT_VERSION` environment variable.
 - In the version of AgroPortal, question I2Q7 (reuse of standard metadata vocabularies) gives fractional credits between 0 and 5 (e.g. 3.44), whereas the module, following commit `24def6b`, defines only two levels (0 and 5 credits). These values are kept as reported by O'FAIRe, but they are not converted to the percentage scale of the FAIR quality model: 25 of the 26 ontologies have a fractional value. All the other questions match the levels of the module.
 
 The warnings of `evaluate.sh` and the values without conversion in the results make changes in the service detectable, rather than silently converted.
@@ -37,7 +37,7 @@ The warnings of `evaluate.sh` and the values without conversion in the results m
 |---|---|
 | `evaluate.sh` | Script that downloads the O'FAIRe assessments of the selected ontologies and converts them into OQUO-compliant RDF. |
 | `source_results/` | O'FAIRe results of each ontology as returned by AgroPortal (`<acronym>.json`); the time of each download, its result, the version IRI assessed and the checksum of the file (`downloads.csv`); the date, the list of ontologies and the O'FAIRe service (`environment.txt`); and, if any download failed, the response of the service (`errors/`). |
-| `oquo_compliant_results/` | The results as OQUO-compliant RDF, with the `oquo-ofaire` module and the converted values (`oquo_model.ttl`), and the details of the conversion (`conversion.txt`): date, list of ontologies, result files with their checksums and Docker images. |
+| `oquo_compliant_results/` | The results as OQUO-compliant RDF, with the `oquo-ofaire` module and the converted values (`oquo_model.ttl.gz`), and the details of the conversion (`conversion.txt`): date, list of ontologies, result files with their checksums and Docker images. |
 
 ## Reproducing the results
 

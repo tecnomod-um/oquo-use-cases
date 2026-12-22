@@ -32,7 +32,7 @@ docker compose down --volumes
 
 ## Ontologies
 
-The appliance loads every ontology described in the directory given in `ONTOPORTAL_DATA_DIR` (`ontoportal.env`), by default [`FAIR/OFAIRE/ontoportal_data/`](../../FAIR/OFAIRE/ontoportal_data/). Each ontology is described by an `<ACRONYM>.json` file with its metadata and the metadata of its submission (see [`data/ontologies/STY.json`](https://github.com/ontoportal-lirmm/ontoportal_docker/blob/da4f2a6c9ee3be691d279d34f20088f660775bc8/data/ontologies/STY.json) in ontoportal_docker for the format), and is obtained from:
+The appliance loads every ontology described in the directory given in `ONTOPORTAL_DATA_DIR` (`ontoportal.env`), by default [`OQUO_EVALUATION/OFAIRE/ontoportal_data/`](../../OQUO_EVALUATION/OFAIRE/ontoportal_data/). Each ontology is described by an `<ACRONYM>.json` file with its metadata and the metadata of its submission (see [`data/ontologies/STY.json`](https://github.com/ontoportal-lirmm/ontoportal_docker/blob/da4f2a6c9ee3be691d279d34f20088f660775bc8/data/ontologies/STY.json) in ontoportal_docker for the format), and is obtained from:
 
 - `"submission"."pullLocation"`: a URL, such as the version IRI of the ontology, from which it is downloaded on every start. The pullLocation is also stored as metadata of the submission, as in any ontology submitted by URL to an OntoPortal repository.
 - `"file"`: a file in the same directory, if no URL is available.

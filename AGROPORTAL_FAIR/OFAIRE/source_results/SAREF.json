@@ -1595,13 +1595,13 @@
       "score": 296.54,
       "normalizedScore": 62,
       "maxCredits": 478.0,
-      "executionTime": 797
+      "executionTime": 786
     }
   },
   "status": {
     "request": "http://services.agroportal.eu:80/fairness-assessment//?portal=agroportal&ontologies=SAREF",
     "success": true,
-    "executionTime": 546,
+    "executionTime": 189,
     "endpoint": "https://data.agroportal.eu",
     "useCache": true
   }

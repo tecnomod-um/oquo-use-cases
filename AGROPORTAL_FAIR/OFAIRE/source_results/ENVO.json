@@ -1595,13 +1595,13 @@
       "score": 346.44,
       "normalizedScore": 72,
       "maxCredits": 478.0,
-      "executionTime": 1260
+      "executionTime": 1250
     }
   },
   "status": {
     "request": "http://services.agroportal.eu:80/fairness-assessment//?portal=agroportal&ontologies=ENVO",
     "success": true,
-    "executionTime": 258,
+    "executionTime": 216,
     "endpoint": "https://data.agroportal.eu",
     "useCache": true
   }

@@ -1,0 +1,9 @@
+date: 2026-12-22T15:39:35Z
+ontology: https://purl.org/oquo-core/v2.2.2
+ontology sha256: 48d799dc3c2a85e2990a59fc6dcee3b6ba12892725802f3ab734869663febf17
+HURON: huron-0.0.16.jar
+HURON sha256: fe64846427dc6213fa0aa593206f32e83e89b0c62c7657c3f44130f1db4a59f4
+HURON properties: OQUO_EVALUATION/HURON/huron_properties.json
+HURON properties sha256: 276433ed7f4507966b23285dd13bf9b2c63320b072543febdb0b8c0ed1ebb6e3
+Java: openjdk version "21.0.11" 2026-04-21
+OQUO module: https://purl.org/oquo-huron

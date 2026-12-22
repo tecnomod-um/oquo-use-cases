@@ -1,11 +1,12 @@
 #!/usr/bin/env bash
-# Runs the evaluate.sh script of every use case, one after another, and then validates
-# the OQUO-compliant results with shacl_validation.sh.
+# Runs the evaluate.sh script of every use case, one after another, validates the
+# OQUO-compliant results with shacl_validation.sh, and then compresses the Turtle files
+# generated with compress_results.sh (the results are published as *.ttl.gz).
 #
 # Usage: ./evaluate_all.sh [use case folder...]
 #   By default, it runs every use case (*/*/evaluate.sh), from the fastest to the
 #   slowest. To run only some of them, give their folders, e.g.
-#   ./evaluate_all.sh FAIR/FOOPS OQuaRE/HURON
+#   ./evaluate_all.sh OQUO_EVALUATION/FOOPS D3FEND/HURON
 #
 # The use cases need the services of the services folder (OntoPortal for O'FAIRe, FOOPS!,
 # to-oquo-converter and oquo-instance-creator). With START_SERVICES=1, the script starts
@@ -15,7 +16,9 @@
 # also saved in evaluate_all_logs/<folder>.log, and a summary is printed at the end. The
 # script ends with an error if any use case or validation failed.
 #
-# The use cases of knowledge graphs (OQuaRE-KG) access the Web and could take long depending on the network.
+# The evaluation of the OQUO core comes first (OQUO_EVALUATION), and then the use cases.
+# The use cases of the knowledge graph (MONARCH_KG) access the Web and could take long
+# depending on the network.
 #
 # The AgroPortal use cases (AGROPORTAL_FAIR) assess the ontologies selected in the most recent
 # AGROPORTAL_FAIR/agroportal_iris_<date>.csv. The selection is not repeated by default, since it
@@ -26,6 +29,7 @@
 # Environment variables:
 #   START_SERVICES   1 to start the services before the evaluations (0)
 #   SKIP_VALIDATION  1 not to validate the results with SHACL at the end (0)
+#   SKIP_COMPRESSION 1 not to compress the Turtle files generated at the end (0)
 #   RUN_SELECTION    1 to select again the AgroPortal ontologies before their use cases (0)
 #   SKIP_ASSESSMENT  1 to only convert the results already downloaded in the AgroPortal use
 #                    cases, without assessing the ontologies again (0); passed to their
@@ -35,19 +39,22 @@ set -uo pipefail
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 START_SERVICES="${START_SERVICES:-0}"
 SKIP_VALIDATION="${SKIP_VALIDATION:-0}"
+SKIP_COMPRESSION="${SKIP_COMPRESSION:-0}"
 RUN_SELECTION="${RUN_SELECTION:-0}"
 LOG_DIR="$HERE/evaluate_all_logs"
 
-# From the fastest to the slowest
+# The evaluation of the OQUO core, and then the use cases, from the fastest to the slowest
 DEFAULT_USE_CASES=(
-  OQuaRE/OQUARE
-  OQuaRE/HURON
-  FAIR/FOOPS
-  FAIR/OFAIRE
+  OQUO_EVALUATION/OQUARE
+  OQUO_EVALUATION/HURON
+  OQUO_EVALUATION/FOOPS
+  OQUO_EVALUATION/OFAIRE
+  D3FEND/OQUARE
+  D3FEND/HURON
   AGROPORTAL_FAIR/OFAIRE
   AGROPORTAL_FAIR/FOOPS
-  OQuaRE-KG/OQUARE-KG
-  OQuaRE-KG/KGHEARTBEAT
+  MONARCH_KG/OQUARE-KG
+  MONARCH_KG/KGHEARTBEAT
 )
 if [ "$#" -gt 0 ]; then
   USE_CASES=()
@@ -136,6 +143,20 @@ if [ "$SKIP_VALIDATION" != "1" ]; then
   fi
 fi
 
+compression="skipped"
+if [ "$SKIP_COMPRESSION" != "1" ]; then
+  echo
+  echo "================================================================"
+  echo "[+] Compression of the Turtle files"
+  echo "================================================================"
+  if (cd "$HERE" && ./compress_results.sh "${USE_CASES[@]}") 2>&1 | tee "$LOG_DIR/compression.log"; [ "${PIPESTATUS[0]}" -eq 0 ]; then
+    compression="OK ($(grep -oE 'Compressed [0-9]+' "$LOG_DIR/compression.log" | grep -oE '[0-9]+') files)"
+  else
+    compression="FAILED (see ${LOG_DIR#$HERE/}/compression.log)"
+    failed=1
+  fi
+fi
+
 echo
 echo "================================================================"
 echo "Summary"
@@ -145,4 +166,5 @@ for folder in "${USE_CASES[@]}"; do
   printf '%-24s %-10s %s\n' "$folder" "$(printf '%dh%02dm%02ds' $((d/3600)) $((d%3600/60)) $((d%60)))" "${STATUS[$folder]}"
 done
 printf '%-24s %-10s %s\n' "SHACL validation" "" "$validation"
+printf '%-24s %-10s %s\n' "Compression" "" "$compression"
 exit "$failed"

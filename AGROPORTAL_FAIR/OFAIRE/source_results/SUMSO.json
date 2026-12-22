@@ -1595,13 +1595,13 @@
       "score": 294.5,
       "normalizedScore": 61,
       "maxCredits": 478.0,
-      "executionTime": 1449
+      "executionTime": 1357
     }
   },
   "status": {
     "request": "http://services.agroportal.eu:80/fairness-assessment//?portal=agroportal&ontologies=SUMSO",
     "success": true,
-    "executionTime": 202,
+    "executionTime": 254,
     "endpoint": "https://data.agroportal.eu",
     "useCache": true
   }

@@ -1,17 +1,17 @@
 # FAIRness of the AgroPortal ontologies
 
-Use case of OQUO based on the [FAIR quality model](../FAIR/README.md#the-fair-quality-model), in which ontologies of the [AgroPortal](https://agroportal.eu/) repository are assessed with two FAIR assessment tools and their results are represented as OQUO-compliant RDF.
+Use case of OQUO based on the [FAIR quality model](../OQUO_EVALUATION/README.md#the-fair-quality-model), in which ontologies of the [AgroPortal](https://agroportal.eu/) repository are assessed with two FAIR assessment tools and their results are represented as OQUO-compliant RDF.
 
-The [`FAIR`](../FAIR/) use cases assess a single ontology, the OQUO core, with tools run locally. This use case applies the same modules to the ontologies of a repository in production: AgroPortal assesses its ontologies with its own deployment of O'FAIRe, and an external tool, FOOPS!, assesses the same versions. Represented with OQUO, the results of both tools can be queried and combined in the same way for all the ontologies.
+The [evaluation of the OQUO core](../OQUO_EVALUATION/) assesses a single ontology with tools run locally. This use case applies the same modules to the ontologies of a repository in production: AgroPortal assesses its ontologies with its own deployment of O'FAIRe, and an external tool, FOOPS!, assesses the same versions. Represented with OQUO, the results of both tools can be queried and combined in the same way for all the ontologies.
 
 ## Use cases
 
 | Folder | Framework | OQUO module | Evaluated ontologies |
 |---|---|---|---|
-| [`OFAIRE/`](OFAIRE/) | [O'FAIRe](https://github.com/agroportal/fairness), as deployed in AgroPortal | [`oquo-ofaire`](../FAIR/OFAIRE/oquo_module/oquo-ofaire.owl) (`https://purl.org/oquo-ofaire`) | The selected ontologies (see below) |
-| [`FOOPS/`](FOOPS/) | [FOOPS!](https://w3id.org/foops/) 0.4.0, run locally | [`oquo-foops`](../FAIR/FOOPS/oquo_module/oquo-foops.owl) (`https://purl.org/oquo-foops`) | The same ontologies, by the same version IRIs |
+| [`OFAIRE/`](OFAIRE/) | [O'FAIRe](https://github.com/agroportal/fairness), as deployed in AgroPortal | [`oquo-ofaire`](../modules/oquo-ofaire.owl) (`https://purl.org/oquo-ofaire`) | The selected ontologies (see below) |
+| [`FOOPS/`](FOOPS/) | [FOOPS!](https://w3id.org/foops/) 0.4.0, run locally | [`oquo-foops`](../modules/oquo-foops.owl) (`https://purl.org/oquo-foops`) | The same ontologies, by the same version IRIs |
 
-The modules are those of the [`FAIR`](../FAIR/) use cases, so this folder does not include them.
+The modules are the same as in the evaluation of the OQUO core, and are in the [`modules`](../modules/) folder.
 
 ## How the ontologies are selected and identified
 

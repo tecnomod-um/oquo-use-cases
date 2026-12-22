@@ -35,7 +35,7 @@ set -euo pipefail
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 ROOT="$(cd "$HERE/../.." && pwd)"
 SERVICES="$ROOT/services"
-MODULE="$ROOT/FAIR/OFAIRE/oquo_module/oquo-ofaire.owl"
+MODULE="$ROOT/modules/oquo-ofaire.owl"
 
 OFAIRE_URL="${OFAIRE_URL:-https://services.agroportal.eu/ofaire/}"
 SOURCE_RESULTS="$HERE/source_results"
