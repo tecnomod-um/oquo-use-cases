@@ -26,21 +26,23 @@ O'FAIRe assesses each ontology of AgroPortal through its metadata in the reposit
 
 The selection is the input of both use cases, which assess exactly the same list. The `evaluate.sh` scripts of [`OFAIRE/`](OFAIRE/) and [`FOOPS/`](FOOPS/) obtain the assessments of the selected ontologies; see their READMEs.
 
-### Selection of 17 December 2026
+### Selection of 22 December 2026
 
 | | Ontologies |
 |---|---|
-| Ontologies in AgroPortal | 266 |
+| Ontologies in AgroPortal | 267 |
 | Without a version IRI | 185 |
-| Version IRI not resolvable (HTTP 404 or 403, connection errors or timeouts, not an http(s) IRI) | 35 |
-| Version IRI resolvable, but not returning an OWL ontology (HTML pages) | 12 |
-| Larger than 50 MB | 6 |
+| Version IRI not resolvable (HTTP 404, 403 or 503, connection errors or timeouts, not an http(s) IRI) | 37 |
+| Version IRI resolvable, but not returning an OWL ontology (HTML pages) | 13 |
+| Larger than 50 MB | 5 |
 | Sharing their version IRI (EO and PECO, both `…/peco/releases/2025-12-02/peco.owl`) | 2 |
-| **Selected** | **26** |
+| **Selected** | **25** |
 
 EO and PECO are different entries of AgroPortal, with different metadata and therefore different O'FAIRe results, but they declare the same version IRI, so both are excluded.
 
-The details of each ontology are in `agroportal_iris_20261217.csv`.
+The selection changes as AgroPortal and the ontologies change. For instance, ECTO was selected on 17 December 2026, but a new submission uploaded to AgroPortal afterwards declares the version IRI of a new release (`…/ecto/releases/2026-12-18/ecto.owl`), which did not resolve on 22 December (HTTP 404), so it is not selected on 22 December. Since O'FAIRe always assesses the latest submission, the assessment of the previous version could no longer be obtained either.
+
+The details of each ontology are in `agroportal_iris_20261222.csv`.
 
 ## Contents
 

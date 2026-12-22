@@ -20,9 +20,9 @@ Then it sends all the assessments to the `/foopsBatchToOquoModel` method of the 
 
 FOOPS! 0.4.0 does not assess ontologies larger than 50 MB. The selection already excludes them; if FOOPS! still rejects a file (e.g. because the version IRI now returns a larger content), the error returned by FOOPS! is recorded and the ontology is not converted.
 
-### Results of the run of 17 December 2026
+### Results of the run of 22 December 2026
 
-The 26 selected ontologies were assessed and converted into OQUO-compliant RDF. For all of them, FOOPS! found the ontology, and the content of the version IRI was the same as in the selection.
+The 25 selected ontologies were assessed and converted into OQUO-compliant RDF. For all of them, FOOPS! found the ontology, and the content of the version IRI was the same as in the selection.
 
 ## Contents
 

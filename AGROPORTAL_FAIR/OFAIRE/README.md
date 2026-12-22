@@ -18,16 +18,16 @@ For each selected ontology, `evaluate.sh`:
 
 Then it sends all the assessments to the `/ofaireBatchToOquoModel` method of the converter, which generates a single `oquo_model.ttl` with the module and the converted values. Each assessment carries the version IRI of the ontology and the time of its download, which is the time of the assessment in the results. `evaluate.sh` warns of questions of the results that the module does not define.
 
-### Results of the run of 17 December 2026
+### Results of the run of 22 December 2026
 
-The assessments of the 26 selected ontologies were downloaded, all of them of the selected version, and converted into OQUO-compliant RDF.
+The assessments of the 25 selected ontologies were downloaded, all of them of the selected version, and converted into OQUO-compliant RDF.
 
 ## Differences with the version of O'FAIRe of the module
 
 The `oquo-ofaire` module was defined for O'FAIRe at commit `24def6b`, the version run in the local OntoPortal. AgroPortal runs its own deployment of O'FAIRe, whose version it does not report, so:
 
 - The results are attributed to the software agent of O'FAIRe (`oquo-ofaire:ofaire-software-agent`), without a version, whereas those of the evaluation of the OQUO core are attributed to the agent of commit `24def6b`. A version can be given in the `OFAIRE_AGENT_VERSION` environment variable.
-- In the version of AgroPortal, question I2Q7 (reuse of standard metadata vocabularies) gives fractional credits between 0 and 5 (e.g. 3.44), whereas the module, following commit `24def6b`, defines only two levels (0 and 5 credits). These values are kept as reported by O'FAIRe, but they are not converted to the percentage scale of the FAIR quality model: 25 of the 26 ontologies have a fractional value. All the other questions match the levels of the module.
+- In the version of AgroPortal, question I2Q7 (reuse of standard metadata vocabularies) gives fractional credits between 0 and 5 (e.g. 3.44), whereas the module, following commit `24def6b`, defines only two levels (0 and 5 credits). These values are kept as reported by O'FAIRe, but they are not converted to the percentage scale of the FAIR quality model: 24 of the 25 ontologies have a fractional value. All the other questions match the levels of the module.
 
 The warnings of `evaluate.sh` and the values without conversion in the results make changes in the service detectable, rather than silently converted.
 
