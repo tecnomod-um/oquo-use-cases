@@ -31,7 +31,7 @@ SERVICES="$ROOT/services"
 MODULE_IRI="https://purl.org/oquo-oquare"
 
 ONTOLOGY_IRI="${1:-https://purl.org/oquo-core/v2.2.2}"
-OQUARE_JAR="${OQUARE_JAR:-$HERE/oquare-versions-0.0.13.jar}"
+OQUARE_JAR="${OQUARE_JAR:-$ROOT/tools/oquare/oquare-versions-0.0.13.jar}"
 OQUARE_MEMORY="${OQUARE_MEMORY:-12g}"
 JAVA_IMAGE="${JAVA_IMAGE:-eclipse-temurin:17-jre@sha256:7b3f930567d8ba7b2abb76dda6a57a4ee8d626e561358e59913dd10a86284acf}"
 

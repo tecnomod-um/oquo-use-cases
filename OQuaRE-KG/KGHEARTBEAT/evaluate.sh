@@ -56,9 +56,9 @@
 set -euo pipefail
 
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-
+ROOT="$(cd "$HERE/../.." && pwd)"
 GRAPH_IRI="${1:-https://purl.org/oquo-oquarekg/graphs/monarch-pheno/v1.0.0}"
-KGHB_DIR="${KGHB_DIR:-$HERE/KGHeartBeat-2.0}"
+KGHB_DIR="${KGHB_DIR:-$ROOT/tools/kgheartbeat/KGHeartBeat-2.0}"
 GRAPH_NAME="${GRAPH_NAME:-monarch-pheno}"
 GRAPH_FORMAT="${GRAPH_FORMAT:-ttl}"
 VIRTUOSO_IMAGE="${VIRTUOSO_IMAGE:-openlink/virtuoso-opensource-7:7.2.16@sha256:e7a5cd1915569d70d8363503dc62f6bf818b485f1501b230c7608cde8528c72d}"
@@ -66,7 +66,7 @@ VIRTUOSO_PORT="${VIRTUOSO_PORT:-8890}"
 NGINX_IMAGE="${NGINX_IMAGE:-nginx:1.27-alpine@sha256:65645c7bb6a0661892a8b03b89d0743208a18dd2f3f17a54ef4b76fb8e2f2a10}"
 SPARQL_PORT="${SPARQL_PORT:-8899}"
 PYTHON_IMAGE="${PYTHON_IMAGE:-python:3.10@sha256:c10791e6f69086d5216f7b5d3b839929c454e24305867ed9bc5152f0355b5423}"
-REQUIREMENTS="$HERE/requirements.txt"
+REQUIREMENTS="$ROOT/tools/kgheartbeat/requirements.txt"
 
 SOURCE_RESULTS="$HERE/source_results"
 OQUO_RESULTS="$HERE/oquo_compliant_results"

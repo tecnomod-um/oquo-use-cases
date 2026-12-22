@@ -19,9 +19,9 @@ HURON (HUman Readability ONtologies) measures the names, descriptions and synony
 
 ## Reproducing the results
 
-The evaluated ontology is version 2.2.2 of the OQUO core (`https://purl.org/oquo-core/v2.2.2`), evaluated with HURON 0.0.15.
+The evaluated ontology is version 2.2.2 of the OQUO core (`https://purl.org/oquo-core/v2.2.2`), evaluated with HURON 0.0.16.
 
-HURON is not part of the [services](../../services/): it is run with its command-line tool, which needs the HURON jar (`huron-0.0.15.jar`, available in the [releases of HURON](https://github.com/tecnomod-um/huron/releases)) and Java, or Docker to run it without a local Java. The `oquo-instance-creator` service is used to apply the `oquo-huron` module to the results, so start the services first (see the [main README](../../README.md#running-the-services)):
+HURON is not part of the [services](../../services/): it is run with its command-line tool, which needs the HURON jar (`huron-0.0.16.jar`, available in the [releases of HURON](https://github.com/tecnomod-um/huron/releases)) and Java, or Docker to run it without a local Java. The `oquo-instance-creator` service is used to apply the `oquo-huron` module to the results, so start the services first (see the [main README](../../README.md#running-the-services)):
 
 ```bash
 cd services
@@ -38,7 +38,7 @@ curl -fsSL -H "Accept: application/rdf+xml, text/turtle;q=0.9, */*;q=0.5" \
 and then evaluated, from this folder:
 
 ```bash
-java -Xmx8g -jar huron-0.0.15.jar \
+java -Xmx8g -jar huron-0.0.16.jar \
      --input /tmp/oquo-core.owl \
      --output-detailed-rdf source_results/huron_results.ttl
 ```
@@ -59,6 +59,6 @@ The three steps are run by `evaluate.sh`, which downloads the ontology to a temp
 ./evaluate.sh
 ```
 
-The script expects the jar in this folder; to use another one, give its path in `HURON_JAR` (e.g. `HURON_JAR=/path/to/huron-0.0.15.jar ./evaluate.sh`). If Java is not installed, it runs HURON in a Docker container (`eclipse-temurin:17-jre`, fixed by its digest, by default, which can be changed in `JAVA_IMAGE`). HURON uses up to 8 GB of memory, which can be changed in `HURON_MEMORY`.
+The script expects the jar in this folder; to use another one, give its path in `HURON_JAR` (e.g. `HURON_JAR=/path/to/huron-0.0.16.jar ./evaluate.sh`). If Java is not installed, it runs HURON in a Docker container (`eclipse-temurin:17-jre`, fixed by its digest, by default, which can be changed in `JAVA_IMAGE`). HURON uses up to 8 GB of memory, which can be changed in `HURON_MEMORY`.
 
 It evaluates the OQUO core 2.2.2 by default; to evaluate another ontology, give its IRI: `./evaluate.sh https://purl.obolibrary.org/obo/go.owl`.

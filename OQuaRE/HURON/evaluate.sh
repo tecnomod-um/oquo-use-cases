@@ -14,7 +14,7 @@
 # method of oquo-instance-creator-endpoint, so the services must be running:
 #   cd services && docker compose up -d --build --wait
 #
-# HURON is run with the jar given in HURON_JAR (by default, huron-0.0.15.jar in this
+# HURON is run with the jar given in HURON_JAR (by default, huron-0.0.16.jar in this
 # folder): with the local Java if there is one, or else in a Docker container.
 #
 # Outputs:
@@ -30,7 +30,7 @@ SERVICES="$ROOT/services"
 MODULE_IRI="https://purl.org/oquo-huron"
 
 ONTOLOGY_IRI="${1:-https://purl.org/oquo-core/v2.2.2}"
-HURON_JAR="${HURON_JAR:-$HERE/huron-0.0.15.jar}"
+HURON_JAR="${HURON_JAR:-$ROOT/tools/huron/huron-0.0.16.jar}"
 HURON_MEMORY="${HURON_MEMORY:-8g}"
 JAVA_IMAGE="${JAVA_IMAGE:-eclipse-temurin:17-jre@sha256:7b3f930567d8ba7b2abb76dda6a57a4ee8d626e561358e59913dd10a86284acf}"
 
