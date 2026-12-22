@@ -17,7 +17,9 @@ router = APIRouter()
 
 OQUO_OQUAREKG_NS = "https://purl.org/oquo-oquarekg#"
 OQUAREKG_AGENT_IRI = OQUO_OQUAREKG_NS + "oquarekg-software-agent"
-OQUO_OQUAREKG_IRI = 'https://purl.org/oquo-oquarekg'
+# Version IRI of the module, so that the results do not change if a new version of the
+# module is published (the unversioned IRI resolves to the latest version)
+OQUO_OQUAREKG_IRI = 'https://purl.org/oquo-oquarekg/v1.0.0'
 # Version of OQuaRE-KG whose results are converted (the one pinned in the requirements of the use case)
 OQUAREKG_VERSION = '0.1.1'
 HIGHER_BEST = 'http://purl.org/net/QualityModel#HigherBest'

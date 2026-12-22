@@ -1601,7 +1601,7 @@
   "status": {
     "request": "http://services.agroportal.eu:80/fairness-assessment//?portal=agroportal&ontologies=CDAO",
     "success": true,
-    "executionTime": 213,
+    "executionTime": 214,
     "endpoint": "https://data.agroportal.eu",
     "useCache": true
   }

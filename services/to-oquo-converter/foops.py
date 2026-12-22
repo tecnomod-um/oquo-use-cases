@@ -13,7 +13,9 @@ from pydantic import BaseModel
 from oquo_client import create_oquo_rdf
 
 router = APIRouter()
-OQUO_FOOPS_IRI = 'https://purl.org/oquo-foops'
+# Version IRI of the module, so that the results do not change if a new version of the
+# module is published (the unversioned IRI resolves to the latest version)
+OQUO_FOOPS_IRI = 'https://purl.org/oquo-foops/v1.0.0'
 # Version of FOOPS! run by the foops service
 DEFAULT_AGENT_VERSION = '0.4.0'
 ONTOLOGY_IRI_DESCRIPTION = ("IRI of the assessed ontology, e.g. its version IRI. By default, the one reported "

@@ -1,6 +1,6 @@
-started: 2026-12-17T10:26:20+00:00
-finished: 2026-12-17T10:31:28+00:00
+started: 2026-12-22T21:59:20+00:00
+finished: 2026-12-22T22:02:59+00:00
 AgroPortal API: https://data.agroportal.eu/submissions
-ontologies: 266, selected: 26
+ontologies: 267, selected: 25
 maximum size: 52428800 bytes
 python: 3.12.3, requests 2.34.2, rdflib 7.6.0

@@ -1,12 +1,11 @@
-date: 2026-12-22T15:44:02Z
-ontology list: agroportal_iris_20261217.csv (sha256 b8b4cd2e4c99457ff2d51fb7268652c31caced0651f9e50c9c8fdf25057a9d76)
-FOOPS! results: 26 ontologies converted; sha256 of all the result files:
+date: 2026-12-22T22:38:47Z
+ontology list: agroportal_iris_20261222.csv (sha256 edb44a13911f320d8c7d56f838ae2e64a506bfba5e4d9864eaaa276eebcb5d87)
+FOOPS! results: 25 ontologies converted; sha256 of all the result files:
   2d17331fe6d4bcad0ac15c18b9bdde98576e28d627f4d5e02406ab74a454dbf9  AGRO.json
   974ae12c24ed95f9232c817cb7210c4ca3e74395d8a234bd52dff54df2953d20  BFO.json
   45dfb12dc645bd6fb8e2ef8968cae188a7f521bc59bd56ff54bfef55fc5464c8  CDAO.json
   81fd0ab03d6aea35d2ab12a851d431b9df5d22a60bb672f909b484c13afc0c75  CDNO.json
   045b8bac487eebb7ad85e81ed28fd107c810ad6fe9f28b1db6852b046ed4c672  CEON.json
-  39cea30a33b953dd86ab913871530c9cdfb82bff04cfbe65517c4d0309dd1b77  ECTO.json
   9d450af5240a5bbd9f9717c5578e3e02e7f7776648a83d6d3cba07dec0006eb7  ENVO.json
   ee92542f0991443f1cd3fec49fae32e9a1c73232a2faa3564f2db49494b17b97  FWO.json
   268e88e5a698028384d1f2ca083f6f950162a03ef9825ec475af267a7281a392  MOD.json

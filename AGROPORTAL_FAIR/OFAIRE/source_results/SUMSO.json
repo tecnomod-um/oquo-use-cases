@@ -1601,7 +1601,7 @@
   "status": {
     "request": "http://services.agroportal.eu:80/fairness-assessment//?portal=agroportal&ontologies=SUMSO",
     "success": true,
-    "executionTime": 254,
+    "executionTime": 193,
     "endpoint": "https://data.agroportal.eu",
     "useCache": true
   }

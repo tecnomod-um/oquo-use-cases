@@ -18,7 +18,7 @@ ALM,2,https://w3id.org/AlmesCore/,,2.0.2,false,no version IRI,,,false,no version
 ANAEETHES,6,http://opendata.inra.fr/anaeeThes/,,2.0,false,no version IRI,,,false,no version IRI
 ANDO,4,http://opendata.inra.fr/AnimalDiseasesOnto/,,3.1,false,no version IRI,,,false,no version IRI
 ANT,1,http://data.ifpri.org/lod/at/resource/,,1.0,false,no version IRI,,,false,no version IRI
-APD,1,https://w3id.org/APD/,,v1.0.0,false,no version IRI,,,false,no version IRI
+APD,8,https://w3id.org/APD/,,v3.0.0,false,no version IRI,,,false,no version IRI
 APTO,12,https://w3id.org/APTO/,,1.3.2,false,no version IRI,,,false,no version IRI
 AQFO,4,http://w3id.org/aqfo,,,false,no version IRI,,,false,no version IRI
 ASCOPAIN-T,1,http://opendata.inra.fr/AsCoPainT/AsCoPain-T,,1.0,false,no version IRI,,,false,no version IRI
@@ -26,16 +26,16 @@ ASFA,1,http://aims.fao.org/aos/agrovoc/,,2.0,false,no version IRI,,,false,no ver
 ATC,1,http://ontology.irstea.fr/agronomictaxon/core#,http://ontology.irstea.fr/agronomictaxon/core/20171115/1,1.0,false,error: ConnectionError,,,false,error: ConnectionError
 ATOL,156,http://opendata.inra.fr/ATOL/,,6.0,false,no version IRI,,,false,no version IRI
 AWS,1,http://purl.oclc.org/NET/ssnx/meteo/aws,,,false,no version IRI,,,false,no version IRI
-BAGO,26,https://opendata.inrae.fr/bag-def,https://opendata.inrae.fr/bag-def/1.3,1.3,false,not OWL (Content-Type: text/html),319272,15611054d08ac7384c2c5a5e50d48926bcfd9b4a1edb4396d2435b8444d56f18,false,not OWL (Content-Type: text/html)
+BAGO,26,https://opendata.inrae.fr/bag-def,https://opendata.inrae.fr/bag-def/1.3,1.3,false,not OWL (Content-Type: text/html),291870,90a0c6a8d6fd36fe0ad134c5b41877d27277967e80c3f97f945302275eba4d34,false,not OWL (Content-Type: text/html)
 BCO,2,http://purl.obolibrary.org/obo/bco.owl,http://purl.obolibrary.org/obo/bco/releases/2021-11-14/bco.owl,2021-11-14,false,HTTP 404,,,false,HTTP 404
 BDG,3,http://data.bigdatagrapes.eu/resource/unit/,,1.0,false,no version IRI,,,false,no version IRI
 BEVON,1,http://rdfs.co/bevon/0.6,,0.6,false,no version IRI,,,false,no version IRI
 BFO,3,http://purl.obolibrary.org/obo/bfo.owl,http://purl.obolibrary.org/obo/bfo/2019-08-26/bfo.owl,1.1,true,RDF/XML,157931,ca399c2b8b79f4d12b296d5c4ea4c00940e1f82cee7d1a50ddc292aa4f6c4666,true,
-BIODIVTHES,5,http://data.loterre.fr/ark:/67375/BLH,http://data.loterre.fr/ark:/67375/BLH/2.1,2.1,false,error: ReadTimeout,,,false,error: ReadTimeout
+BIODIVTHES,5,http://data.loterre.fr/ark:/67375/BLH,http://data.loterre.fr/ark:/67375/BLH/2.1,2.1,false,HTTP 503,,,false,HTTP 503
 BIOREFINERY,8,http://opendata.inra.fr/resources/BIORAF#,,V-2023/01/12,false,no version IRI,,,false,no version IRI
 BIPOM,1,http://purl.obolibrary.org/obo/BiPOm,,Core 2020-04-15,false,no version IRI,,,false,no version IRI
 BIPON,1,http://www.semanticweb.org/BiPON,,2017-11-08-bis,false,no version IRI,,,false,no version IRI
-BOHLMANN,1,http://terminologies.gfbio.org/terms/BOHLMANN,http://terminologies.gfbio.org/terms/bohlmann/2023-11-03/bohlmann.owl,1.1.0,false,not checked: larger than 50 MB,>52428800,,false,not checked: larger than 50 MB
+BOHLMANN,1,http://terminologies.gfbio.org/terms/BOHLMANN,http://terminologies.gfbio.org/terms/bohlmann/2023-11-03/bohlmann.owl,1.1.0,false,error: ConnectTimeout,,,false,error: ConnectTimeout
 C3PO,2,http://www.elzeard.co/ontologies/c3po/,http://www.elzeard.co/ontologies/c3po/1.0,,false,HTTP 404,,,false,HTTP 404
 CARBONTO,2,http://www.semanticweb.org/administrador/ontologies/2023/05/CarbonOnto4-0,,,false,no version IRI,,,false,no version IRI
 CASO,5,http://www.w3id.org/def/caso,http://www.w3id.org/def/caso/201912,1.2.0,false,error: ConnectionError,,,false,error: ConnectionError
@@ -105,9 +105,9 @@ DTB-IBGE,2,http://agrotermos.dados.embrapa.br/agrotermos/ibge-malhas,,0.1,false,
 DURUM_WHEAT,3,http://opendata.inra.fr/resources/Durum_Wheat#,,V-2019/07/04,false,no version IRI,,,false,no version IRI
 E-PHY,2,http://www.d2kab.org/ontologies/ephy,http://www.d2kab.org/ontologies/ephy/2021/v1,1.1,false,error: ConnectTimeout,,,false,error: ConnectTimeout
 EBO,7,http://opendata.inrae.fr/ebo,,Version 2.1 (2024) created by LBE - INRAE,false,no version IRI,,,false,no version IRI
-ECTO,4,http://purl.obolibrary.org/obo/ecto.owl,http://purl.obolibrary.org/obo/ecto/releases/2026-07-28/ecto.owl,2026-07-28,true,RDF/XML,28320857,c637876e3c15494ee260e05b73cea38f0b152eee5aff1c10ad6e2574d74bc5c3,true,
+ECTO,5,http://purl.obolibrary.org/obo/ecto.owl,http://purl.obolibrary.org/obo/ecto/releases/2026-12-18/ecto.owl,2026-12-18,false,HTTP 404,,,false,HTTP 404
 EDAM,17,http://edamontology.org,http://edamontology.org/EDAM_1.25-20260626T1230Z,1.25-20260626T1230Z,false,HTTP 404,,,false,HTTP 404
-EFO,101,http://www.ebi.ac.uk/efo/efo.owl,http://www.ebi.ac.uk/efo/releases/v3.96.0/efo.owl,3.96.0,false,not OWL (Content-Type: text/html),54059,85e5bf18891152321decebf93366e0de55769fcef8392f69be9db352bf94bea7,false,not OWL (Content-Type: text/html)
+EFO,102,http://www.ebi.ac.uk/efo/efo.owl,http://www.ebi.ac.uk/efo/releases/v3.97.0/efo.owl,3.97.0,false,not OWL (Content-Type: text/html),54070,5eff1106f4b0800ee5d6deea8569cbaf4ff7fcdc8839f40476f9ded580935d87,false,not OWL (Content-Type: text/html)
 EKO,1,https://w3id.org/espresso-dt,https://w3id.org/espresso-dt/3.5.0,3.5.0,false,not OWL (Content-Type: text/html),673627,4fab197240c163ad7cdbc9cb4188aacab6d0c5f7fffed4572151f7dc0853165a,false,not OWL (Content-Type: text/html)
 ENVO,31,http://purl.obolibrary.org/obo/envo.owl,http://purl.obolibrary.org/obo/envo/releases/2026-10-23/envo.owl,2026-10-23,true,RDF/XML,9955495,cc070bc1ceca4bf7b6f745c1f0c09398536f46603ff0db53d22f7454fb182f88,true,
 EO,11,http://purl.obolibrary.org/obo/peco.owl,http://purl.obolibrary.org/obo/peco/releases/2025-12-02/peco.owl,releases/2025-12-02,true,RDF/XML,1653962,de57ab49dbe286c09dc5606dd8a574e3df038898039f698f5650956c630404af,false,version IRI shared with PECO
@@ -115,11 +115,11 @@ EOL,248,http://opendata.inra.fr/EOL/eol_ontology,,1.2,false,no version IRI,,,fal
 EPPO,1,https://ontology.basf.net/ontology/BASF/Bioscience/EPPO/,,v1.0.0 2023-05-07,false,no version IRI,,,false,no version IRI
 EU-FARMBOOK,1,http://www.semanticweb.org/eufarmbook_ontology,http://www.semanticweb.org/eufarmbook_ontology/2.0.0,v 2.0,false,error: ConnectTimeout,,,false,error: ConnectTimeout
 FALDO,2,http://biohackathon.org/resource/faldo,,Created at the Biohackathon 2012 and 2013,false,no version IRI,,,false,no version IRI
-FCUO,6,https://opendata.inrae.fr/fcu-def#thesaurus_FrenchCropUsage,https://opendata.inrae.fr/fcu-res/3.3,1.1,false,not OWL (Content-Type: text/html),319272,9437ca12c046d074f0e95414cf1f32149668af212e177475f7dea0dab7b3f011,false,not OWL (Content-Type: text/html)
+FCUO,6,https://opendata.inrae.fr/fcu-def#thesaurus_FrenchCropUsage,https://opendata.inrae.fr/fcu-res/3.3,1.1,false,not OWL (Content-Type: text/html),291870,ca6a749d89741c7828fca71a01b11898f1514f7478a3624a5558d9810352ba38,false,not OWL (Content-Type: text/html)
 FIO,1,http://www.foodvoc.org/resource/FIO,,Created with TopBraid Composer,false,no version IRI,,,false,no version IRI
 FISHO,2,http://bioportal.bioontology.org/ontologies/FISHO,http://bioportal.bioontology.org/ontologies/FISHO/version/1.0.2,"Version 1.0.2 - This version are capable of classifying Jawless Fish, Early Jawed Fish and living fossil fish in the current version. Furthermore there are several classifications which are still ongoing such as Bony Fishes, Advanced Jawed Fish, Shark, Skates, and Rays.",false,HTTP 403,,,false,HTTP 403
 FLAIR,3,https://purl.archive.org/data.vignevin.com/ontology/flair,https://purl.archive.org/data.vignevin.com/ontology/flair/1.1,1.1,false,HTTP 404,,,false,HTTP 404
-FLOPO,17,http://purl.obolibrary.org/obo/flopo.owl,http://purl.obolibrary.org/obo/flopo/releases/2026-11-24/flopo.owl,2026-11-24,false,not checked: larger than 50 MB,>52428800,,false,not checked: larger than 50 MB
+FLOPO,18,http://purl.obolibrary.org/obo/flopo.owl,http://purl.obolibrary.org/obo/flopo/releases/2026-11-30/flopo.owl,2026-11-30,false,not checked: larger than 50 MB,>52428800,,false,not checked: larger than 50 MB
 FMPM,1,urn:absolute:FMPM,,,false,no version IRI,,,false,no version IRI
 FOBI,3,http://purl.obolibrary.org/obo/fobi.owl,http://purl.obolibrary.org/obo/fobi/fobi.owl,1.0.0,false,HTTP 404,,,false,HTTP 404
 FOOD,1,http://data.lirmm.fr/ontologies/food,,,false,no version IRI,,,false,no version IRI
@@ -133,7 +133,7 @@ FSO,1,https://purl.archive.org/purl/ditect/DiTECTOntology,,,false,no version IRI
 FWO,1,https://w3id.org/foodwaste/ontology,https://w3id.org/foodwaste/ontology/v1,v1.0,true,RDF/XML,170291,d90d9ab200bbc694603d4127bba32d19498b993bb93de1fff7408d8b8cb38a29,true,
 GACS,2,http://id.agrisemantics.org/vocab#,,Beta 1.6,false,no version IRI,,,false,no version IRI
 GALLONT,2,http://purl.obolibrary.org/obo/gallont.owl,http://purl.obolibrary.org/obo/gallont/releases/2024-04-19/gallont.owl,2024-04-19,false,HTTP 404,,,false,HTTP 404
-GAO,6,http://opendata.inrae.fr/gao/,http://opendata.inrae.fr/gao/1.1.0/,1.1,false,not OWL (Content-Type: text/html),319272,4cdfca4acf667686a39d7c0f60a2e874591dface94f52871f9e8d90f00962501,false,not OWL (Content-Type: text/html)
+GAO,6,http://opendata.inrae.fr/gao/,http://opendata.inrae.fr/gao/1.1.0/,1.1,false,not OWL (Content-Type: text/html),291870,814499f20691f46e57f772cd53a5a23e0355e7a16d9d88c25b3aca700591b8ac,false,not OWL (Content-Type: text/html)
 GECO,90,http://www.geco.ecophytopic.fr/geco/gecoOntology,,1.0,false,no version IRI,,,false,no version IRI
 GEMET,14,https://data.agroportal.eu/ontologies/GEMET/submissions/14,,4.2.3,false,no version IRI,,,false,no version IRI
 GEOP,1,http://aims.fao.org/aos/geopolitical.owl,,version 1.1,false,no version IRI,,,false,no version IRI
@@ -150,8 +150,8 @@ ICASA-VARIABLES,1,http://purl.org/icasa/variables,,1.0-alpha,false,no version IR
 ICASA-VU,1,http://purl.org/icasa/vu,,1.0-alpha,false,no version IRI,,,false,no version IRI
 ICC,2,http://stats-class.fao.uniroma2.it/ICC/ICC_v1.1/,,1.1,false,no version IRI,,,false,no version IRI
 INFRARISK,8,http://vocabs.datagraft.net/infrarisk,,1.0,false,no version IRI,,,false,no version IRI
-INIA-RDM,1,http://data.inia.es/def/core#,,0.0.2,false,no version IRI,,,false,no version IRI
-INRAETHES,23,http://opendata.inrae.fr/thesaurusINRAE/thesaurusINRAE,http://opendata.inrae.fr/thesaurusINRAE/2.8,2.8,false,not OWL (Content-Type: text/html),319272,bb006a3fd85804fa4eb1a69c6ca8d8ed1f109df2c5b56322ea1734eb06626bca,false,not OWL (Content-Type: text/html)
+INIA-RDM,1,http://data.inia.es/def/core#,,-4712-01-01T00:00:00.000+00:00,false,no version IRI,,,false,no version IRI
+INRAETHES,23,http://opendata.inrae.fr/thesaurusINRAE/thesaurusINRAE,http://opendata.inrae.fr/thesaurusINRAE/2.8,2.8,false,not OWL (Content-Type: text/html),291870,5d0d44890ceab5a73647528819deed7ebea4b62955d5f2bbcccc7e95317b3c86,false,not OWL (Content-Type: text/html)
 IRRIG,1,http://www.w3id.org/def/irrig,http://www.w3id.org/def/irrig/201905,1.0.0,false,error: ConnectionError,,,false,error: ConnectionError
 ISO-FOOD,1,http://www.semanticweb.org/tome/ontologies/2018/3/ISO-FOOD,,,false,no version IRI,,,false,no version IRI
 KASSU,1,http://www.yso.fi/onto/taxmeon/,,,false,no version IRI,,,false,no version IRI
@@ -165,19 +165,19 @@ LPT,19,http://purl.obolibrary.org/obo/lpt.owl,http://purl.obolibrary.org/obo/lpt
 MEAT-T,1,http://opendata.inrae.fr/ThViande/MeatThesaurus,,0.1,false,no version IRI,,,false,no version IRI
 MIAPPE-DP-V2,1,http://purl.obolibrary.org/obo/miappe-dp-v2.owl,,MIAPPE_DP_V2 version 1.1,false,no version IRI,,,false,no version IRI
 MICROFILTRATION,1,http://opendata.inra.fr/resources/MICROFILTRATION#,,V-2020/04/08,false,no version IRI,,,false,no version IRI
-MILKOLIGO,7,http://opendata.inrae.fr/holooligo/,http://opendata.inrae.fr/holooligo/2.0,1.0,false,not OWL (Content-Type: text/html),319272,02e508ff8b8a07b8e8812f9bb76a890d5141f80eadd1dbdde9bbef2d6aa6f4b7,false,not OWL (Content-Type: text/html)
+MILKOLIGO,7,http://opendata.inrae.fr/holooligo/,http://opendata.inrae.fr/holooligo/2.0,1.0,false,not OWL (Content-Type: text/html),291870,5fd31edb0522a034b22100e0c1832de36ae27fef443beb6123213235664affd1,false,not OWL (Content-Type: text/html)
 MOD,1,https://w3id.org/mod,https://w3id.org/mod/3.4,3.4.0,true,RDF/XML,709040,88ec383abe22bcfd25c33c1268475b33a561a19452cb9f3cad618421bb5102de,true,
 MS2O,2,http://opendata.inra.fr/ms2o,,0.2,false,no version IRI,,,false,no version IRI
 NALT,12,https://lod.nal.usda.gov/nalt,,V-2024-07,false,no version IRI,,,false,no version IRI
 NCBITAXON,26,http://purl.bioontology.org/ontology/NCBITAXON/,,2024aa,false,no version IRI,,,false,no version IRI
 NCL,1,https://natclinn.github.io/NatclinnTbox,https://natclinn.github.io/ncl/1.0.2,1.0.2,false,not OWL (Content-Type: text/html),609,f70259269792d26fdab1174f278b3b464a1d14e11cadd22808d31dd956b1066c,false,not OWL (Content-Type: text/html)
-OBA,13,http://purl.obolibrary.org/obo/oba.owl,http://purl.obolibrary.org/obo/oba/releases/2026-10-10/oba.owl,2026-10-10,false,not checked: larger than 50 MB,>52428800,,false,not checked: larger than 50 MB
+OBA,15,http://purl.obolibrary.org/obo/oba.owl,http://purl.obolibrary.org/obo/oba/releases/2026-12-21/oba.owl,2026-12-21,false,not checked: larger than 50 MB,>52428800,,false,not checked: larger than 50 MB
 OBOE,1,http://ecoinformatics.org/oboe/oboe.1.2/oboe.owl,,Version 1.2,false,no version IRI,,,false,no version IRI
 OEEV,6,http://www.phenome-fppn.fr/vocabulary/2018/oeev,,Version 3.1 (2018-06-06) created by INRA - MISTEA - LEPSE,false,no version IRI,,,false,no version IRI
 OEEV-SUNAGRI,1,http://www.opensilex.org/vocabulary/oeev-sunagri,,Version 2.0 (2021-05-05) created by INRAE,false,no version IRI,,,false,no version IRI
 OEPO,2,http://www.phenome-fppn.fr/vocabulary/2018/oepo,,Version 3.1 (2018-06-06) created by INRA - MISTEA - LEPSE,false,no version IRI,,,false,no version IRI
 OESO-CORE,1,http://www.opensilex.org/vocabulary/oeso,,Version 3.2.1 (2021-10-20) created by INRAE,false,no version IRI,,,false,no version IRI
-OESO-SIXTINE-V,6,http://www.opensilex.org/vocabulary/oeev-sunagri,http://www.opensilex.org/vocabulary/oeso-vitis/2.0.0,Version 2.0 (2021-05-05) created by INRAE,false,HTTP 404,,,false,HTTP 404
+OESO-SIXTINE-V,6,http://www.opensilex.org/vocabulary/oeev-sunagri,http://www.opensilex.org/vocabulary/oeso-vitis/2.0.0,Version 2.0 (2021-05-05) created by INRAE,false,not OWL (Content-Type: text/html),8571,34e67291181b89a09d3613d439ea222c6c71bbfaec94b79f32bd1ebbd8cfe680,false,not OWL (Content-Type: text/html)
 OFPE,2,http://www.mistea.supagro.inra.fr/ontologies/2016/v4/ontofp,,4.0 august 2016,false,no version IRI,,,false,no version IRI
 OFSMR,4,http://purl.obolibrary.org/obo/TEMP,,0.4,false,no version IRI,,,false,no version IRI
 OJP,1,http://www.irit.fr/recherches/MELODI/ontologies/JardinagePlanteV1.owl,,Version 1,false,no version IRI,,,false,no version IRI
@@ -186,7 +186,7 @@ ONS,1,https://raw.githubusercontent.com/enpadasi/Ontology-for-Nutritional-Studie
 ONTOAGROHIDRO,2,http://www.owl-ontologies.com/Ontology1349727556.owl,,,false,no version IRI,,,false,no version IRI
 ONTOBIOTOPE,8,http://purl.obolibrary.org/obo/OntoBiotope.owl,,Oct 2021,false,no version IRI,,,false,no version IRI
 ONTOPFAS,1,https://w3id.org/OntoPFAS#,https://w3id.org/ontopfas/,1,false,HTTP 404,,,false,HTTP 404
-OWSD,1,http://opendata.inrae.fr/owsd,http://opendata.inrae.fr/owsd/1.0,1,false,not OWL (Content-Type: text/html),319272,18c1b9ab3fa187aad964c5849e6abfca79f845b3b3683f5ad4cc867e2b183c51,false,not OWL (Content-Type: text/html)
+OWSD,1,http://opendata.inrae.fr/owsd,http://opendata.inrae.fr/owsd/1.0,1,false,not OWL (Content-Type: text/html),291870,fa06c175dec6d3afca706de30bbeff221e78735352c5a919e367eb19f646e737,false,not OWL (Content-Type: text/html)
 PANORA,3,https://neuromind404.github.io/PANORA/,,OWL 2 DL - Full-depth article-aligned release,false,no version IRI,,,false,no version IRI
 PATO,46,http://purl.obolibrary.org/obo/pato.owl,http://purl.obolibrary.org/obo/pato/releases/2026-10-01/pato.owl,2026-10-01,true,RDF/XML,20899088,27c1bb7d2bfeb3592274b27ad1632bc7834a71f38d216210730fc44060d3ef0c,true,
 PBO,4,http://purl.obolibrary.org/obo/PBO,,,false,no version IRI,,,false,no version IRI
@@ -199,7 +199,7 @@ PHVL,2,https://w3id.org/phvl/,https://w3id.org/phvl/0.2.2,0.2.2,true,RDF/XML,172
 PO,21,http://purl.obolibrary.org/obo/po.owl,http://purl.obolibrary.org/obo/po/releases/2026-01-09/po.owl,January 2026,true,RDF/XML,5426306,a066a2091b96dc6c960683a67936ccda4926afd96e4edb22df9e30feec16e9e0,true,
 PO2,4,http://opendata.inra.fr/PO2/,,2,false,no version IRI,,,false,no version IRI
 POLAPGEN_BARLEY,1,http://www.cropontology.org/ontology/POLAPGEN_BARLEY,,2013-06-06,false,no version IRI,,,false,no version IRI
-PPDO,26,https://opendata.inrae.fr/ppd-def,https://opendata.inrae.fr/ppd-def/1.4,1.4,false,not OWL (Content-Type: text/html),319272,92ecff0120fd309af5cec659cc5f74a4f73950d6ce4b410ca3458e5a39ea1020,false,not OWL (Content-Type: text/html)
+PPDO,26,https://opendata.inrae.fr/ppd-def,https://opendata.inrae.fr/ppd-def/1.4,1.4,false,not OWL (Content-Type: text/html),291870,b0661377816ca75dd3db4486b95d03e450517586f8ac986e7bc612d112971a88,false,not OWL (Content-Type: text/html)
 PPEO,11,http://purl.org/ppeo/PPEO.owl,,1.1-beta,false,no version IRI,,,false,no version IRI
 PPO,5,http://purl.obolibrary.org/obo/ppo.owl,http://purl.obolibrary.org/obo/ppo/releases/2026-05-06/ppo.owl,2026-05-06,false,HTTP 404,,,false,HTTP 404
 PR,11,http://purl.obolibrary.org/obo/pr.owl,http://purl.obolibrary.org/obo/pr/73.1/pr.owl,,false,not checked: larger than 50 MB,>52428800,,false,not checked: larger than 50 MB
@@ -249,6 +249,7 @@ This major version adapts the ontology to better comply with the FAIR principles
 - Remove support to parse output excel file
 - Remove all spaces from URIs",true,RDF/XML,10339,c60d504a304ef2b4000caba5dd7b48cad6e2b1b7e5b7d137284f3c2aed2f894d,true,
 TAXRANK,4,http://purl.obolibrary.org/obo/taxrank.owl,http://purl.obolibrary.org/obo/taxrank/releases/2025-09-24/taxrank.owl,,true,RDF/XML,54031,ac134041984f1157d617f10f67e1c384c18a6a9385d396aa60732df34c193b3e,true,
+TAXREF-LD,6,http://taxref.mnhn.fr/lod/taxref-ld,http://taxref.mnhn.fr/lod/taxref-ld/17.0,17.0,false,HTTP 403,,,false,HTTP 403
 THESAE,7,http://opendata.inra.fr/ThesAE/,,1.0,false,no version IRI,,,false,no version IRI
 THESAGRO,32,http://sistemas.agricultura.gov.br/tematres/vocab/thesagro,,3.37,false,no version IRI,,,false,no version IRI
 TO,18,http://purl.obolibrary.org/obo/to.owl,http://purl.obolibrary.org/obo/to/releases/2026-01-14/to.owl,November 2025,true,RDF/XML,3219310,369d261d9262fe750c5b1593f92ee3028111e77104b2cfd5a03551cbcb2a16bd,true,

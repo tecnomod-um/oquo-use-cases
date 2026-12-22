@@ -1601,7 +1601,7 @@
   "status": {
     "request": "http://services.agroportal.eu:80/fairness-assessment//?portal=agroportal&ontologies=TAXRANK",
     "success": true,
-    "executionTime": 234,
+    "executionTime": 215,
     "endpoint": "https://data.agroportal.eu",
     "useCache": true
   }

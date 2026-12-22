@@ -24,7 +24,9 @@ router = APIRouter()
 
 OQUO_KGHEARTBEAT_NS = "https://purl.org/oquo-kgheartbeat#"
 KGHEARTBEAT_AGENT_IRI = OQUO_KGHEARTBEAT_NS + "kgheartbeat-software-agent"
-OQUO_KGHEARTBEAT_IRI = 'https://purl.org/oquo-kgheartbeat'
+# Version IRI of the module, so that the results do not change if a new version of the
+# module is published (the unversioned IRI resolves to the latest version)
+OQUO_KGHEARTBEAT_IRI = 'https://purl.org/oquo-kgheartbeat/v1.0.0'
 # Version of KGHeartBeat whose results are converted (the one evaluated in the use case)
 KGHEARTBEAT_VERSION = '2.0'
 HIGHER_BEST = 'http://purl.org/net/QualityModel#HigherBest'

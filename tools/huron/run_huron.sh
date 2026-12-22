@@ -17,7 +17,8 @@
 # content is recorded in source_results/environment.txt.
 #
 # HURON gives only the results; the module is applied to them by the /applyModel
-# method of oquo-instance-creator-endpoint, so the services must be running:
+# method of oquo-instance-creator-endpoint, by its version IRI (https://purl.org/oquo-huron/v2.0.3, or
+# the one given in HURON_MODULE_IRI), so the services must be running:
 #   cd services && docker compose up -d --build --wait
 #
 # HURON is run with the jar given in HURON_JAR (by default, huron-0.0.16.jar in this
@@ -38,7 +39,8 @@ fi
 TOOL_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 ROOT="$(cd "$TOOL_DIR/../.." && pwd)"
 SERVICES="$ROOT/services"
-MODULE_IRI="https://purl.org/oquo-huron"
+# Version IRI of the module (the unversioned IRI resolves to the latest version)
+MODULE_IRI="${HURON_MODULE_IRI:-https://purl.org/oquo-huron/v2.0.3}"
 
 ONTOLOGY_IRI="$1"
 CASE_DIR="$(cd "$2" && pwd)"

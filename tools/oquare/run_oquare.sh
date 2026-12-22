@@ -15,7 +15,8 @@
 # content is recorded in source_results/environment.txt.
 #
 # OQuaRE gives only the results; the module is applied to them by the /applyModel
-# method of oquo-instance-creator-endpoint, so the services must be running:
+# method of oquo-instance-creator-endpoint, by its version IRI (https://purl.org/oquo-oquare/v2.0.2, or
+# the one given in OQUARE_MODULE_IRI), so the services must be running:
 #   cd services && docker compose up -d --build --wait
 #
 # OQuaRE is run with the jar given in OQUARE_JAR (by default, oquare-versions-0.0.13.jar
@@ -37,7 +38,8 @@ fi
 TOOL_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 ROOT="$(cd "$TOOL_DIR/../.." && pwd)"
 SERVICES="$ROOT/services"
-MODULE_IRI="https://purl.org/oquo-oquare"
+# Version IRI of the module (the unversioned IRI resolves to the latest version)
+MODULE_IRI="${OQUARE_MODULE_IRI:-https://purl.org/oquo-oquare/v2.0.2}"
 
 ONTOLOGY_IRI="$1"
 CASE_DIR="$(cd "$2" && pwd)"

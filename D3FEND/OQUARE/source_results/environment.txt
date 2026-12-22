@@ -1,7 +1,7 @@
-date: 2026-12-22T15:40:59Z
+date: 2026-12-22T22:36:15Z
 ontology: http://d3fend.mitre.org/ontologies/d3fend/1.6.0/d3fend.owl
 ontology sha256: b12b73afaff79435a39a292bfb50c7c2236ead5c9ef3357bbbe763865f9d1f19
 OQuaRE: oquare-versions-0.0.13.jar
 OQuaRE sha256: cffc18ab17c9d0e646c22a1d5a1e9c8f13b27a3426513d97491bcdb6a99927d1
 Java: openjdk version "21.0.11" 2026-04-21
-OQUO module: https://purl.org/oquo-oquare
+OQUO module: https://purl.org/oquo-oquare/v2.0.2

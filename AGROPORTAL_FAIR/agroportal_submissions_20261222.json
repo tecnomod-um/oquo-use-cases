@@ -721,11 +721,11 @@
       "@id": "https://data.agroportal.eu/ontologies/APD",
       "@type": "http://data.bioontology.org/metadata/Ontology"
     },
-    "submissionId": 1,
+    "submissionId": 8,
     "URI": "https://w3id.org/APD/",
     "versionIRI": null,
-    "version": "v1.0.0",
-    "@id": "https://data.agroportal.eu/ontologies/APD/submissions/1",
+    "version": "v3.0.0",
+    "@id": "https://data.agroportal.eu/ontologies/APD/submissions/8",
     "@type": "http://data.bioontology.org/metadata/OntologySubmission"
   },
   {
@@ -3693,11 +3693,11 @@
       "@id": "https://data.agroportal.eu/ontologies/ECTO",
       "@type": "http://data.bioontology.org/metadata/Ontology"
     },
-    "submissionId": 4,
+    "submissionId": 5,
     "URI": "http://purl.obolibrary.org/obo/ecto.owl",
-    "versionIRI": "http://purl.obolibrary.org/obo/ecto/releases/2026-07-28/ecto.owl",
-    "version": "2026-07-28",
-    "@id": "https://data.agroportal.eu/ontologies/ECTO/submissions/4",
+    "versionIRI": "http://purl.obolibrary.org/obo/ecto/releases/2026-12-18/ecto.owl",
+    "version": "2026-12-18",
+    "@id": "https://data.agroportal.eu/ontologies/ECTO/submissions/5",
     "@type": "http://data.bioontology.org/metadata/OntologySubmission"
   },
   {
@@ -3750,11 +3750,11 @@
       "@id": "https://data.agroportal.eu/ontologies/EFO",
       "@type": "http://data.bioontology.org/metadata/Ontology"
     },
-    "submissionId": 101,
+    "submissionId": 102,
     "URI": "http://www.ebi.ac.uk/efo/efo.owl",
-    "versionIRI": "http://www.ebi.ac.uk/efo/releases/v3.96.0/efo.owl",
-    "version": "3.96.0",
-    "@id": "https://data.agroportal.eu/ontologies/EFO/submissions/101",
+    "versionIRI": "http://www.ebi.ac.uk/efo/releases/v3.97.0/efo.owl",
+    "version": "3.97.0",
+    "@id": "https://data.agroportal.eu/ontologies/EFO/submissions/102",
     "@type": "http://data.bioontology.org/metadata/OntologySubmission"
   },
   {
@@ -4152,11 +4152,11 @@
       "@id": "https://data.agroportal.eu/ontologies/FLOPO",
       "@type": "http://data.bioontology.org/metadata/Ontology"
     },
-    "submissionId": 17,
+    "submissionId": 18,
     "URI": "http://purl.obolibrary.org/obo/flopo.owl",
-    "versionIRI": "http://purl.obolibrary.org/obo/flopo/releases/2026-11-24/flopo.owl",
-    "version": "2026-11-24",
-    "@id": "https://data.agroportal.eu/ontologies/FLOPO/submissions/17",
+    "versionIRI": "http://purl.obolibrary.org/obo/flopo/releases/2026-11-30/flopo.owl",
+    "version": "2026-11-30",
+    "@id": "https://data.agroportal.eu/ontologies/FLOPO/submissions/18",
     "@type": "http://data.bioontology.org/metadata/OntologySubmission"
   },
   {
@@ -5124,7 +5124,7 @@
     "submissionId": 1,
     "URI": "http://data.inia.es/def/core#",
     "versionIRI": null,
-    "version": "0.0.2",
+    "version": "-4712-01-01T00:00:00.000+00:00",
     "@id": "https://data.agroportal.eu/ontologies/INIA-RDM/submissions/1",
     "@type": "http://data.bioontology.org/metadata/OntologySubmission"
   },
@@ -5819,11 +5819,11 @@
       "@id": "https://data.agroportal.eu/ontologies/OBA",
       "@type": "http://data.bioontology.org/metadata/Ontology"
     },
-    "submissionId": 13,
+    "submissionId": 15,
     "URI": "http://purl.obolibrary.org/obo/oba.owl",
-    "versionIRI": "http://purl.obolibrary.org/obo/oba/releases/2026-10-10/oba.owl",
-    "version": "2026-10-10",
-    "@id": "https://data.agroportal.eu/ontologies/OBA/submissions/13",
+    "versionIRI": "http://purl.obolibrary.org/obo/oba/releases/2026-12-21/oba.owl",
+    "version": "2026-12-21",
+    "@id": "https://data.agroportal.eu/ontologies/OBA/submissions/15",
     "@type": "http://data.bioontology.org/metadata/OntologySubmission"
   },
   {
@@ -7241,7 +7241,9 @@
       "viewingRestriction": "public",
       "viewOf": null,
       "reviews": [],
-      "notes": [],
+      "notes": [
+        "https://data.agroportal.eu/notes/c27c4f30-dcfa-013f-4007-005056a4d287"
+      ],
       "projects": [],
       "@id": "https://data.agroportal.eu/ontologies/SCO",
       "@type": "http://data.bioontology.org/metadata/Ontology"
@@ -8009,6 +8011,43 @@
     "versionIRI": "http://purl.obolibrary.org/obo/taxrank/releases/2025-09-24/taxrank.owl",
     "version": null,
     "@id": "https://data.agroportal.eu/ontologies/TAXRANK/submissions/4",
+    "@type": "http://data.bioontology.org/metadata/OntologySubmission"
+  },
+  {
+    "ontology": {
+      "administeredBy": [
+        "https://data.agroportal.eu/users/fmichel",
+        "https://data.agroportal.eu/users/gargo"
+      ],
+      "acronym": "TAXREF-LD",
+      "name": "TAXREF-LD",
+      "group": [
+        "https://data.agroportal.eu/groups/D2KAB",
+        "https://data.agroportal.eu/groups/SEMANDIV",
+        "https://data.agroportal.eu/groups/EXCLU"
+      ],
+      "hasDomain": [
+        "https://data.agroportal.eu/categories/BIO",
+        "https://data.agroportal.eu/categories/BIODIV",
+        "https://data.agroportal.eu/categories/ECO",
+        "https://data.agroportal.eu/categories/LIFE"
+      ],
+      "viewingRestriction": "public",
+      "viewOf": null,
+      "reviews": [],
+      "notes": [],
+      "projects": [
+        "https://data.agroportal.eu/projects/D2KAB",
+        "https://data.agroportal.eu/projects/VEST-AP"
+      ],
+      "@id": "https://data.agroportal.eu/ontologies/TAXREF-LD",
+      "@type": "http://data.bioontology.org/metadata/Ontology"
+    },
+    "submissionId": 6,
+    "URI": "http://taxref.mnhn.fr/lod/taxref-ld",
+    "versionIRI": "http://taxref.mnhn.fr/lod/taxref-ld/17.0",
+    "version": "17.0",
+    "@id": "https://data.agroportal.eu/ontologies/TAXREF-LD/submissions/6",
     "@type": "http://data.bioontology.org/metadata/OntologySubmission"
   },
   {

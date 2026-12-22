@@ -1,6 +1,6 @@
-date: 2026-12-22T15:44:01Z
-ontology list: agroportal_iris_20261217.csv (sha256 b8b4cd2e4c99457ff2d51fb7268652c31caced0651f9e50c9c8fdf25057a9d76)
-ontologies selected: 26
+date: 2026-12-22T22:38:46Z
+ontology list: agroportal_iris_20261222.csv (sha256 edb44a13911f320d8c7d56f838ae2e64a506bfba5e4d9864eaaa276eebcb5d87)
+ontologies selected: 25
 FOOPS! service: http://localhost:8002/assessOntology
 images:
   agroportal/fairness:oquo-24def6b -> built locally

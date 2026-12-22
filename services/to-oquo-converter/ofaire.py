@@ -17,7 +17,9 @@ router = APIRouter()
 OQUO_OFAIRE_NS = "https://purl.org/oquo-ofaire#"
 OFAIRE_AGENT_IRI = OQUO_OFAIRE_NS + "ofaire-software-agent"
 FAIR_CATEGORIES = ("Findable", "Accessible", "Interoperable", "Reusable")
-OQUO_OFAIRE_IRI = 'https://purl.org/oquo-ofaire'
+# Version IRI of the module, so that the results do not change if a new version of the
+# module is published (the unversioned IRI resolves to the latest version)
+OQUO_OFAIRE_IRI = 'https://purl.org/oquo-ofaire/v1.0.0'
 AGENT_VERSION_DESCRIPTION = ("Version of O'FAIRe that produced the results, e.g. the commit it was built from. "
                              "Without it, the results are attributed to the agent of O'FAIRe, with no version.")
 TIMESTAMP_DESCRIPTION = "Time of the assessment (ISO 8601). By default, the time of the conversion."
