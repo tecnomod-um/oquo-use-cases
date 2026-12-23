@@ -70,6 +70,7 @@ oquo-use-cases/
 ├── clean_results.sh                removes the results of the use cases before a new run
 ├── compress_results.sh             compresses the Turtle files of the results with gzip
 ├── shacl_validation.sh             validation of the OQUO-compliant results with the SHACL shapes of OQUO
+├── load_graphdb.sh                 deploys a graphdb database using docker and loads the resulting turtle files from each use case
 ├── LICENSE
 └── README.md
 ```
@@ -387,6 +388,57 @@ For example, to validate the results of FOOPS! with OWL RL inference and print t
 ```bash
 INFERENCE=owlrl REPORT=1 ./shacl_validation.sh OQUO_EVALUATION/FOOPS/oquo_compliant_results/oquo_model.ttl.gz
 ```
+
+### Inspecting the results in GraphDB
+
+The script `load_graphdb.sh` deploys an instance of GraphDB and loads the turtle file generated for each use case in different named graphs:
+
+- urn:oquo-use-cases:oquo-evaluation: this graph contains the evaluation of OQUO core, including the results of applying the frameworks OQuaRE, HURON, FOOPS! and OFAIRE to the ontology
+- urn:oquo-use-cases:d3fend: this graph contains the ontology quality evaluation of D3FENSE ontology, including the results of applying the frameworks OQuaRE and HURON to the ontology
+- urn:oquo-use-cases:agroportal: this graph contains the FAIRness evaluation of AgroPortal, including the results of applying the frameworks FOOPS! and OFAIRE to the selected AgroPortal ontologies
+- urn:oquo-use-cases:monarch-pheno: this graph contains the knowledge graph quality evaluation of monarch-pheno, including the results of applying the frameworks OQuaRE-KG and KGHeartBeat to the knowledge graph
+
+These graphs can be queried by using SPARQL through the GraphDB instance, whose web interface is available in http://localhost:7200 by default while `load_graphdb.sh` is running. When no graph is specified in the `FROM` clause, GraphDB queries all of them, so that the following query is an example on how to retrieve all the results in a single query:
+
+
+```
+PREFIX eval: <http://purl.org/net/EvaluationResult#>
+PREFIX oquo: <https://purl.org/oquo#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX void: <http://rdfs.org/ns/void#>
+
+SELECT ?subject ?characteristic (AVG(?score) AS ?average) (COUNT(?score) AS ?n)
+WHERE {
+  ?evaluation eval:evaluatedSubject ?subject .
+  ?subject a ?type .
+  VALUES ?type { owl:Ontology void:Dataset }
+  ?qv eval:obtainedFrom ?evaluation ;
+      prov:wasDerivedFrom ?raw ;
+      eval:hasLiteralValue ?value ;
+      eval:forMeasure ?measurement ;
+      prov:wasAttributedTo ?agent .
+  # Only final values: those from which no other value was derived
+  FILTER NOT EXISTS { ?next prov:wasDerivedFrom ?qv }
+  OPTIONAL { ?agent dcterms:isVersionOf ?base }
+  BIND (COALESCE(?base, ?agent) AS ?framework)
+  ?measurement a ?metric .
+  ?metric rdfs:subClassOf [ owl:onProperty ?association ;
+                            owl:someValuesFrom ?characteristic ] .
+  VALUES ?association { oquo:measuresCharacteristicPositively
+                        oquo:measuresCharacteristicNegatively }
+  # Negative associations invert the value on the five-category OQuaRE scale
+  BIND (IF(?association = oquo:measuresCharacteristicNegatively,
+           6 - xsd:decimal(?value), xsd:decimal(?value)) AS ?score)
+}
+GROUP BY ?subject ?characteristic ?framework
+ORDER BY ?subject ?characteristic ?framework
+```
+
+
 
 ## Reproducibility
 
